@@ -1,0 +1,320 @@
+{
+  "slug": "mago",
+  "name": "Mago",
+  "nameEn": "Mage",
+  "summary": "En Forever el mago sigue siendo un lanzador de daño a distancia puro, pero sus tres árboles fueron rediseñados: Arcane gira en torno a acumular Arcane Blast y descargar con el nuevo Arcane Wrath, Fire gana Heating Up para lanzar Pyroblast dentro de la rotación y Frost suma Ice Lance y Fingers of Frost. A diferencia de Classic, Ignite ahora es personal (cada mago tiene su propio efecto), Frost Blast y Piercing Ice fueron eliminados y el golpe con hechizos se concentra en el talento Precision.",
+  "roles": ["ranged"],
+  "specs": [
+    {
+      "slug": "arcano",
+      "name": "Arcano",
+      "nameEn": "Arcane",
+      "role": "ranged",
+      "raid": "viable",
+      "summary": "Especialización de ráfaga: acumula cargas de Arcane Blast y las gasta en Arcane Wrath, un golpe fuerte que escala con el maná máximo, con Arcane Power y Presence of Mind como ventana de daño. Cambia de objetivo con más facilidad que Fire, pero depende mucho del manejo de maná. En los registros de Hyjal Summit del 19 de diciembre es el mago mejor ubicado (puesto 14 de 20 especializaciones de daño) y las listas de niveles la ponen en A o B.",
+      "talents": {
+        "notes": "Method describe dos variantes de nivel 60 sin publicar el reparto exacto de puntos por árbol. La variante Arcane/Pyroblast baja a Fire por Ignite 5/5, Improved Fire Blast 2/2, Incineration 5/5 y Accelerant 2/5 para generar Heating Up y lanzar Pyroblast. La variante Arcane puro lleva Accelerant 5/5 para acortar Arcane Wrath e Incineration 5/5 para el crítico de Arcane Blast. Ambas comparten Missile Barrage 2/2, Arcane Concentration 5/5, Arcane Meditation 3/3, Arcane Mind 5/5, Arcane Impact 3/3, Arcane Instability 3/3 y Precision 3/3 (árbol de Frost). Los puntos libres van a Wand Specialization, Improved Counterspell o Arcane Geometry. El enlace es la calculadora general, no una build precargada.",
+        "key": [
+          { "name": "Arcane Blast", "nameEs": "Explosión Arcana", "why": "Hechizo principal de acumulación: cada carga aumenta el daño con hechizos y hay que mantener el beneficio activo." },
+          { "name": "Arcane Wrath", "nameEs": null, "why": "Golpe fuerte nuevo de Forever que escala con el maná máximo; se lanza con 4 cargas de Arcane Blast." },
+          { "name": "Arcane Power", "nameEs": "Poder Arcano", "why": "Enfriamiento ofensivo que define la ventana de ráfaga." },
+          { "name": "Presence of Mind", "nameEs": "Presencia mental", "why": "Vuelve instantáneo el siguiente Arcane Wrath o Pyroblast." },
+          { "name": "Missile Barrage", "nameEs": null, "why": "Otorga Arcane Missiles rápidos y sin costo de maná." },
+          { "name": "Arcane Concentration", "nameEs": "Concentración Arcana", "why": "Lanzamientos gratuitos que alivian el gasto de maná." },
+          { "name": "Arcane Meditation", "nameEs": "Meditación Arcana", "why": "Regeneración de maná mientras lanzas." },
+          { "name": "Accelerant", "nameEs": null, "why": "Antes Improved Fireball; reduce el tiempo de lanzamiento de Arcane Wrath (5/5 en Arcane puro, 2/5 en la variante con Pyroblast)." },
+          { "name": "Incineration", "nameEs": null, "why": "Probabilidad de crítico extra para Arcane Blast, Fire Blast, Scorch e Ice Lance." },
+          { "name": "Precision", "nameEs": null, "why": "Hasta 6 % de golpe con todos los hechizos; ayuda a llegar al tope de 17 %." }
+        ],
+        "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/arcane-mage/talents"
+      },
+      "rotation": [
+        "Arcane Power cuando tengas maná suficiente y tus hechizos fuertes estén listos.",
+        "Presence of Mind con 4 cargas de Arcane Blast para lanzar Arcane Wrath instantáneo.",
+        "Arcane Wrath con 4 cargas de Arcane Blast (menos cargas si vas corto de maná).",
+        "Arcane Missiles cuando salte Missile Barrage.",
+        "Arcane Blast como relleno mientras el maná lo permita.",
+        "Evocation cuando el maná esté muy bajo y quede pelea por delante; varita si te quedas sin maná.",
+        "Variante con Pyroblast: Fire Blast para subir Heating Up y Pyroblast al llegar a 3 cargas.",
+        "En área: Arcane Explosion; Flamestrike precargado solo si la amenaza lo permite."
+      ],
+      "stats": [
+        "Golpe con hechizos (Hit) hasta 17 % contra jefes de banda",
+        "Daño con hechizos",
+        "Golpe crítico",
+        "Spell Piercing (reemplaza a la penetración de hechizos en Forever)",
+        "Celeridad",
+        "Intelecto",
+        "Espíritu",
+        "Aguante"
+      ],
+      "consumables": [
+        { "name": "Flask of Supreme Power", "nameEs": "Frasco de poder supremo", "type": "frasco", "note": "Frasco recomendado por Method para Arcane." },
+        { "name": "Greater Arcane Elixir", "nameEs": "Elixir Arcano superior", "type": "elixir", "note": "Los elixires se acumulan entre sí según la guía." },
+        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "Regeneración de maná." },
+        { "name": "Elixir of Sages", "nameEs": null, "type": "elixir", "note": "Elixir adicional listado por la guía." },
+        { "name": "Elixir of Greater Fortitude", "nameEs": null, "type": "elixir", "note": "Opción defensiva." },
+        { "name": "Elixir of Fire Power", "nameEs": null, "type": "elixir", "note": "Solo si juegas la variante con Fire." },
+        { "name": "Baked Salmon", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
+        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción de daño." },
+        { "name": "Major Mana Potion", "nameEs": "Poción de maná sublime", "type": "pocion", "note": "Poción de maná." },
+        { "name": "Major Healing Potion", "nameEs": "Poción de sanación sublime", "type": "pocion", "note": "Poción de vida." },
+        { "name": "Brilliant Wizard Oil", "nameEs": null, "type": "arma", "note": "Aceite para el arma." },
+        { "name": "Mana Ruby", "nameEs": "Rubí de maná", "type": "otro", "note": "Gema de maná conjurada." },
+        { "name": "Scroll of Cat Familiar", "nameEs": null, "type": "otro", "note": "Pergamino listado por la guía." },
+        { "name": "Scroll of Protection IV", "nameEs": null, "type": "otro", "note": "Pergamino listado por la guía." },
+        { "name": "Scroll of Imbue Precision", "nameEs": null, "type": "otro", "note": "Pergamino de imbuir sugerido para Arcane." }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/class-guides/arcane-mage/talents",
+        "https://www.method.gg/wow-forever/class-guides/arcane-mage/rotation-and-playstyle",
+        "https://www.method.gg/wow-forever/class-guides/arcane-mage/bis-gear-and-stats",
+        "https://www.method.gg/wow-forever/class-guides/arcane-mage/enchants-and-consumables",
+        "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+        "https://wow.gg/meta/forever?boss=3338&raid=3002"
+      ]
+    },
+    {
+      "slug": "fuego",
+      "name": "Fuego",
+      "nameEn": "Fire",
+      "role": "ranged",
+      "raid": "viable",
+      "summary": "Daño muy alto pero dependiente del equipo, sobre todo del crítico que alimenta Ignite y Heating Up. Mantiene 5 cargas de Improved Scorch en el jefe y usa Combustion como ráfaga controlada; pierde daño cuando hay que cambiar de objetivo. Las listas de niveles la ponen en A, aunque en los registros de Hyjal Summit del 19 de diciembre aparece en el puesto 16 de 20.",
+      "talents": {
+        "notes": "Method presenta dos builds de nivel máximo sin reparto exacto por árbol. Fireball/Arcane: Fire profundo con Critical Mass 3/3, Combustion, Master of Elements 3/3, Improved Scorch 3/3 y Fire Power 3/3, más una bajada a Arcane para usar Arcane Blast como beneficio de daño. Frostfire + Shatter: usa Frostfire Bolt con Ice Shards 5/5, Fingers of Frost 2/2, Frostbite 2/3, Shatter 3/3 e Ice Lance, conservando Improved Scorch 3/3 y Master of Elements 1/3. Ambas comparten Incineration, Accelerant, Ignite, Heating Up, Improved Fire Blast 2/2 y Precision. El enlace es la calculadora general, no una build precargada.",
+        "key": [
+          { "name": "Heating Up", "nameEs": null, "why": "Nuevo en Forever: cada crítico no periódico reduce 25 % el lanzamiento del siguiente Pyroblast, hasta 3 cargas." },
+          { "name": "Ignite", "nameEs": "Ignición", "why": "Daño en el tiempo tras cada crítico de Fuego; ahora es personal para cada mago." },
+          { "name": "Combustion", "nameEs": "Combustión", "why": "Garantiza críticos durante la ventana de ráfaga; requiere 3 puntos en Critical Mass." },
+          { "name": "Critical Mass", "nameEs": "Masa crítica", "why": "Principal fuente de crítico del árbol (3 puntos, 6 %)." },
+          { "name": "Improved Scorch", "nameEs": "Agostar mejorado", "why": "Acumula hasta 5 cargas de vulnerabilidad al Fuego en el objetivo." },
+          { "name": "Fire Power", "nameEs": null, "why": "Más daño de Fuego por cada efecto de Fuego en el objetivo, hasta 12 %." },
+          { "name": "Master of Elements", "nameEs": "Maestro de los elementos", "why": "Devuelve 30 % del maná en críticos de Fuego y Escarcha." },
+          { "name": "Accelerant", "nameEs": null, "why": "Reduce hasta 0,5 s el lanzamiento de Fireball y Frostfire Bolt." },
+          { "name": "Incineration", "nameEs": null, "why": "Crítico extra para Fire Blast, Scorch, Arcane Blast e Ice Lance (5 puntos, 10 %)." },
+          { "name": "Arcane Blast", "nameEs": "Explosión Arcana", "why": "En la build Fireball/Arcane se mantiene al menos una carga para potenciar el daño, sobre todo de Pyroblast." },
+          { "name": "Precision", "nameEs": null, "why": "Golpe con hechizos para llegar al tope." }
+        ],
+        "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/fire-mage/talents"
+      },
+      "rotation": [
+        "Scorch hasta tener 5 cargas de vulnerabilidad al Fuego en el jefe y renovarlas antes de que caigan.",
+        "Combustion con las 5 cargas puestas, junto con raciales, poción y Bloodlust/Heroism.",
+        "Pyroblast con 3 cargas de Heating Up (en la build con Arcane, renueva antes Arcane Blast si le queda menos de 1,5 s).",
+        "Fire Blast cuando esté disponible.",
+        "Arcane Missiles con Missile Barrage (build Fireball/Arcane).",
+        "Fireball como relleno (Frostfire Bolt en la build Shatter, usando Fingers of Frost).",
+        "Mana Ruby bajo 80 % de maná y Evocation bajo 10 %."
+      ],
+      "stats": [
+        "Golpe con hechizos (Hit) hasta 17 % contra jefes de banda",
+        "Daño con hechizos / daño de Fuego",
+        "Golpe crítico",
+        "Celeridad",
+        "Spell Piercing",
+        "Intelecto",
+        "Espíritu",
+        "Aguante"
+      ],
+      "consumables": [
+        { "name": "Flask of Supreme Power", "nameEs": "Frasco de poder supremo", "type": "frasco", "note": "Frasco recomendado." },
+        { "name": "Elixir of Fire Power", "nameEs": null, "type": "elixir", "note": "Elixir de daño de Fuego; los elixires se acumulan según la guía." },
+        { "name": "Greater Arcane Elixir", "nameEs": "Elixir Arcano superior", "type": "elixir", "note": "Daño con hechizos." },
+        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "Regeneración de maná." },
+        { "name": "Elixir of Sages", "nameEs": null, "type": "elixir", "note": "Elixir adicional listado por la guía." },
+        { "name": "Elixir of Greater Fortitude", "nameEs": null, "type": "elixir", "note": "Opción defensiva." },
+        { "name": "Baked Salmon", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
+        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción de daño; úsala con Combustion." },
+        { "name": "Major Mana Potion", "nameEs": "Poción de maná sublime", "type": "pocion", "note": "Poción de maná." },
+        { "name": "Major Healing Potion", "nameEs": "Poción de sanación sublime", "type": "pocion", "note": "Poción de vida." },
+        { "name": "Brilliant Wizard Oil", "nameEs": null, "type": "arma", "note": "Aceite para el arma." },
+        { "name": "Mana Ruby", "nameEs": "Rubí de maná", "type": "otro", "note": "Úsalo bajo 80 % de maná." },
+        { "name": "Scroll of Cat Familiar", "nameEs": null, "type": "otro", "note": "Pergamino listado por la guía." },
+        { "name": "Scroll of Protection IV", "nameEs": null, "type": "otro", "note": "Pergamino listado por la guía." },
+        { "name": "Scroll of Imbue Greater Flame", "nameEs": null, "type": "otro", "note": "Pergamino de imbuir sugerido para Fire." }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/class-guides/fire-mage",
+        "https://www.method.gg/wow-forever/class-guides/fire-mage/talents",
+        "https://www.method.gg/wow-forever/class-guides/fire-mage/rotation-and-playstyle",
+        "https://www.method.gg/wow-forever/class-guides/fire-mage/bis-gear-and-stats",
+        "https://www.method.gg/wow-forever/class-guides/fire-mage/enchants-and-consumables",
+        "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+        "https://wow.gg/meta/forever?boss=3338&raid=3002"
+      ]
+    },
+    {
+      "slug": "escarcha",
+      "name": "Escarcha",
+      "nameEn": "Frost",
+      "role": "ranged",
+      "raid": "nicho",
+      "summary": "Ciclo de Frostbolt para generar Fingers of Frost y gastarlo con Ice Lance, con Cone of Cold potenciado por Winter's Chill en la variante de banda. Es la especialización de mago con menos daño en bandas (última de 20 en los registros de Hyjal Summit del 19 de diciembre), pero aporta supervivencia con Ice Block, Ice Barrier y ralentizaciones.",
+      "talents": {
+        "notes": "Method lista tres variantes de nivel 60 sin reparto exacto por árbol. La de banda (CoC + Meditation) lleva Arcane Meditation 3/3 para el maná en peleas largas e Improved Cone of Cold 3/3, porque Cone of Cold entra en la rotación de un solo objetivo. La variante Incineration Pure ST lleva Missile Barrage 2/2 e Incineration 5/5 y es la de mayor daño contra objetivos que pueden congelarse. Todas comparten Ice Lance, Fingers of Frost, Winter's Chill 5/5, Shatter 3/3, Arcane Concentration 5/5, Precision 3/3 e Ice Barrier. El enlace es la calculadora general, no una build precargada.",
+        "key": [
+          { "name": "Fingers of Frost", "nameEs": "Dedos de Escarcha", "why": "Núcleo de la especialización junto con Ice Lance; permite tratar al objetivo como congelado." },
+          { "name": "Ice Lance", "nameEs": "Lanza de hielo", "why": "Hace 300 % de daño a objetivos congelados; comparte un enfriamiento de 8 s con Fire Blast." },
+          { "name": "Winter's Chill", "nameEs": null, "why": "Se acumula con Frostbolt e Ice Lance potenciado y aumenta el siguiente Cone of Cold." },
+          { "name": "Shatter", "nameEs": "Hacer añicos", "why": "Gran bonificación de crítico contra objetivos congelados." },
+          { "name": "Improved Cone of Cold", "nameEs": null, "why": "Más daño para Cone of Cold en la variante de banda." },
+          { "name": "Arcane Meditation", "nameEs": "Meditación Arcana", "why": "Sostiene el maná en peleas largas de banda." },
+          { "name": "Ice Barrier", "nameEs": "Barrera de hielo", "why": "Además de absorber daño, aumenta el daño de Escarcha al activarse; hay que mantenerla." },
+          { "name": "Arcane Concentration", "nameEs": "Concentración Arcana", "why": "Ahorro pasivo de maná." },
+          { "name": "Precision", "nameEs": null, "why": "Golpe con todos los hechizos." }
+        ],
+        "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/frost-mage/talents"
+      },
+      "rotation": [
+        "Mantén Ice Barrier activa si a la pelea le quedan más de 25 s.",
+        "Ice Lance con 2 cargas de Fingers of Frost (o con 1 si hay un Frostbolt en vuelo).",
+        "Variante de banda: Cone of Cold con 5 cargas de Winter's Chill.",
+        "Variante Incineration: Arcane Missiles cuando salte Missile Barrage.",
+        "Frostbolt como relleno.",
+        "Mana Ruby bajo 80 % de maná y Evocation bajo 20 %.",
+        "En área: Flamestrike si es seguro, luego Blizzard, Cone of Cold y Arcane Explosion."
+      ],
+      "stats": [
+        "Golpe con hechizos (Hit) hasta 17 % contra jefes de banda",
+        "Daño con hechizos / daño de Escarcha",
+        "Golpe crítico",
+        "Celeridad",
+        "Intelecto",
+        "Spell Piercing",
+        "Espíritu",
+        "Aguante"
+      ],
+      "consumables": [
+        { "name": "Flask of Supreme Power", "nameEs": "Frasco de poder supremo", "type": "frasco", "note": "Frasco recomendado." },
+        { "name": "Greater Arcane Elixir", "nameEs": "Elixir Arcano superior", "type": "elixir", "note": "Daño con hechizos; los elixires se acumulan según la guía." },
+        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "Regeneración de maná." },
+        { "name": "Elixir of Sages", "nameEs": null, "type": "elixir", "note": "Elixir adicional listado por la guía." },
+        { "name": "Elixir of Greater Fortitude", "nameEs": null, "type": "elixir", "note": "Opción defensiva." },
+        { "name": "Baked Salmon", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
+        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción de daño." },
+        { "name": "Major Mana Potion", "nameEs": "Poción de maná sublime", "type": "pocion", "note": "Poción de maná." },
+        { "name": "Major Healing Potion", "nameEs": "Poción de sanación sublime", "type": "pocion", "note": "Poción de vida." },
+        { "name": "Brilliant Wizard Oil", "nameEs": null, "type": "arma", "note": "Aceite para el arma." },
+        { "name": "Mana Ruby", "nameEs": "Rubí de maná", "type": "otro", "note": "Úsalo bajo 80 % de maná." },
+        { "name": "Scroll of Cat Familiar", "nameEs": null, "type": "otro", "note": "Pergamino listado por la guía." },
+        { "name": "Scroll of Protection IV", "nameEs": null, "type": "otro", "note": "Pergamino listado por la guía." },
+        { "name": "Scroll of Imbue Greater Frost", "nameEs": null, "type": "otro", "note": "Pergamino de imbuir sugerido para Frost." }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/class-guides/frost-mage/talents",
+        "https://www.method.gg/wow-forever/class-guides/frost-mage/rotation-and-playstyle",
+        "https://www.method.gg/wow-forever/class-guides/frost-mage/bis-gear-and-stats",
+        "https://www.method.gg/wow-forever/class-guides/frost-mage/enchants-and-consumables",
+        "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+        "https://wow.gg/meta/forever?boss=3338&raid=3002"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-17",
+      "title": "Hotfix 17 dic",
+      "items": [
+        "Arcane Wrath ahora se beneficia del racial gnomo Eureka! y del talento Arcane Subtlety.",
+        "Counterspell ahora se beneficia de Arcane Subtlety."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Hotfix 14 dic",
+      "items": [
+        "La probabilidad de aplicar Winter's Chill con Frostbolt ahora depende del tiempo de lanzamiento del Frostbolt usado respecto del tiempo de lanzamiento máximo."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Hotfix 11 dic",
+      "items": [
+        "Ice Barrier: valor base de los rangos 1 y 2 aumentado 20 % y del rango 3 un 10 %; el rango 4 no cambia.",
+        "Mana Shield: valor base de los rangos 1 a 4 aumentado 20 % y del rango 5 un 8 %; el rango 6 no cambia.",
+        "Fire Ward y Frost Ward: valor base de los rangos 1 a 3 aumentado 30 % y del rango 4 un 15 %; el rango 5 no cambia."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Hotfix 1 dic",
+      "items": [
+        "Frostfire Bolt ya no recibe el doble del beneficio de las cargas de Arcane Blast.",
+        "Se corrigió la forma en que Blizzard activa Clearcasting según el rango del hechizo.",
+        "Dos Pyroblast seguidos: el segundo ya no aprovecha indebidamente las cargas de Heating Up del primero.",
+        "Fingers of Frost ahora se calcula una vez por oleada de Blizzard en lugar de una vez por objetivo.",
+        "Frigid Power pasa a ser un efecto mágico y puede disiparse."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "Hotfix 13 nov",
+      "items": [
+        "Frost Nova ahora se rompe correctamente con el daño de efectos activados (procs) y de Blizzard."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "Hotfix 9 nov",
+      "items": [
+        "Los tics en el suelo de Flamestrike ya no consumen Clearcasting por error.",
+        "Arcane Concentration: la probabilidad de activación ahora se reparte correctamente entre el lanzamiento y cada proyectil (antes era 10 % en el lanzamiento y 10 % por proyectil)."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-06",
+      "title": "Hotfix 6 nov",
+      "items": [
+        "Se eliminó el hechizo Research, que los magos aprendían y perdían al reconectar; solo debe existir Study tras la misión correspondiente.",
+        "La duración del beneficio de Arcane Blast se corrigió a 18 segundos."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Cambios de clase previos al lanzamiento",
+      "items": [
+        "Frost Blast fue eliminado del juego.",
+        "Missile Barrage ahora se consume al comenzar la canalización de Arcane Missiles (antes al terminar) y pasó a la fila 2.",
+        "Arcane Resilience pasó a la fila 1 y admite hasta 3 puntos (armadura hasta 75 % del Intelecto).",
+        "Clearcasting no se consume con Arcane Missiles mientras Missile Barrage está activo; se corrigió que Arcane Missiles no lo activaba.",
+        "Arcane Focus eliminado; su efecto se fusionó con Precision en el árbol de Frost.",
+        "Arcane Blast: el aumento de costo de maná por carga baja de 175 % a 100 %, el daño con hechizos por carga baja de 15 % a 12 % del Intelecto y la duración sube a 18 s.",
+        "Incineration ahora admite 5 puntos para 10 % de crítico (antes 3 puntos para 6 %).",
+        "Improved Fireball pasa a llamarse Accelerant y también reduce hasta 0,5 s el lanzamiento de Arcane Wrath.",
+        "Critical Mass vuelve a un máximo de 3 puntos para 6 % de crítico (antes 5 puntos para 10 %).",
+        "Improved Fire Blast pasó a la fila 3.",
+        "Ignite ahora se aplica al daño de Flamestrike posterior al impacto inicial.",
+        "Piercing Ice eliminado.",
+        "Ice Barrier: al activarse aumenta 15 % el daño de Escarcha durante 1 minuto y otorga 5 % adicional mientras la barrera se mantiene.",
+        "Elemental Precision pasa a llamarse Precision: 3 puntos para 2/4/6 % de golpe con todos los hechizos.",
+        "Ice Lance ahora tiene un enfriamiento de 8 s compartido con Fire Blast y hace 300 % de daño a objetivos congelados.",
+        "Winter's Chill: la bonificación a Cone of Cold sube a 20 % por carga.",
+        "Frost Warding puede anular por completo el daño de un hechizo sin gastar Frost Ward, pierde la probabilidad de reflejo y aumenta la absorción de Ice Barrier y Frost Ward."
+      ],
+      "sourceUrl": "https://www.warcrafttavern.com/forever/news/wow-forever-pre-launch-class-changes-bug-fixes/"
+    }
+  ],
+  "sources": [
+    "https://worldofwarcraft.blizzard.com/en-us/news/24315281/",
+    "https://www.warcrafttavern.com/forever/news/wow-forever-pre-launch-class-changes-bug-fixes/",
+    "https://www.warcrafttavern.com/forever/guides/mage/",
+    "https://www.wowhead.com/forever/news/mage-and-shaman-class-deep-dive-for-world-of-warcraft-forever-383305",
+    "https://www.wowhead.com/forever/changes/talents/mage",
+    "https://www.wowhead.com/forever/news/wow-forever-official-development-notes-and-class-tuning-383704",
+    "https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-18-2026-world-of-warcraft-blizzard-news-24315281",
+    "https://warcraft.wiki.gg/wiki/Mage_abilities_(Forever)",
+    "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+    "https://wow.gg/meta/forever?boss=3338&raid=3002"
+  ]
+}

@@ -1,0 +1,136 @@
+---
+import Base from '../../layouts/Base.astro';
+import { classes, fecha, host, ROLE_LABEL, RAID_LABEL } from '../../lib/data.js';
+
+export function getStaticPaths() {
+  return classes.map((c) => ({ params: { slug: c.slug }, props: { c } }));
+}
+const { c } = Astro.props;
+---
+<Base title={c.name} description={`${c.name} en WoW Forever: specs de raid, talentos, consumibles, equipo e historial de cambios.`}>
+  <div class="page" style={`--c:${c.color}`}>
+    <p class="crumb"><a href="/clases/">Clases</a></p>
+    <header>
+      <h1 style="color:var(--c)">{c.name}</h1>
+      <p class="lead">{c.summary}</p>
+      <dl class="facts">
+        <dt>Roles</dt><dd>{c.roles.map((r) => ROLE_LABEL[r] ?? r).join(', ')}</dd>
+        <dt>Specs</dt><dd>{c.specs.map((s) => s.name).join(', ')}</dd>
+        <dt>Último cambio</dt><dd>{c.changes[0] ? fecha(c.changes[0].date) : 'Sin registros'}</dd>
+      </dl>
+    </header>
+
+    <nav class="jump" aria-label="En esta página">
+      {c.specs.map((s) => <a href={`#${s.slug}`}>{s.name}</a>)}
+      {c.bis.length > 0 && <a href="#equipo">Equipo</a>}
+      <a href="#cambios">Cambios</a>
+    </nav>
+
+    <div class="sec">
+      {c.specs.map((s) => (
+        <section class="block" id={s.slug}>
+          <div class="head">
+            <h3>{s.name}</h3>
+            <p class="lead">{ROLE_LABEL[s.role] ?? s.role}</p>
+            <p><span class={`tag ${s.raid === 'meta' ? 'on' : ''}`}>{RAID_LABEL[s.raid] ?? 'Sin datos de raid'}</span></p>
+            <p>{s.summary}</p>
+          </div>
+          <div class="body">
+            <div>
+              <h4>Talentos</h4>
+              {s.talents.notes ? <p>{s.talents.notes}</p> : <p class="src">Sin build confirmada todavía.</p>}
+              {(s.talents.key ?? []).length > 0 && (
+                <dl class="defs" style="margin-block-start:1rem">
+                  {s.talents.key.map((t) => (<><dt>{t.name}</dt><dd>{t.why}</dd></>))}
+                </dl>
+              )}
+              {s.talents.calculatorUrl && (
+                <p style="margin-block-start:1rem"><a class="btn plain" href={s.talents.calculatorUrl} rel="noopener">Abrir la calculadora de talentos</a></p>
+              )}
+            </div>
+
+            {(s.rotation.length > 0 || s.stats.length > 0) && (
+              <div class="cols2">
+                {s.rotation.length > 0 && (
+                  <div>
+                    <h4>Prioridad en combate</h4>
+                    <ol class="steps">{s.rotation.map((r) => <li>{r}</li>)}</ol>
+                  </div>
+                )}
+                {s.stats.length > 0 && (
+                  <div>
+                    <h4>Estadísticas, por orden</h4>
+                    <ol class="steps">{s.stats.map((r) => <li>{r}</li>)}</ol>
+                  </div>
+                )}
+              </div>
+            )}
+
+            {s.consumables.length > 0 && (
+              <div>
+                <h4>Consumibles</h4>
+                <div class="scroll">
+                  <table>
+                    <thead><tr><th>Objeto</th><th>Tipo</th><th>Para qué</th></tr></thead>
+                    <tbody>{s.consumables.map((k) => <tr><td>{k.name}</td><td>{k.type}</td><td>{k.note}</td></tr>)}</tbody>
+                  </table>
+                </div>
+              </div>
+            )}
+
+            {s.sources.length > 0 && <p class="src">Fuentes: {s.sources.map((u) => <a href={u} rel="noopener">{host(u)}</a>)}</p>}
+          </div>
+        </section>
+      ))}
+    </div>
+
+    {c.bis.length > 0 && (
+      <section class="sec" id="equipo">
+        <h2>Equipo recomendado</h2>
+        <p class="lead" style="margin-block-end:1.5rem">Listas tomadas de guías de terceros. El botín de las raids todavía se está confirmando, así que revisa cada objeto en el juego antes de gastar puntos o reservas.</p>
+        {c.bis.map((b) => (
+          <details>
+            <summary>{b.name}{b.role ? ` · ${ROLE_LABEL[b.role] ?? b.role}` : ''}</summary>
+            {b.notes && <p class="note" style="margin-block-end:1rem">{b.notes}</p>}
+            <div class="cols2">
+              {[['Antes de raid', b.preRaid], ['De las raids actuales', b.raid]].map(([label, items]) => (items ?? []).length > 0 && (
+                <div class="scroll">
+                  <h4 style="margin-block-end:.5rem">{label}</h4>
+                  <table>
+                    <thead><tr><th>Hueco</th><th>Objeto</th><th>De dónde sale</th></tr></thead>
+                    <tbody>{items.map((i) => <tr><td>{i.slot}</td><td>{i.item}</td><td>{i.source}</td></tr>)}</tbody>
+                  </table>
+                </div>
+              ))}
+            </div>
+            {(b.enchants ?? []).length > 0 && (
+              <div class="scroll" style="margin-block-start:1rem">
+                <h4 style="margin-block-end:.5rem">Encantamientos</h4>
+                <table><tbody>{b.enchants.map((e) => <tr><td>{e.slot}</td><td>{e.enchant}</td></tr>)}</tbody></table>
+              </div>
+            )}
+            {b.sourceUrl && <p class="src" style="margin-block-start:.8rem">Fuente: <a href={b.sourceUrl} rel="noopener">{host(b.sourceUrl)}</a></p>}
+          </details>
+        ))}
+      </section>
+    )}
+
+    <section class="sec" id="cambios">
+      <h2>Historial de cambios</h2>
+      <p class="lead" style="margin-block-end:1.5rem">Resumido de Wowhead y de las notas de Blizzard. Se actualiza cada noche a las 12.</p>
+      <div class="records">
+        {c.changes.length === 0 && <p class="empty">Todavía no hay cambios registrados para esta clase.</p>}
+        {c.changes.map((ch) => (
+          <article>
+            <p class="when">{fecha(ch.date)}</p>
+            <div>
+              <p><strong>{ch.title}</strong></p>
+              <ul style="margin-block-start:.4rem">{ch.items.map((i) => <li>{i}</li>)}</ul>
+              {ch.sourceUrl && <p class="src" style="margin-block-start:.4rem"><a href={ch.sourceUrl} rel="noopener">Fuente: {host(ch.sourceUrl)}</a></p>}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  </div>
+</Base>

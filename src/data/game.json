@@ -1,0 +1,295 @@
+{
+  "launch": "2026-11-04",
+  "levelCap": 60,
+  "raidsOpen": "2026-12-09",
+  "roadmap": [
+    {
+      "when": "2026-11-04",
+      "what": "Lanzamiento de World of Warcraft: Forever (23:00 UTC; 5 de noviembre en algunas regiones). Nivel máximo 60, sin aumentos previstos.",
+      "sourceUrl": "https://warcraft.wiki.gg/wiki/WoW_Forever"
+    },
+    {
+      "when": "2026-12-09",
+      "what": "Apertura de las tres primeras bandas: Barrow Deeps (10), Hyjal Summit (20) y Onyxia's Lair (40).",
+      "sourceUrl": "https://news.blizzard.com/en-us/article/24320506"
+    },
+    {
+      "when": "2027-02-04",
+      "what": "Lanzamiento del modo de reglas Hardcore.",
+      "sourceUrl": "https://warcraft.wiki.gg/wiki/WoW_Forever"
+    },
+    {
+      "when": "Primavera 2027",
+      "what": "Dos bandas nuevas (una de 10 y una de 20 jugadores), dos mazmorras nuevas, misiones y zona jugable nuevas, una cadena legendaria y renovación de la temporada JcJ.",
+      "sourceUrl": "https://warcraft.wiki.gg/wiki/WoW_Forever"
+    },
+    {
+      "when": "Verano 2027",
+      "what": "Una banda icónica renovada y una banda nueva, más contenido de mundo, dos mazmorras nuevas, renovación de la temporada JcJ y actualizaciones de profesiones y de Legacy.",
+      "sourceUrl": "https://warcraft.wiki.gg/wiki/WoW_Forever"
+    }
+  ],
+  "raidConsumables": [
+    {
+      "name": "Flask of the Titans",
+      "nameEs": null,
+      "type": "frasco",
+      "effect": "+1200 de vida máxima durante 2 horas; persiste tras morir. Solo un frasco activo a la vez.",
+      "who": "Tanques"
+    },
+    {
+      "name": "Flask of Distilled Wisdom",
+      "nameEs": null,
+      "type": "frasco",
+      "effect": "+2000 de maná máximo durante 2 horas; persiste tras morir.",
+      "who": "Sanadores"
+    },
+    {
+      "name": "Flask of Supreme Power",
+      "nameEs": null,
+      "type": "frasco",
+      "effect": "+150 de daño con hechizos durante 2 horas; persiste tras morir.",
+      "who": "DPS lanzadores de hechizos"
+    },
+    {
+      "name": "Flask of Natural Accuracy / Aggression / Precision / Swiftness",
+      "nameEs": null,
+      "type": "frasco",
+      "effect": "Frascos nuevos de Forever: darían un 2 % de bonificación que solo funciona en Mount Hyjal, Hyjal Summit y Barrow Deeps, más aguante en cualquier lugar. Datos del cliente, sin verificar en el juego.",
+      "who": "Según especialización (sin confirmar)"
+    },
+    {
+      "name": "Elixir of the Mongoose",
+      "nameEs": null,
+      "type": "elixir",
+      "effect": "+25 de agilidad y +2 % de golpe crítico. Los elixires se pierden al morir.",
+      "who": "DPS físico y tanques"
+    },
+    {
+      "name": "Elixir of the Grizzly",
+      "nameEs": null,
+      "type": "elixir",
+      "effect": "+25 de fuerza y +2 % de golpe crítico.",
+      "who": "DPS cuerpo a cuerpo de fuerza"
+    },
+    {
+      "name": "Elixir of the Owl",
+      "nameEs": null,
+      "type": "elixir",
+      "effect": "+25 de intelecto y +2 % de golpe crítico.",
+      "who": "Lanzadores de hechizos"
+    },
+    {
+      "name": "Elixir of Brute Force",
+      "nameEs": null,
+      "type": "elixir",
+      "effect": "+18 de fuerza y +18 de aguante durante 1 hora.",
+      "who": "Cuerpo a cuerpo y tanques"
+    },
+    {
+      "name": "Elixir of the Phalanx",
+      "nameEs": null,
+      "type": "elixir",
+      "effect": "+400 de vida máxima y +500 de armadura.",
+      "who": "Tanques"
+    },
+    {
+      "name": "Major Troll's Blood Elixir",
+      "nameEs": null,
+      "type": "elixir",
+      "effect": "Regenera 20 de vida cada 5 segundos durante 1 hora.",
+      "who": "Tanques"
+    },
+    {
+      "name": "Greater Cleric's Elixir",
+      "nameEs": null,
+      "type": "elixir",
+      "effect": "+40 de sanación.",
+      "who": "Sanadores"
+    },
+    {
+      "name": "Greater Mageblood Elixir",
+      "nameEs": null,
+      "type": "elixir",
+      "effect": "Regenera 20 de maná cada 5 segundos.",
+      "who": "Sanadores y lanzadores"
+    },
+    {
+      "name": "Greater Arcane Elixir",
+      "nameEs": null,
+      "type": "elixir",
+      "effect": "+35 de daño con hechizos durante 1 hora.",
+      "who": "DPS lanzadores de hechizos"
+    },
+    {
+      "name": "Elixir of Shadow Power",
+      "nameEs": null,
+      "type": "elixir",
+      "effect": "+40 de daño de sombras.",
+      "who": "Brujos y sacerdotes Shadow"
+    },
+    {
+      "name": "Elixir of Nature Power",
+      "nameEs": null,
+      "type": "elixir",
+      "effect": "+40 de daño de naturaleza.",
+      "who": "Chamanes Elemental y druidas Balance"
+    },
+    {
+      "name": "Elixir of Fire Power",
+      "nameEs": null,
+      "type": "elixir",
+      "effect": "+10 de daño de fuego.",
+      "who": "Magos Fire"
+    },
+    {
+      "name": "Elixir of Frost Power",
+      "nameEs": null,
+      "type": "elixir",
+      "effect": "+15 de daño de escarcha.",
+      "who": "Magos Frost"
+    },
+    {
+      "name": "Distilled Firewater",
+      "nameEs": null,
+      "type": "elixir",
+      "effect": "+35 de poder de ataque durante 20 minutos. No se acumula con Winterfall Firewater.",
+      "who": "DPS físico"
+    },
+    {
+      "name": "Smoked Desert Dumplings",
+      "nameEs": null,
+      "type": "comida",
+      "effect": "+20 de fuerza (bufo Bien alimentado; solo una comida activa a la vez).",
+      "who": "DPS cuerpo a cuerpo de fuerza"
+    },
+    {
+      "name": "Swiftstrike Steak",
+      "nameEs": null,
+      "type": "comida",
+      "effect": "+20 de agilidad.",
+      "who": "DPS de agilidad"
+    },
+    {
+      "name": "Savory Turtle Stew",
+      "nameEs": null,
+      "type": "comida",
+      "effect": "+20 de aguante.",
+      "who": "Tanques"
+    },
+    {
+      "name": "Sage's Tea",
+      "nameEs": null,
+      "type": "comida",
+      "effect": "+44 de sanación.",
+      "who": "Sanadores"
+    },
+    {
+      "name": "Lobster Stew",
+      "nameEs": null,
+      "type": "comida",
+      "effect": "+28 de daño con hechizos.",
+      "who": "DPS lanzadores de hechizos"
+    },
+    {
+      "name": "Elemental Sharpening Stone",
+      "nameEs": null,
+      "type": "mejora de arma",
+      "effect": "+2 % de golpe crítico cuerpo a cuerpo y a distancia durante 30 minutos.",
+      "who": "DPS físico"
+    },
+    {
+      "name": "Brilliant Wizard Oil",
+      "nameEs": null,
+      "type": "mejora de arma",
+      "effect": "+36 de daño y sanación con hechizos y +1 % de crítico con hechizos durante 30 minutos.",
+      "who": "DPS lanzadores de hechizos"
+    },
+    {
+      "name": "Brilliant Mana Oil",
+      "nameEs": null,
+      "type": "mejora de arma",
+      "effect": "Regenera 15 de maná cada 5 segundos y +30 de sanación durante 30 minutos.",
+      "who": "Sanadores"
+    },
+    {
+      "name": "Major Mana Potion",
+      "nameEs": null,
+      "type": "poción",
+      "effect": "Restaura 1350-2250 de maná. Las pociones comparten un tiempo de reutilización de 2 minutos.",
+      "who": "Usuarios de maná"
+    },
+    {
+      "name": "Major Frenzy Potion",
+      "nameEs": null,
+      "type": "poción",
+      "effect": "+80 de poder de ataque durante 30 segundos.",
+      "who": "DPS físico"
+    },
+    {
+      "name": "Mighty Rage Potion",
+      "nameEs": null,
+      "type": "poción",
+      "effect": "Restaura 45-75 de ira y +60 de fuerza durante 20 segundos.",
+      "who": "Guerreros"
+    },
+    {
+      "name": "Major Spellblasting Potion",
+      "nameEs": null,
+      "type": "poción",
+      "effect": "+47 de daño con hechizos durante 30 segundos.",
+      "who": "DPS lanzadores de hechizos"
+    },
+    {
+      "name": "Major Mender's Potion",
+      "nameEs": null,
+      "type": "poción",
+      "effect": "+88 de sanación durante 30 segundos.",
+      "who": "Sanadores"
+    },
+    {
+      "name": "Greater Stoneshield Potion",
+      "nameEs": null,
+      "type": "poción",
+      "effect": "+2000 de armadura durante 2 minutos.",
+      "who": "Tanques"
+    },
+    {
+      "name": "Greater Fire Protection Potion",
+      "nameEs": null,
+      "type": "poción",
+      "effect": "Absorbe 1950-3250 de daño de fuego durante 2 minutos. Útil en Onyxia y, según reportes, en Umbrinoth.",
+      "who": "Toda la banda"
+    },
+    {
+      "name": "Magic Resistance Potion",
+      "nameEs": null,
+      "type": "poción",
+      "effect": "+50 a todas las resistencias durante 3 minutos.",
+      "who": "Toda la banda"
+    },
+    {
+      "name": "Dark Rune / Demonic Rune",
+      "nameEs": null,
+      "type": "runa",
+      "effect": "Restaura 900-1500 de maná a cambio de 600-1000 de vida. Tiempo de reutilización propio de 2 minutos, compartido con piedras de salud.",
+      "who": "Usuarios de maná"
+    },
+    {
+      "name": "World buffs",
+      "nameEs": null,
+      "type": "bufo de mundo",
+      "effect": "Los bufos de mundo se eliminan al entrar a una banda, por lo que no tienen efecto en los encuentros. El Chronoboon Displacer solo es útil en el mundo abierto y en mazmorras.",
+      "who": "Nadie (no aplican en banda)"
+    }
+  ],
+  "sources": [
+    "https://warcraft.wiki.gg/wiki/WoW_Forever",
+    "https://worldofwarcraft.blizzard.com/en-us/news/24303009/world-of-warcraft-forever-raid-overview-locations-raid-sizes-and-attunement",
+    "https://news.blizzard.com/es-mx/article/24303009/",
+    "https://news.blizzard.com/en-us/article/24320506",
+    "https://www.warcrafttavern.com/forever/guides/raids/",
+    "https://rankedboost.com/world-of-warcraft/forever/raids/raid-prep/",
+    "https://frostyboost.com/blog/guides/wow-forever-hyjal-summit-raid-guide"
+  ]
+}

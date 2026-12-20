@@ -1,0 +1,115 @@
+---
+import Base from '../../layouts/Base.astro';
+import Video from '../../components/Video.astro';
+import { raids, fecha, host } from '../../lib/data.js';
+
+export function getStaticPaths() {
+  return raids.map((r) => ({ params: { slug: r.slug }, props: { raid: r } }));
+}
+const { raid } = Astro.props;
+---
+<Base title={raid.name} description={`Guía de ${raid.name} en WoW Forever: ${raid.bosses.length} jefes con tácticas por rol y video.`}>
+  <div class="page">
+    <p class="crumb"><a href="/raids/">Raids</a></p>
+    <header>
+      <h1>{raid.name}</h1>
+      <p class="lead">{raid.summary}</p>
+      <dl class="facts">
+        {raid.nameEs && <><dt>En español</dt><dd>{raid.nameEs}</dd></>}
+        {raid.size && <><dt>Tamaño</dt><dd>{raid.size} jugadores</dd></>}
+        {raid.location && <><dt>Entrada</dt><dd>{raid.location}</dd></>}
+        {raid.lockout && <><dt>Reinicio</dt><dd>{raid.lockout}</dd></>}
+        {raid.release && <><dt>Abrió</dt><dd>{fecha(raid.release)}</dd></>}
+      </dl>
+    </header>
+
+    <nav class="jump" aria-label="Jefes">
+      {raid.bosses.map((b) => <a href={`#${b.slug}`}>{b.name}</a>)}
+    </nav>
+
+    {(raid.attunement || raid.prep.length > 0) && (
+      <section class="sec cols2">
+        {raid.attunement && (
+          <div>
+            <h2 style="font-size:clamp(1.4rem,2.2vw,2.2rem);margin-block-end:.8rem">Cómo entrar</h2>
+            <p>{raid.attunement}</p>
+          </div>
+        )}
+        {raid.prep.length > 0 && (
+          <div>
+            <h2 style="font-size:clamp(1.4rem,2.2vw,2.2rem);margin-block-end:.8rem">Antes de entrar</h2>
+            <ul class="bullets">{raid.prep.map((p) => <li>{p}</li>)}</ul>
+          </div>
+        )}
+      </section>
+    )}
+
+    <div class="sec">
+      {raid.bosses.map((b, i) => (
+        <section class="block" id={b.slug}>
+          <div class="head">
+            <p class="lead">Jefe {b.order ?? i + 1}</p>
+            <h3>{b.name}</h3>
+            {b.nameEs && <p class="lead">{b.nameEs}</p>}
+            <p>{b.summary}</p>
+          </div>
+          <div class="body">
+            {b.video
+              ? <Video id={b.video.id} title={b.video.title} />
+              : <p class="src">Este jefe todavía no tiene video en el canal.</p>}
+
+            {b.abilities.length > 0 && (
+              <div>
+                <h4>Habilidades</h4>
+                <dl class="defs">
+                  {b.abilities.map((a) => (<><dt>{a.name}</dt><dd>{a.what}</dd></>))}
+                </dl>
+              </div>
+            )}
+
+            {b.phases.length > 0 && (
+              <div>
+                <h4>Fases</h4>
+                <div class="cols2">
+                  {b.phases.map((p) => (
+                    <div>
+                      <p><strong>{p.name}</strong></p>
+                      <ul class="bullets" style="margin-block-start:.4rem">{(p.notes ?? []).map((n) => <li>{n}</li>)}</ul>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {(b.tanks.length + b.healers.length + b.dps.length) > 0 && (
+              <div class="cols">
+                {[['Tanques', b.tanks], ['Sanadores', b.healers], ['DPS', b.dps]].map(([label, tips]) => tips.length > 0 && (
+                  <div>
+                    <h4>{label}</h4>
+                    <ul class="bullets">{tips.map((t) => <li>{t}</li>)}</ul>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {b.loot.length > 0 && (
+              <details>
+                <summary>Botín destacado ({b.loot.length})</summary>
+                <div class="scroll">
+                  <table>
+                    <thead><tr><th>Objeto</th><th>Hueco</th><th>Para</th></tr></thead>
+                    <tbody>{b.loot.map((l) => <tr><td>{l.name}</td><td>{l.slot}</td><td>{l.for}</td></tr>)}</tbody>
+                  </table>
+                </div>
+              </details>
+            )}
+          </div>
+        </section>
+      ))}
+    </div>
+
+    {raid.sources.length > 0 && (
+      <p class="src sec">Fuentes: {raid.sources.map((s) => <a href={s} rel="noopener">{host(s)}</a>)}</p>
+    )}
+  </div>
+</Base>

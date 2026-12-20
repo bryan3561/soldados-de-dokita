@@ -1,0 +1,1979 @@
+{
+  "slug": "hyjal-summit",
+  "name": "Hyjal Summit",
+  "nameEs": "Cima Hyjal",
+  "size": 20,
+  "location": "Cima de Mount Hyjal (Monte Hyjal), cerca del Árbol del Mundo Nordrassil; entrada junto a Summit of Eternity, aprox. 89, 32, en el lado oeste de The Rootspire",
+  "release": "2026-12-09",
+  "lockout": "semanal (NA/LatAm: martes 7:00 a. m. PST; Europa: miércoles 5:00 a. m. CET)",
+  "attunement": "No requiere armonización ni reputación.",
+  "summary": "Banda nueva de 20 jugadores y 13 jefes que explora las secuelas de la batalla contra Archimonde en el Monte Hyjal. Tras el guardián inicial, Bandalar, se abren tres alas de tres jefes cada una (The Undergrove al norte, Verdant Labyrinth al este y Southern Peaks al sur) que pueden hacerse en cualquier orden. Al limpiar las tres se abre el descenso a The Rootspire, con los tres jefes finales. Completar los 13 otorga el desafío de Legacy \"Conqueror of the Wilds\".",
+  "prep": [
+    "Composición recomendada: 2 tanques, 4-5 sanadores y el resto DPS. Un tercer tanque es útil en Council of Thorns y Time-Lost Battalion.",
+    "Hay mucho daño de naturaleza (Bandalar, Ancient of Decay, Old Gloomlurker, Sylvestris, Nythus): contar con resistencia a la naturaleza de chamán o cazador.",
+    "Resistencia a las sombras de sacerdote o paladín para Kathris the Haunted y Anara Chillwind; resistencia a la escarcha de paladín o chamán para Tracker Stillwind.",
+    "Cubrir todos los tipos de disipación: magia, maldición, veneno y enfermedad, además de purgas ofensivas para Council of Thorns.",
+    "Herramientas contra el miedo (Fear Ward, Tremor Totem) para Kathris y The Wild King.",
+    "Los cazadores aprenden Tranquilizing Shot con el tomo que suelta Tracker Stillwind; se usa después en Council of Thorns.",
+    "Las fichas de tier salen de Kathris the Haunted (hombros), Tracker Stillwind (botas) y The Wild King (pecho).",
+    "Los world buffs se eliminan al entrar. Varios videos de la primera semana son anteriores a reducciones fuertes de vida y daño, así que sus números pueden no coincidir."
+  ],
+  "bosses": [
+    {
+      "slug": "bandalar",
+      "name": "Bandalar",
+      "nameEs": null,
+      "order": 1,
+      "summary": "Guardián de la cima y primer jefe obligatorio; al caer se abren las tres alas. Combina un cono frontal, raíces, marcas de rayo y oleadas de siete Treants.",
+      "abilities": [
+        {
+          "name": "Wild Slash",
+          "nameEs": null,
+          "what": "Cono frontal grande (15 yardas) de daño de naturaleza. Solo el tanque principal debe estar delante."
+        },
+        {
+          "name": "Entangling Roots",
+          "nameEs": null,
+          "what": "Enraíza a 5 jugadores y les hace daño de naturaleza durante varios segundos. Se disipa (magia) para liberarlos."
+        },
+        {
+          "name": "Heaven's Wrath",
+          "nameEs": null,
+          "what": "Perjuicio no disipable sobre 3 jugadores; al expirar cae un rayo en 10 yardas alrededor de cada uno. Los marcados deben separarse entre sí y del grupo: las zonas superpuestas matan."
+        },
+        {
+          "name": "Force of Nature",
+          "nameEs": null,
+          "what": "Canalización larga que invoca 7 Treants (unos 35.1k de vida cada uno). El segundo tanque los junta y se eliminan con daño en área antes de la siguiente tanda."
+        }
+      ],
+      "phases": [],
+      "tanks": [
+        "El tanque principal mantiene al jefe de espaldas a la banda.",
+        "El segundo tanque recoge los Treants tras cada Force of Nature."
+      ],
+      "healers": [
+        "Se recomiendan 4-5 sanadores.",
+        "Disipar Entangling Roots con rapidez.",
+        "Pedir resistencia a la naturaleza de banda a un chamán o cazador."
+      ],
+      "dps": [
+        "Nadie delante del jefe.",
+        "Con Heaven's Wrath, alejarse de los demás.",
+        "Cambiar a daño en área sobre los Treants."
+      ],
+      "loot": [
+        {
+          "name": "Bandalar's Grasp",
+          "slot": "Arma de puño (una mano)",
+          "for": null
+        },
+        {
+          "name": "Belt of Fallen Kingdoms",
+          "slot": "Cintura (placas)",
+          "for": null
+        },
+        {
+          "name": "Drape of the Black Thorn",
+          "slot": "Espalda",
+          "for": null
+        },
+        {
+          "name": "Dreamcaller's Visage",
+          "slot": "Cabeza (malla)",
+          "for": null
+        },
+        {
+          "name": "Dreampiercer",
+          "slot": "Arma de asta",
+          "for": null
+        },
+        {
+          "name": "Eskhandar's Left Claw",
+          "slot": "Arma de puño (mano secundaria)",
+          "for": null
+        },
+        {
+          "name": "Grovewalker Treads",
+          "slot": "Pies (cuero)",
+          "for": null
+        },
+        {
+          "name": "Ironoak Breastplate",
+          "slot": "Pecho (placas)",
+          "for": null
+        },
+        {
+          "name": "Longwatch Handguards",
+          "slot": "Manos (malla)",
+          "for": null
+        },
+        {
+          "name": "Mantle of the Greatstag",
+          "slot": "Hombros (cuero)",
+          "for": null
+        },
+        {
+          "name": "Moonwake Bands",
+          "slot": "Muñecas (tela)",
+          "for": null
+        },
+        {
+          "name": "Moonwoven Leggings",
+          "slot": "Piernas (tela)",
+          "for": null
+        },
+        {
+          "name": "Rootbreaker Boots",
+          "slot": "Pies (placas)",
+          "for": null
+        },
+        {
+          "name": "Seed of Eternity",
+          "slot": "Abalorio",
+          "for": null
+        },
+        {
+          "name": "Starbreaker Gauntlets",
+          "slot": "Manos (malla)",
+          "for": null
+        },
+        {
+          "name": "Stormroot Bindings",
+          "slot": "Muñecas (malla)",
+          "for": null
+        },
+        {
+          "name": "Vest of the Lightless Sky",
+          "slot": "Pecho (cuero)",
+          "for": null
+        },
+        {
+          "name": "Votive Ring",
+          "slot": "Dedo",
+          "for": null
+        },
+        {
+          "name": "Wildkeeper's Cord",
+          "slot": "Cintura (cuero)",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/bandalar/",
+        "https://www.method.gg/wow-forever/raids/hyjal-summit/bandalar"
+      ]
+    },
+    {
+      "slug": "ancient-of-decay",
+      "name": "Ancient of Decay",
+      "nameEs": null,
+      "order": 2,
+      "summary": "Árbol guardián corrompido que abre el ala Verdant Labyrinth (este). Pelea de un solo objetivo, sin esbirros, marcada por enfermedades, daño de naturaleza y hongos que brotan bajo los jugadores.",
+      "abilities": [
+        {
+          "name": "Rotting Breath",
+          "nameEs": null,
+          "what": "Cono frontal que aplica un perjuicio acumulable de -25 % de sanación recibida, no disipable. Solo el tanque activo delante; obliga a cambiar de tanque."
+        },
+        {
+          "name": "Mycosis",
+          "nameEs": null,
+          "what": "Enfermedad sobre jugadores al azar (incluidos tanques) con daño de naturaleza periódico. Hay que limpiarla."
+        },
+        {
+          "name": "Spore-Scarred",
+          "nameEs": null,
+          "what": "Perjuicio acumulable que aumenta 20 % el daño de naturaleza recibido; quien lo tenga es muy vulnerable a Mycosis y Putrefaction."
+        },
+        {
+          "name": "Putrefaction",
+          "nameEs": null,
+          "what": "La mecánica más peligrosa: lanzamiento largo que hace brotar hongos de área donde estaba cada jugador al empezar. Moverse apenas comience."
+        }
+      ],
+      "phases": [],
+      "tanks": [
+        "Dos tanques alternándose para dejar caer Rotting Breath.",
+        "También pueden recibir Mycosis y Spore-Scarred: necesitan curación constante."
+      ],
+      "healers": [
+        "Cinco sanadores recomendados.",
+        "Prioridad a limpiar Mycosis.",
+        "Contar con sanación reducida sobre el tanque con acumulaciones.",
+        "Pedir resistencia a la naturaleza de banda a un chamán o cazador."
+      ],
+      "dps": [
+        "Daño fuerte a un solo objetivo.",
+        "Agrupados sin apretarse; salir del punto inicial en cada Putrefaction."
+      ],
+      "loot": [
+        {
+          "name": "Blightbark Hauberk",
+          "slot": "Pecho (malla)",
+          "for": null
+        },
+        {
+          "name": "Decayer's Drape",
+          "slot": "Espalda",
+          "for": null
+        },
+        {
+          "name": "Dynastic Breastplate",
+          "slot": "Pecho (placas)",
+          "for": null
+        },
+        {
+          "name": "Fallen Grove Sabatons",
+          "slot": "Pies (placas)",
+          "for": null
+        },
+        {
+          "name": "Gloves of Unbound Thought",
+          "slot": "Manos (cuero)",
+          "for": null
+        },
+        {
+          "name": "Grips of Fading Life",
+          "slot": "Manos (placas)",
+          "for": null
+        },
+        {
+          "name": "Hood of Twisted Renewal",
+          "slot": "Cabeza (tela)",
+          "for": null
+        },
+        {
+          "name": "Kaldorei Resistance Leggings",
+          "slot": "Piernas (malla)",
+          "for": null
+        },
+        {
+          "name": "Leggings of Forgotten Duty",
+          "slot": "Piernas (cuero)",
+          "for": null
+        },
+        {
+          "name": "Mask of Festering Madness",
+          "slot": "Cabeza (cuero)",
+          "for": null
+        },
+        {
+          "name": "Robe of Withered Boughs",
+          "slot": "Pecho (tela)",
+          "for": null
+        },
+        {
+          "name": "Rootbound Girdle",
+          "slot": "Cintura (placas)",
+          "for": null
+        },
+        {
+          "name": "Seed of Unreason",
+          "slot": "Cuello",
+          "for": null
+        },
+        {
+          "name": "Shawl of the Seventh Vision",
+          "slot": "Cabeza (tela)",
+          "for": null
+        },
+        {
+          "name": "Sporebloom Bracers",
+          "slot": "Muñecas (cuero)",
+          "for": null
+        },
+        {
+          "name": "Thornrot Treads",
+          "slot": "Pies (malla)",
+          "for": null
+        },
+        {
+          "name": "Valiant's Waistguard",
+          "slot": "Cintura (placas)",
+          "for": null
+        },
+        {
+          "name": "Wyr'raendor, the Rotcleaver",
+          "slot": "Hacha de dos manos",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/ancient-of-decay/",
+        "https://www.method.gg/wow-forever/raids/hyjal-summit/ancient-of-decay"
+      ]
+    },
+    {
+      "slug": "time-lost-battalion",
+      "name": "Time-Lost Battalion",
+      "nameEs": null,
+      "order": 3,
+      "summary": "Encuentro de tres jefes que rotan: Vaelorian, Basaltus y Astraea, cada uno activo dos veces, con momentos en que coinciden dos a la vez. Además aparecen esbirros en grupos de tres durante toda la pelea.",
+      "abilities": [
+        {
+          "name": "Metamorphosis",
+          "nameEs": null,
+          "what": "Vaelorian se transforma en demonio y empieza a usar Chaotic Attack."
+        },
+        {
+          "name": "Chaos Brand",
+          "nameEs": null,
+          "what": "Vaelorian marca al tanque: daño de fuego periódico y parches de Fel Fire a sus pies. El tanque debe moverse sin parar."
+        },
+        {
+          "name": "Fel Fire",
+          "nameEs": null,
+          "what": "Parches en el suelo con daño de fuego periódico. No pisarlos."
+        },
+        {
+          "name": "Fel Kindling",
+          "nameEs": null,
+          "what": "Daño de fuego periódico a jugadores cercanos. Es mágico: disipar."
+        },
+        {
+          "name": "Chaotic Attack",
+          "nameEs": null,
+          "what": "Meteoros viles sobre jugadores al azar con daño en radio pequeño. Separarse un poco."
+        },
+        {
+          "name": "Boulder Toss",
+          "nameEs": null,
+          "what": "Basaltus hace rodar una roca hacia delante: daño físico y empujón. Se esquiva."
+        },
+        {
+          "name": "Avalanche Wave",
+          "nameEs": null,
+          "what": "Daño físico a toda la banda que además lanza a todos por el aire. No se evita; los sanadores deben anticiparlo."
+        },
+        {
+          "name": "Curse of the Mountain",
+          "nameEs": null,
+          "what": "Enraíza al objetivo con daño de sombras periódico. Quitar con disipación de maldiciones."
+        },
+        {
+          "name": "Arcane Bloom",
+          "nameEs": null,
+          "what": "Astraea aplica daño arcano en el tiempo a jugadores al azar; al disiparlo explota en área. El afectado sale del grupo antes de ser limpiado."
+        },
+        {
+          "name": "Phasic Rend",
+          "nameEs": null,
+          "what": "Perjuicio acumulable en el tanque con daño arcano periódico que al expirar explota sobre la banda."
+        },
+        {
+          "name": "Prismatic Aegis",
+          "nameEs": null,
+          "what": "Escudo canalizado de Astraea con daño arcano constante en área y charcos arcanos. Hay que romper el escudo para poder dañarla."
+        },
+        {
+          "name": "Poison Spear",
+          "nameEs": null,
+          "what": "Veneno disipable que lanzan las Dryads entre los esbirros."
+        }
+      ],
+      "phases": [
+        {
+          "name": "Rotación",
+          "notes": [
+            "Orden: Vaelorian → Basaltus → Astraea → Vaelorian → Basaltus → Astraea.",
+            "Cuando el jefe activo llega al 50 % entra el siguiente; el primero se retira al 40 %."
+          ]
+        },
+        {
+          "name": "Esbirros",
+          "notes": [
+            "Aparecen de tres en tres (Archer, Druid of the Claw, Dryad, Huntress, Treant Sapling): juntarlos y eliminarlos con golpes en área."
+          ]
+        }
+      ],
+      "tanks": [
+        "El tanque de Vaelorian lo lleva por el borde exterior de la sala para dejar allí el rastro de Fel Fire.",
+        "El segundo tanque debe estar listo para tomar al siguiente jefe cuando el actual se acerque al 50 %.",
+        "Recoger los esbirros."
+      ],
+      "healers": [
+        "4-5 sanadores.",
+        "Prepararse para Avalanche Wave y para el daño sostenido de Prismatic Aegis.",
+        "Disipar Fel Kindling (magia), Curse of the Mountain (maldición), Poison Spear (veneno) y Arcane Bloom solo cuando el jugador ya se alejó."
+      ],
+      "dps": [
+        "El daño repartido en varios objetivos y los golpes en área valen mucho.",
+        "Romper rápido el escudo de Prismatic Aegis.",
+        "Esquivar Boulder Toss, Fel Fire y charcos arcanos."
+      ],
+      "loot": [
+        {
+          "name": "Basaltus' Seal",
+          "slot": "Dedo",
+          "for": null
+        },
+        {
+          "name": "Belt of Endless Marches",
+          "slot": "Cintura (malla)",
+          "for": null
+        },
+        {
+          "name": "Footwraps of the Fallen Watch",
+          "slot": "Pies (tela)",
+          "for": null
+        },
+        {
+          "name": "Legguards of the Last Stand",
+          "slot": "Piernas (placas)",
+          "for": null
+        },
+        {
+          "name": "Legionstriders",
+          "slot": "Pies (malla)",
+          "for": null
+        },
+        {
+          "name": "Moonscribe Trousers",
+          "slot": "Piernas (tela)",
+          "for": null
+        },
+        {
+          "name": "Pauldrons of Zin-Azshari",
+          "slot": "Hombros (placas)",
+          "for": null
+        },
+        {
+          "name": "Phantom Commander Cloak",
+          "slot": "Espalda",
+          "for": null
+        },
+        {
+          "name": "Rumination",
+          "slot": "Espada de una mano",
+          "for": null
+        },
+        {
+          "name": "Spiritbound Wristguards",
+          "slot": "Muñecas (malla)",
+          "for": null
+        },
+        {
+          "name": "Starcaller Cord",
+          "slot": "Cintura (malla)",
+          "for": null
+        },
+        {
+          "name": "Vaelorian's Clutches",
+          "slot": "Manos (cuero)",
+          "for": null
+        },
+        {
+          "name": "Wraithfang Knives",
+          "slot": "Arma arrojadiza",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/time-lost-battalion/",
+        "https://www.method.gg/wow-forever/raids/hyjal-summit/time-lost-battalion"
+      ]
+    },
+    {
+      "slug": "sylvestris-dusksong",
+      "name": "Sylvestris Dusksong",
+      "nameEs": null,
+      "order": 4,
+      "summary": "Último jefe del Verdant Labyrinth: una cazadora que pelea junto a Stormwraith, un hipogrifo Dios Salvaje. Ambos comparten una sola barra de vida gracias a Everlasting Bond.",
+      "abilities": [
+        {
+          "name": "Everlasting Bond",
+          "nameEs": null,
+          "what": "Vincula la vida de Sylvestris y Stormwraith: da igual a cuál se ataque."
+        },
+        {
+          "name": "Charged Shot",
+          "nameEs": null,
+          "what": "Disparo físico al tanque actual que lo empuja. El otro tanque debe tomar al jefe de inmediato."
+        },
+        {
+          "name": "Rupture",
+          "nameEs": null,
+          "what": "Daño físico periódico sobre el tanque."
+        },
+        {
+          "name": "Ricochet",
+          "nameEs": null,
+          "what": "Daño en área con tiempo de lanzamiento sobre un jugador y los cercanos. Estar dispersos."
+        },
+        {
+          "name": "Rain of Arrows",
+          "nameEs": null,
+          "what": "Zona de flechas con daño periódico sobre la posición de un jugador. Salir de ella."
+        },
+        {
+          "name": "Lightning Aura",
+          "nameEs": null,
+          "what": "Stormwraith aplica a varios jugadores un daño de naturaleza que también golpea a quienes los rodean. Los afectados se apartan."
+        },
+        {
+          "name": "Ruination",
+          "nameEs": null,
+          "what": "Maldición con daño de sombras periódico sobre varios jugadores. Disipar maldiciones."
+        },
+        {
+          "name": "Storm Leap",
+          "nameEs": null,
+          "what": "Carga contra un jugador al azar: daño de naturaleza y ralentización a él y a quien esté a 10 yardas."
+        }
+      ],
+      "phases": [
+        {
+          "name": "Inicio",
+          "notes": [
+            "Stormwraith levanta vuelo al comenzar."
+          ]
+        },
+        {
+          "name": "Alrededor del 75-80 %",
+          "notes": [
+            "Stormwraith aterriza y Sylvestris se arrodilla."
+          ]
+        },
+        {
+          "name": "Alrededor del 60 %",
+          "notes": [
+            "Sylvestris monta a Stormwraith y pelean juntos hasta el final."
+          ]
+        }
+      ],
+      "tanks": [
+        "Dos tanques: uno siempre listo para relevar cuando Charged Shot empuja al otro."
+      ],
+      "healers": [
+        "4-5 sanadores.",
+        "Sostener al tanque con Rupture y quitar Ruination.",
+        "Pedir resistencia a la naturaleza de banda a un chamán o cazador."
+      ],
+      "dps": [
+        "Solo hay dos objetivos: no hace falta daño en área.",
+        "Mantenerse dispersos por Ricochet, Lightning Aura y Storm Leap."
+      ],
+      "loot": [
+        {
+          "name": "Belt of Restorative Gales",
+          "slot": "Cintura (tela)",
+          "for": null
+        },
+        {
+          "name": "Cuirass of the Broken Oath",
+          "slot": "Pecho (malla)",
+          "for": null
+        },
+        {
+          "name": "Dusksong Dungarees",
+          "slot": "Piernas (cuero)",
+          "for": null
+        },
+        {
+          "name": "Featherstorm Longbow",
+          "slot": "Arco",
+          "for": null
+        },
+        {
+          "name": "Libram of the Wild Sky",
+          "slot": "Reliquia (tratado)",
+          "for": "Paladín"
+        },
+        {
+          "name": "Shockseed Amulet",
+          "slot": "Cuello",
+          "for": null
+        },
+        {
+          "name": "Stormwraith's Talon",
+          "slot": "Arma de puño (una mano)",
+          "for": null
+        },
+        {
+          "name": "Tempestwing Circlet",
+          "slot": "Cabeza (tela)",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/sylvestris-dusksong/",
+        "https://www.method.gg/wow-forever/raids/hyjal-summit/sylvestris-dusksong"
+      ]
+    },
+    {
+      "slug": "old-gloomlurker",
+      "name": "Old Gloomlurker",
+      "nameEs": null,
+      "order": 5,
+      "summary": "Primer jefe de The Undergrove (norte), oculto en la niebla de un lago hasta que la banda entra al agua. La visibilidad reducida es la mecánica central: hay que encontrar al jefe y a los esbirros que invoca.",
+      "abilities": [
+        {
+          "name": "Unnerving Mist",
+          "nameEs": null,
+          "what": "Vuelve invisibles a jugadores y enemigos lejanos hasta acercarse. Usar marcas y avisos para reagruparse."
+        },
+        {
+          "name": "Empujón al tanque",
+          "nameEs": null,
+          "what": "El jefe empuja con frecuencia al tanque principal fuera del rango de visión; cuidar la posición. (Nombre de habilidad no confirmado.)"
+        },
+        {
+          "name": "Beseech the Mists",
+          "nameEs": null,
+          "what": "Invoca un Mist-Forgotten Horror (unos 75k de vida) en un lugar al azar."
+        },
+        {
+          "name": "Writhing Agony",
+          "nameEs": null,
+          "what": "El Mist-Forgotten Horror canaliza daño de naturaleza fuerte sobre toda la banda hasta que muere. Hay que localizarlo y matarlo de inmediato."
+        },
+        {
+          "name": "Foglurker",
+          "nameEs": null,
+          "what": "Esbirro grande (aprox. 1.2 millones de vida) que pega fuerte: necesita su propio tanque y curación dedicada, y no se le hace daño."
+        }
+      ],
+      "phases": [],
+      "tanks": [
+        "El tanque principal entra primero al agua para tomar la amenaza.",
+        "El segundo tanque se queda con el Foglurker toda la pelea.",
+        "Colocarse pensando en los empujones."
+      ],
+      "healers": [
+        "Cinco sanadores recomendados por el daño de banda.",
+        "Asignar curación fija al tanque del Foglurker.",
+        "Pedir resistencia a la naturaleza de banda a un chamán o cazador."
+      ],
+      "dps": [
+        "Buscar y eliminar cada Mist-Forgotten Horror en cuanto aparece.",
+        "Ignorar al Foglurker.",
+        "No entrar al agua hasta que todos estén listos; salir del agua con la pelea iniciada reinicia al jefe."
+      ],
+      "loot": [
+        {
+          "name": "Belt of Faded Steps",
+          "slot": "Cintura (malla)",
+          "for": null
+        },
+        {
+          "name": "Boots of Hidden Tracks",
+          "slot": "Pies (cuero)",
+          "for": null
+        },
+        {
+          "name": "Dreadmire Hatchet",
+          "slot": "Hacha de una mano",
+          "for": null
+        },
+        {
+          "name": "Girdle of the Drowned",
+          "slot": "Cintura (placas)",
+          "for": null
+        },
+        {
+          "name": "Gloomhide Chestguard",
+          "slot": "Pecho (malla)",
+          "for": null
+        },
+        {
+          "name": "Gloomrunner's Ring",
+          "slot": "Dedo",
+          "for": null
+        },
+        {
+          "name": "Helm of the Murkwatch",
+          "slot": "Cabeza (malla)",
+          "for": null
+        },
+        {
+          "name": "Last Seer's Handwraps",
+          "slot": "Manos (tela)",
+          "for": null
+        },
+        {
+          "name": "Mirewoven Mitts",
+          "slot": "Manos (tela)",
+          "for": null
+        },
+        {
+          "name": "Miststalker Leggings",
+          "slot": "Piernas (cuero)",
+          "for": null
+        },
+        {
+          "name": "Old Gloomlurker Eye",
+          "slot": "Abalorio",
+          "for": null
+        },
+        {
+          "name": "Patient Terror Pauldrons",
+          "slot": "Hombros (placas)",
+          "for": null
+        },
+        {
+          "name": "Robe of Unseen Whispers",
+          "slot": "Pecho (tela)",
+          "for": null
+        },
+        {
+          "name": "Shroud of Bygone Thrones",
+          "slot": "Espalda",
+          "for": null
+        },
+        {
+          "name": "Spaulders of Lost Paths",
+          "slot": "Hombros (cuero)",
+          "for": null
+        },
+        {
+          "name": "Suffocating Gauntlets",
+          "slot": "Manos (placas)",
+          "for": null
+        },
+        {
+          "name": "Thunderwake Handguards",
+          "slot": "Manos (malla)",
+          "for": null
+        },
+        {
+          "name": "Wand of Forgotten Wails",
+          "slot": "Varita",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/old-gloomlurker/",
+        "https://www.method.gg/wow-forever/raids/hyjal-summit/old-gloomlurker"
+      ]
+    },
+    {
+      "slug": "gharalis-the-abyssal",
+      "name": "Gharalis the Abyssal",
+      "nameEs": null,
+      "order": 6,
+      "summary": "Diemetradón no-muerto de The Undergrove, poseído por Kathris. Antes de pelear hay que recoger Pearls of Elune del fondo del agua y colocarlas en pedestales; luego el jefe se derrota dos veces con apariciones de Kathris entre medio.",
+      "abilities": [
+        {
+          "name": "Vicious Bite",
+          "nameEs": null,
+          "what": "Sangrado de 20 segundos sobre el tanque. Motiva el cambio de tanque."
+        },
+        {
+          "name": "Boiling Scream",
+          "nameEs": null,
+          "what": "Daño en área periódico más un perjuicio de daño físico de 30 segundos a todos; se vuelve a lanzar poco después de expirar."
+        },
+        {
+          "name": "Reeking Miasma",
+          "nameEs": null,
+          "what": "Sobre un jugador al azar: -30 % de velocidad y daño de naturaleza a él y a los cercanos. Se quita saltando al agua."
+        },
+        {
+          "name": "Rotting Spit",
+          "nameEs": null,
+          "what": "Charco púrpura con daño de sombras al impacto y daño de naturaleza a quien se quede dentro."
+        },
+        {
+          "name": "Unstable Possession",
+          "nameEs": null,
+          "what": "Al volver poseído, Gharalis hace 5 % más de daño y recibe 20 % más. Es el momento de usar cooldowns."
+        },
+        {
+          "name": "Piercing Wail",
+          "nameEs": null,
+          "what": "Kathris aturde a toda la banda y huye; marca el final del encuentro."
+        }
+      ],
+      "phases": [
+        {
+          "name": "Perlas",
+          "notes": [
+            "Gharalis nada y no se puede atacar. Recoger las Pearls of Elune del fondo y ponerlas en los pedestales vacíos de la plataforma; cada perla solo se puede sostener un tiempo limitado.",
+            "Los druidas destacan aquí gracias a su forma acuática."
+          ]
+        },
+        {
+          "name": "Gharalis (primera vida)",
+          "notes": [
+            "Al llegar a 0 % emerge Kathris; se la baja hasta cerca del 60 % y vuelve a poseerlo."
+          ]
+        },
+        {
+          "name": "Gharalis poseído",
+          "notes": [
+            "Recupera sus habilidades y gana Unstable Possession. Al llegar a 0 % regresa Kathris."
+          ]
+        },
+        {
+          "name": "Kathris final",
+          "notes": [
+            "Bajarla hasta cerca del 40 %: lanza Piercing Wail y se va volando."
+          ]
+        }
+      ],
+      "tanks": [
+        "Dos tanques con cambio por Vicious Bite.",
+        "Recoger a Kathris cada vez que aparece.",
+        "Iniciar desde un borde exterior para no activar al jefe antes de tiempo."
+      ],
+      "healers": [
+        "4-5 sanadores con énfasis en curación de banda: Boiling Scream está activo casi toda la pelea."
+      ],
+      "dps": [
+        "Daño a un solo objetivo.",
+        "Guardar cooldowns para la segunda vida de Gharalis (Unstable Possession).",
+        "Quedarse cerca de los bordes de la plataforma para saltar al agua con Reeking Miasma."
+      ],
+      "loot": [
+        {
+          "name": "Abysswalker Greathammer",
+          "slot": "Maza de dos manos",
+          "for": null
+        },
+        {
+          "name": "Bands of the Abyss",
+          "slot": "Muñecas (cuero)",
+          "for": null
+        },
+        {
+          "name": "Boots of Gentle Rain",
+          "slot": "Pies (malla)",
+          "for": null
+        },
+        {
+          "name": "Cincture of Possession",
+          "slot": "Cintura (tela)",
+          "for": null
+        },
+        {
+          "name": "Dawnbloom Bracers",
+          "slot": "Muñecas (placas)",
+          "for": null
+        },
+        {
+          "name": "Gharalis' Nightmare",
+          "slot": "Cuello",
+          "for": null
+        },
+        {
+          "name": "Halberd of Regret",
+          "slot": "Arma de asta",
+          "for": null
+        },
+        {
+          "name": "Helm of the Empty Vessel",
+          "slot": "Cabeza (placas)",
+          "for": null
+        },
+        {
+          "name": "Leggings of Borrowed Flesh",
+          "slot": "Piernas (malla)",
+          "for": null
+        },
+        {
+          "name": "Monolith Sabatons",
+          "slot": "Pies (placas)",
+          "for": null
+        },
+        {
+          "name": "Pauldrons of the Hollow God",
+          "slot": "Hombros (malla)",
+          "for": null
+        },
+        {
+          "name": "Rothide Handguards",
+          "slot": "Manos (cuero)",
+          "for": null
+        },
+        {
+          "name": "Soulwake Gauntlets",
+          "slot": "Manos (malla)",
+          "for": null
+        },
+        {
+          "name": "Specterskin Bracers",
+          "slot": "Muñecas (tela)",
+          "for": null
+        },
+        {
+          "name": "Stagspeaker Sash",
+          "slot": "Cintura (tela)",
+          "for": null
+        },
+        {
+          "name": "Sunken Spaulders",
+          "slot": "Hombros (cuero)",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/gharalis-the-abyssal/",
+        "https://www.method.gg/wow-forever/raids/hyjal-summit/gharalis-the-abyssal"
+      ]
+    },
+    {
+      "slug": "kathris-the-haunted",
+      "name": "Kathris the Haunted",
+      "nameEs": null,
+      "order": 7,
+      "summary": "Último jefe de The Undergrove y un control de daño importante: empieza con el 40 % de vida, que sigue equivaliendo a un jefe completo. Soul Tether, lanzado tres veces, define el combate.",
+      "abilities": [
+        {
+          "name": "Soul Tether",
+          "nameEs": null,
+          "what": "Al 30 %, 20 % y 10 % se teletransporta al centro y canaliza. Marca a 5, 8 y 10 jugadores respectivamente; al expirar, cada uno deja un charco de sombras y un clon no-muerto que camina hacia la jefa."
+        },
+        {
+          "name": "Malady",
+          "nameEs": null,
+          "what": "Perjuicio acumulable a toda la banda con daño de sombras fuerte durante 5 segundos. Lo aplica cada alma que llega a Kathris o que sigue viva cuando termina la canalización."
+        },
+        {
+          "name": "Shrouding Bolt",
+          "nameEs": null,
+          "what": "Golpe de sombras alto al tanque que además duplica el daño del siguiente por cada acumulación. Puede resistirse."
+        },
+        {
+          "name": "Aura of Fear",
+          "nameEs": null,
+          "what": "Hace huir de miedo a varios jugadores. Tremor Totem y Fear Ward."
+        },
+        {
+          "name": "Shriek",
+          "nameEs": null,
+          "what": "Silencio en área de 6 segundos. Se puede y se debe interrumpir siempre."
+        },
+        {
+          "name": "Haunt",
+          "nameEs": null,
+          "what": "Tras un lanzamiento corto y visible, canaliza daño de sombras pulsante sobre toda la banda."
+        }
+      ],
+      "phases": [
+        {
+          "name": "Inicio (40 %)",
+          "notes": [
+            "Entre cada Soul Tether usa Shrouding Bolt, Aura of Fear, Shriek y Haunt."
+          ]
+        },
+        {
+          "name": "Soul Tether al 30 % y 20 %",
+          "notes": [
+            "Los marcados se separan lo justo para no encimar charcos, salen del charco y la banda frena (ralentizar, aturdir) y mata las almas con daño en área."
+          ]
+        },
+        {
+          "name": "Soul Tether al 10 %",
+          "notes": [
+            "Si el daño alcanza, se pueden ignorar las almas y matar a la jefa antes de que Malady acabe con la banda: solo los marcados se apartan y se usan todos los cooldowns."
+          ]
+        }
+      ],
+      "tanks": [
+        "Con un tanque basta; conviene tener un druida Feral listo para relevar brevemente.",
+        "Llevarla al borde de la sala antes de cada teletransporte para que el grupo ya esté lejos del centro."
+      ],
+      "healers": [
+        "Cuatro sanadores recomendados.",
+        "Mucho daño de sombras por Haunt, Shrouding Bolt y Malady: pedir resistencia a las sombras de sacerdote o paladín."
+      ],
+      "dps": [
+        "Daño máximo todo el tiempo.",
+        "Control de masas obligatorio sobre las almas (ralentizaciones, aturdimientos).",
+        "Asignar interrupciones para Shriek."
+      ],
+      "loot": [
+        {
+          "name": "Corrupted Pauldrons of the Harbinger",
+          "slot": "Hombros (ficha de tier)",
+          "for": "Guerrero, Chamán, Brujo (según una sola fuente, sin confirmar oficialmente)"
+        },
+        {
+          "name": "Corrupted Pauldrons of the Sentinel",
+          "slot": "Hombros (ficha de tier)",
+          "for": "Paladín, Pícaro, Sacerdote (según una sola fuente, sin confirmar oficialmente)"
+        },
+        {
+          "name": "Corrupted Pauldrons of the Warden",
+          "slot": "Hombros (ficha de tier)",
+          "for": "Cazador, Mago, Druida (según una sola fuente, sin confirmar oficialmente)"
+        },
+        {
+          "name": "Phantomspeaker Mask",
+          "slot": "Cabeza (malla)",
+          "for": null
+        },
+        {
+          "name": "Soulrip Staff",
+          "slot": "Bastón",
+          "for": null
+        },
+        {
+          "name": "Tunic of the Restless",
+          "slot": "Pecho (cuero)",
+          "for": null
+        },
+        {
+          "name": "Vambraces of Bound Spirit",
+          "slot": "Muñecas (placas)",
+          "for": null
+        },
+        {
+          "name": "Whisperchain Amulet",
+          "slot": "Cuello",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/kathris-the-haunted/",
+        "https://www.method.gg/wow-forever/raids/hyjal-summit/kathris-the-haunted"
+      ]
+    },
+    {
+      "slug": "anara-chillwind",
+      "name": "Anara Chillwind",
+      "nameEs": null,
+      "order": 8,
+      "summary": "Sacerdotisa elfa de la noche que abre el ala Southern Peaks (sur). Alterna una fase lunar de daño arcano y una fase umbría de daño de sombras, cada una cerrada por un gran hechizo; es una pelea muy exigente para sanadores y disipadores.",
+      "abilities": [
+        {
+          "name": "Lunar Fire / Umbral Fire",
+          "nameEs": null,
+          "what": "Perjuicio periódico sobre el tanque; al expirar o disiparse golpea a todos a 20 yardas. El tanque lo lleva lejos del grupo."
+        },
+        {
+          "name": "Lunar Mark",
+          "nameEs": null,
+          "what": "Marca a 6 jugadores con daño periódico hasta disiparla; al quitarla deja un Collapsing Star que daña y ralentiza cerca."
+        },
+        {
+          "name": "Umbral Mark",
+          "nameEs": null,
+          "what": "Marca a 3 jugadores con daño periódico hasta disiparla; al quitarla deja un Umbral Collapse que daña y atrae a los jugadores."
+        },
+        {
+          "name": "Starfall",
+          "nameEs": null,
+          "what": "Daño arcano en área que puede ser muy alto en algunos jugadores. Llegar con la vida alta."
+        },
+        {
+          "name": "Astral Bulwark / Umbral Bulwark",
+          "nameEs": null,
+          "what": "Antes de cada cambio de fase absorbe daño temporalmente y drena maná a quien la golpee. No atacarla con el escudo, sobre todo quienes usan maná."
+        },
+        {
+          "name": "Lunar Cascade",
+          "nameEs": null,
+          "what": "Se teletransporta al centro y canaliza daño en área con tres empujones."
+        },
+        {
+          "name": "Singularity",
+          "nameEs": null,
+          "what": "Se teletransporta al centro e invoca un agujero negro que atrae a todos y hace daño masivo; ser absorbido es muerte instantánea. Cortar línea de visión bajo la rampa del edificio que está detrás de ella."
+        }
+      ],
+      "phases": [
+        {
+          "name": "Fase lunar",
+          "notes": [
+            "Todo el daño es arcano. Termina con un gran hechizo y cambia a la fase umbría."
+          ]
+        },
+        {
+          "name": "Fase umbría",
+          "notes": [
+            "Todo el daño es de sombras. Termina con un gran hechizo y vuelve a la fase lunar."
+          ]
+        }
+      ],
+      "tanks": [
+        "Dos tanques: quien recibe Lunar/Umbral Fire se aleja a soltarlo y el otro toma a la jefa; se alternan en cada perjuicio."
+      ],
+      "healers": [
+        "Cinco sanadores recomendados.",
+        "Disipar las marcas solo cuando el jugador esté en un lugar seguro, hacia los bordes de la sala.",
+        "Subir la vida antes de Starfall.",
+        "Resistencia a las sombras de sacerdote o paladín."
+      ],
+      "dps": [
+        "No golpear durante los Bulwark.",
+        "Con una marca, ir al borde antes de pedir la disipación.",
+        "Anticipar los empujones de Lunar Cascade y la atracción de Singularity."
+      ],
+      "loot": [
+        {
+          "name": "Astral Bindings",
+          "slot": "Muñecas (cuero)",
+          "for": null
+        },
+        {
+          "name": "Crown of the Crescent Hunt",
+          "slot": "Cabeza (malla)",
+          "for": null
+        },
+        {
+          "name": "Eventide Blade",
+          "slot": "Espada de una mano (mano principal)",
+          "for": null
+        },
+        {
+          "name": "Gauntlets of Lunar Resolve",
+          "slot": "Manos (placas)",
+          "for": null
+        },
+        {
+          "name": "Moon Guard Warhelm",
+          "slot": "Cabeza (malla)",
+          "for": null
+        },
+        {
+          "name": "Moonstep Slippers",
+          "slot": "Pies (tela)",
+          "for": null
+        },
+        {
+          "name": "Phasewalkers",
+          "slot": "Pies (malla)",
+          "for": null
+        },
+        {
+          "name": "Prism of Duality",
+          "slot": "Abalorio",
+          "for": null
+        },
+        {
+          "name": "Ring of Last Light",
+          "slot": "Dedo",
+          "for": null
+        },
+        {
+          "name": "Robe of Veiled Stars",
+          "slot": "Pecho (tela)",
+          "for": null
+        },
+        {
+          "name": "Shattering Star Girdle",
+          "slot": "Cintura (placas)",
+          "for": null
+        },
+        {
+          "name": "Starfall Leggings",
+          "slot": "Piernas (malla)",
+          "for": null
+        },
+        {
+          "name": "Starshaper Vestments",
+          "slot": "Pecho (cuero)",
+          "for": null
+        },
+        {
+          "name": "Wand of Pale Light",
+          "slot": "Varita",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/anara-chillwind/",
+        "https://www.method.gg/wow-forever/raids/hyjal-summit/anara-chillwind"
+      ]
+    },
+    {
+      "slug": "elder-minderel",
+      "name": "Elder Minderel",
+      "nameEs": null,
+      "order": 9,
+      "summary": "Druida de Southern Peaks que empieza invulnerable mientras la banda cura al oso Ala'ro hasta dejarlo con la vida completa. Es una pelea larga, con varios tipos de esbirros y mucho peso en la gestión del maná.",
+      "abilities": [
+        {
+          "name": "Thorns Aura",
+          "nameEs": null,
+          "what": "Activa al inicio: reduce 99 % el daño que recibe el jefe y lo refleja. Desaparece cuando Ala'ro queda curado por completo."
+        },
+        {
+          "name": "Faerie Fire",
+          "nameEs": null,
+          "what": "Reduce la armadura del tanque actual; pide cambio de tanque."
+        },
+        {
+          "name": "Moonfire",
+          "nameEs": null,
+          "what": "Daño arcano en el tiempo sobre la banda. Se cura."
+        },
+        {
+          "name": "Prismatic Affliction",
+          "nameEs": null,
+          "what": "Coloca un daño en el tiempo disipable de tipo aleatorio (veneno, maldición, etc.) en varios jugadores."
+        },
+        {
+          "name": "Cyclone",
+          "nameEs": null,
+          "what": "Tras un lanzamiento envía un tornado hacia donde mira el jefe, que luego recorre la zona. Es la mayor fuente de daño de su fase: nunca delante del jefe ni en su trayectoria."
+        },
+        {
+          "name": "Strength of the Moon",
+          "nameEs": null,
+          "what": "Las cazadoras Sylandris y Aelandra aumentan el daño de los demás esbirros. Por eso mueren primero."
+        },
+        {
+          "name": "Lucent Beam",
+          "nameEs": null,
+          "what": "Lluvia de daño arcano alrededor de un jugador al azar. Salir de la zona."
+        },
+        {
+          "name": "Lunar Rage",
+          "nameEs": null,
+          "what": "Cuando una cazadora llega al 50 % lanza, tras un tiempo de lanzamiento, daño arcano grande a quien esté cerca. Alejarse."
+        },
+        {
+          "name": "Debilitate",
+          "nameEs": null,
+          "what": "Los Druids of the Talon, en dos plataformas de hielo flotantes, lo canalizan sin parar sobre Ala'ro hasta morir."
+        }
+      ],
+      "phases": [
+        {
+          "name": "Fase invulnerable",
+          "notes": [
+            "El jefe tiene Thorns Aura. Los sanadores sostienen a la banda y curan a Ala'ro; el resto controla esbirros.",
+            "Aparecen las dos cazadoras (una sola vez), Druids of the Claw de uno en uno, Druids of the Talon y Blackthorne Sentinels."
+          ]
+        },
+        {
+          "name": "Fase del jefe",
+          "notes": [
+            "Empieza cuando Ala'ro está al máximo; el oso se une a la banda y aturde enemigos periódicamente.",
+            "Matar a ambas cazadoras antes de empujar al jefe. Los esbirros siguen apareciendo y los Druids of the Talon bajan hacia la banda."
+          ]
+        }
+      ],
+      "tanks": [
+        "Al menos dos tanques: recoger Blackthorne Sentinels y druidas que van hacia la banda.",
+        "Cambio en el jefe por Faerie Fire."
+      ],
+      "healers": [
+        "Cinco sanadores recomendados.",
+        "Primero estabilizar a la banda, después curar a Ala'ro.",
+        "Disipar Prismatic Affliction con el tipo de disipación que corresponda.",
+        "Administrar el maná: la pelea es larga."
+      ],
+      "dps": [
+        "Prioridad: cazadoras, luego Druids of the Claw (controlarlos, pasearlos y matarlos rápido) y después Druids of the Talon.",
+        "Llevar los esbirros a las plataformas de los Talon para aprovechar los golpes en área.",
+        "Una guía sugiere daño de fuego para el hielo de este encuentro (detalle no verificado)."
+      ],
+      "loot": [
+        {
+          "name": "Cowl of Winter's Grace",
+          "slot": "Cabeza (cuero)",
+          "for": null
+        },
+        {
+          "name": "Headdress of Enduring Faith",
+          "slot": "Cabeza (tela)",
+          "for": null
+        },
+        {
+          "name": "Dreamsap Wristguards",
+          "slot": "Muñecas (cuero)",
+          "for": null
+        },
+        {
+          "name": "Foreststalker Treads",
+          "slot": "Pies (cuero)",
+          "for": null
+        },
+        {
+          "name": "Frozen Shoulderpads",
+          "slot": "Hombros (tela)",
+          "for": null
+        },
+        {
+          "name": "Leggings of the White Summit",
+          "slot": "Piernas (cuero)",
+          "for": null
+        },
+        {
+          "name": "Shroud of Vitality",
+          "slot": "Espalda",
+          "for": null
+        },
+        {
+          "name": "Vest of Unshackled Beasts",
+          "slot": "Pecho (tela)",
+          "for": null
+        },
+        {
+          "name": "Waistband of Ala'ro",
+          "slot": "Cintura (malla)",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/elder-minderel/",
+        "https://www.method.gg/wow-forever/raids/hyjal-summit/elder-minderel"
+      ]
+    },
+    {
+      "slug": "tracker-stillwind",
+      "name": "Tracker Stillwind",
+      "nameEs": null,
+      "order": 10,
+      "summary": "Cazador que cierra el ala Southern Peaks, sin esbirros. Pelea de un solo objetivo con daño de escarcha constante, trampas y empujones al borde de un precipicio, más un enfurecimiento al 15 %.",
+      "abilities": [
+        {
+          "name": "Biting Chill",
+          "nameEs": null,
+          "what": "Daño de escarcha constante a toda la banda y -10 % de velocidad de movimiento."
+        },
+        {
+          "name": "Pierce Armor",
+          "nameEs": null,
+          "what": "-75 % de armadura al tanque durante 15 segundos. Cambio de tanque."
+        },
+        {
+          "name": "Chilling Blade",
+          "nameEs": null,
+          "what": "Daño de escarcha y ralentización acumulables sobre el tanque; se limpian mientras el otro tanquea."
+        },
+        {
+          "name": "Serrated Barb",
+          "nameEs": null,
+          "what": "Golpea fuerte a 6 jugadores y les deja un sangrado de 12 segundos."
+        },
+        {
+          "name": "Multi-Shot",
+          "nameEs": null,
+          "what": "Cono canalizado sobre un objetivo, con un breve aviso de lanzamiento. El grupo se mueve junto en cuanto lo ve."
+        },
+        {
+          "name": "Burning Blade",
+          "nameEs": null,
+          "what": "Daño de fuego al tanque y a quien esté cerca. Nadie pegado al tanque."
+        },
+        {
+          "name": "Freezing Arrow",
+          "nameEs": null,
+          "what": "Sobre 3 jugadores al azar: genera Frost Traps. Pisar una trampa armada aturde y deja un charco de escarcha."
+        },
+        {
+          "name": "Howling Wind",
+          "nameEs": null,
+          "what": "Dos empujones seguidos a toda la banda. Colocarse hacia el centro de la zona para no caer por el precipicio."
+        },
+        {
+          "name": "Enrage",
+          "nameEs": null,
+          "what": "Al 15 % aumenta su daño y velocidad de ataque."
+        }
+      ],
+      "phases": [
+        {
+          "name": "Enfurecimiento (15 %)",
+          "notes": [
+            "Único umbral documentado: a partir de aquí se queman todos los cooldowns para terminar rápido."
+          ]
+        }
+      ],
+      "tanks": [
+        "Dos tanques con cambios regulares por Pierce Armor, lo que también limpia Chilling Blade.",
+        "Mantenerlo de espaldas al grupo."
+      ],
+      "healers": [
+        "4-5 sanadores.",
+        "Curación constante por Biting Chill más picos por Serrated Barb, Multi-Shot y Burning Blade.",
+        "Resistencia a la escarcha de paladín o chamán."
+      ],
+      "dps": [
+        "Daño a un solo objetivo; guardar cooldowns para el 15 %.",
+        "Apilarse detrás del jefe, lejos del tanque.",
+        "No pisar Frost Traps."
+      ],
+      "loot": [
+        {
+          "name": "Corrupted Boots of the Harbinger",
+          "slot": "Pies (ficha de tier)",
+          "for": "Guerrero, Chamán, Brujo (según una sola fuente, sin confirmar oficialmente)"
+        },
+        {
+          "name": "Corrupted Boots of the Sentinel",
+          "slot": "Pies (ficha de tier)",
+          "for": "Paladín, Pícaro, Sacerdote (según una sola fuente, sin confirmar oficialmente)"
+        },
+        {
+          "name": "Corrupted Boots of the Warden",
+          "slot": "Pies (ficha de tier)",
+          "for": "Cazador, Mago, Druida (según una sola fuente, sin confirmar oficialmente)"
+        },
+        {
+          "name": "Cloak of the Unerring",
+          "slot": "Espalda",
+          "for": null
+        },
+        {
+          "name": "Godhunter Grips",
+          "slot": "Manos (cuero)",
+          "for": null
+        },
+        {
+          "name": "Wildweave Pants",
+          "slot": "Piernas (tela)",
+          "for": null
+        },
+        {
+          "name": "Tome of Tranquilizing Shot",
+          "slot": "Libro de habilidad",
+          "for": "Cazador"
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/tracker-stillwind/",
+        "https://www.method.gg/wow-forever/raids/hyjal-summit/tracker-stillwind",
+        "https://www.warcrafttavern.com/forever/guides/council-of-thorns/"
+      ]
+    },
+    {
+      "slug": "council-of-thorns",
+      "name": "Council of Thorns",
+      "nameEs": null,
+      "order": 11,
+      "summary": "Primer encuentro de The Rootspire: cuatro druidas (Mave Whisperwind, Baelin Ashleaf, Lady Starsong y Elder Sendariel) que comparten una sola barra de vida. La clave es mantenerlos separados por sus auras, interrumpir las curaciones y controlar las tandas de seis Treants.",
+      "abilities": [
+        {
+          "name": "Tranquility",
+          "nameEs": null,
+          "what": "Mave cura a los otros jefes. Interrumpirla es la máxima prioridad."
+        },
+        {
+          "name": "Rejuvenation",
+          "nameEs": null,
+          "what": "Cura en el tiempo de Mave sobre sus aliados. Purgarla (sacerdotes o chamanes)."
+        },
+        {
+          "name": "Lunar Guidance",
+          "nameEs": null,
+          "what": "Mave aumenta el daño de los aliados cercanos."
+        },
+        {
+          "name": "Sunfire",
+          "nameEs": null,
+          "what": "Daño de fuego periódico sobre el tanque de Mave."
+        },
+        {
+          "name": "Savage Guidance",
+          "nameEs": null,
+          "what": "Baelin reduce 5 % el daño que reciben sus aliados cercanos."
+        },
+        {
+          "name": "Dire Cat Form",
+          "nameEs": null,
+          "what": "Durante 30 segundos Baelin aplica sangrados al tanque (Rake, Ferocious Bite, Rip) y usa Tiger's Fury (+30 % de daño), que un cazador debe quitar con Tranquilizing Shot."
+        },
+        {
+          "name": "Dire Bear Form",
+          "nameEs": null,
+          "what": "Durante 30 segundos usa Maul y Empowering Roar (+10 % de daño acumulable a los otros jefes, sin límite de alcance pero bloqueable por línea de visión). Al terminar cada forma queda aturdido 10 segundos y recibe 25 % más de daño."
+        },
+        {
+          "name": "Astral Influence",
+          "nameEs": null,
+          "what": "Aura de 20 yardas de Lady Starsong: baja la resistencia arcana y de naturaleza y aumenta ese daño recibido. Mantenerse a más de 20 yardas."
+        },
+        {
+          "name": "Moonfire",
+          "nameEs": null,
+          "what": "Daño arcano en el tiempo de Lady Starsong; al disiparlo deja un charco que reduce aún más la resistencia arcana. Salir del charco."
+        },
+        {
+          "name": "Mass Insect Swarm",
+          "nameEs": null,
+          "what": "Veneno sobre 10 jugadores: menos probabilidad de golpe y daño de naturaleza periódico. Disipar."
+        },
+        {
+          "name": "Emerald Influence",
+          "nameEs": null,
+          "what": "Aura de 20 yardas de Elder Sendariel que reduce la sanación recibida."
+        },
+        {
+          "name": "Forces of Nature",
+          "nameEs": null,
+          "what": "Sendariel invoca 6 Treants que hay que matar."
+        },
+        {
+          "name": "Barkskin",
+          "nameEs": null,
+          "what": "Reduce el daño recibido de un aliado 30 segundos. Si Sendariel se lo pone a sí mismo, cambiar de objetivo mientras dure."
+        },
+        {
+          "name": "Hurricane",
+          "nameEs": null,
+          "what": "Nube de daño de naturaleza que ralentiza, lanzada sobre un jugador al azar. Salir."
+        }
+      ],
+      "phases": [
+        {
+          "name": "Ciclo de Baelin",
+          "notes": [
+            "No hay fases por vida. Baelin alterna Dire Cat Form y Dire Bear Form cada 30 segundos, con 10 segundos de aturdimiento vulnerable al final de cada una."
+          ]
+        }
+      ],
+      "tanks": [
+        "La estrategia original usa un tanque por jefe; tras las reducciones se puede con tres o incluso dos.",
+        "Baelin es el que más pega: tanquearlo detrás de un pilar o rampa arriba, sin línea de visión con los demás.",
+        "Lady Starsong puede tanquearla a distancia un brujo con mucho aguante, fuera de su aura.",
+        "Sendariel va mejor con un paladín Protection que recoja los Treants. Mave pega poco y puede quedar junto a Sendariel."
+      ],
+      "healers": [
+        "Mínimo cuatro sanadores.",
+        "Purgar Rejuvenation y disipar Mass Insect Swarm y Moonfire (este último solo si el jugador puede salir del charco).",
+        "Contar con sanación reducida cerca de Sendariel."
+      ],
+      "dps": [
+        "Objetivo principal: Elder Sendariel; cambiar a daño en área cuando aparecen los Treants.",
+        "Interrumpir siempre Tranquility.",
+        "Los cazadores necesitan Tranquilizing Shot (tomo de Tracker Stillwind).",
+        "Alternativa: pasear a los Treants y enfocar a Baelin para aprovechar su aturdimiento vulnerable."
+      ],
+      "loot": [
+        {
+          "name": "Ashleaf Treads",
+          "slot": "Pies (cuero)",
+          "for": null
+        },
+        {
+          "name": "Astralthorn Dagger",
+          "slot": "Daga (mano principal)",
+          "for": null
+        },
+        {
+          "name": "Bracers of Natural Order",
+          "slot": "Muñecas (malla)",
+          "for": null
+        },
+        {
+          "name": "Cloak of the Verdant Conclave",
+          "slot": "Espalda",
+          "for": null
+        },
+        {
+          "name": "Direclaw Greaves",
+          "slot": "Pies (placas)",
+          "for": null
+        },
+        {
+          "name": "Footpads of the Sisterhood",
+          "slot": "Pies (cuero)",
+          "for": null
+        },
+        {
+          "name": "Footwraps of Serenity",
+          "slot": "Pies (tela)",
+          "for": null
+        },
+        {
+          "name": "Gloves of Flourishing Grace",
+          "slot": "Manos (tela)",
+          "for": null
+        },
+        {
+          "name": "Grovemender's Cinch",
+          "slot": "Cintura (malla)",
+          "for": null
+        },
+        {
+          "name": "Idol of the Wild Court",
+          "slot": "Reliquia (ídolo)",
+          "for": "Druida"
+        },
+        {
+          "name": "Leggings of Ancient Council",
+          "slot": "Piernas (malla)",
+          "for": null
+        },
+        {
+          "name": "Legplates of Predatory Instinct",
+          "slot": "Piernas (placas)",
+          "for": null
+        },
+        {
+          "name": "Nightsaber Leggings",
+          "slot": "Piernas (cuero)",
+          "for": null
+        },
+        {
+          "name": "Rootbinder's Boots",
+          "slot": "Pies (cuero)",
+          "for": null
+        },
+        {
+          "name": "Sacred Glade Talwar",
+          "slot": "Espada de una mano",
+          "for": null
+        },
+        {
+          "name": "Starsong Circlet",
+          "slot": "Cabeza (cuero)",
+          "for": null
+        },
+        {
+          "name": "Vanguard Greathelm",
+          "slot": "Cabeza (placas)",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/council-of-thorns/",
+        "https://www.method.gg/wow-forever/raids/hyjal-summit/council-of-thorns"
+      ]
+    },
+    {
+      "slug": "nythus-the-dreambound",
+      "name": "Nythus the Dreambound",
+      "nameEs": null,
+      "order": 12,
+      "summary": "Dragón del Sueño encadenado y penúltimo jefe; la pelea termina al 10 %, cuando se vuelve amistoso. Gira en torno a la colocación, a liberar jugadores atrapados en raíces y a una ventana de vulnerabilidad cuando su maná llega al 100 %. Algunas fuentes escriben su nombre \"Nythus the Dreadbound\", y las guías advierten que varias mecánicas parecen tener errores.",
+      "abilities": [
+        {
+          "name": "Breath of Decay",
+          "nameEs": null,
+          "what": "Cono frontal de hasta 40 yardas con daño de naturaleza que aumenta 60 % el daño de naturaleza recibido, acumulable; cada 18-20 segundos. Cambio de tanque cada 1-2 acumulaciones."
+        },
+        {
+          "name": "Emerald Lightning",
+          "nameEs": null,
+          "what": "Rayo que busca al enemigo más lejano y salta entre jugadores a menos de 12 yardas (hasta 20 objetivos). Dos jugadores a distancia designados se turnan para recibirlo en el centro."
+        },
+        {
+          "name": "Crushing Brambles",
+          "nameEs": null,
+          "what": "Enraíza a 5 jugadores al azar (también tanques) con daño de naturaleza cada 1.5 segundos; quien siga atrapado al terminar el lanzamiento muere. Las raíces se rompen atacándolas y los aturdimientos reinician su contador."
+        },
+        {
+          "name": "Rootbound Agony",
+          "nameEs": null,
+          "what": "Daño de naturaleza a toda la banda cada 2 segundos durante todo el encuentro (unos 244-256 por pulso según la guía)."
+        },
+        {
+          "name": "Unstable Dream",
+          "nameEs": null,
+          "what": "Cuando el maná de Nythus llega al 100 %: la banda gana +1000 % de regeneración de maná y +15 % de celeridad por 30 segundos. Se reporta con errores (solo ocurre una vez por pelea)."
+        },
+        {
+          "name": "Dreamless Waking",
+          "nameEs": null,
+          "what": "Tras Unstable Dream, Nythus queda aturdido y recibe 100 % más de daño por 10 segundos; justo antes lanza otro Crushing Brambles."
+        }
+      ],
+      "phases": [
+        {
+          "name": "Fase normal",
+          "notes": [
+            "Breath of Decay, Emerald Lightning, Crushing Brambles y Rootbound Agony mientras sube su maná."
+          ]
+        },
+        {
+          "name": "Ventana de vulnerabilidad",
+          "notes": [
+            "Maná al 100 %: Unstable Dream seguido de Dreamless Waking. Usar aquí los cooldowns ofensivos."
+          ]
+        },
+        {
+          "name": "Final (10 %)",
+          "notes": [
+            "El combate termina y Nythus pasa a ser amistoso."
+          ]
+        }
+      ],
+      "tanks": [
+        "El tanque principal orienta al jefe hacia el extremo izquierdo de la sala; el otro espera con la banda a la derecha.",
+        "Cambiar cada 1-2 acumulaciones de Breath of Decay.",
+        "Si quedan enraizados, atacar sus propias raíces."
+      ],
+      "healers": [
+        "4-5 sanadores.",
+        "Curar a los dos jugadores del centro que reciben Emerald Lightning y a los atrapados por Crushing Brambles.",
+        "Sostener el daño constante de Rootbound Agony; la resistencia a la naturaleza ayuda."
+      ],
+      "dps": [
+        "El cuerpo a cuerpo se apila a la derecha para romper las raíces con daño en área y usa aturdimientos para reiniciar su contador.",
+        "Dos jugadores a distancia fijos en el centro para atraer Emerald Lightning; el resto no se junta con ellos.",
+        "Lanzar todo durante Unstable Dream y la ventana de Dreamless Waking."
+      ],
+      "loot": [
+        {
+          "name": "Gorget of Remorse",
+          "slot": "Cuello",
+          "for": null
+        },
+        {
+          "name": "Dreamless Sky Epaulets",
+          "slot": "Hombros (tela)",
+          "for": null
+        },
+        {
+          "name": "Drake Root Pauldrons",
+          "slot": "Hombros (placas)",
+          "for": null
+        },
+        {
+          "name": "Dreambound Husk",
+          "slot": "Pecho (cuero)",
+          "for": null
+        },
+        {
+          "name": "Sky-Shorn Bracers",
+          "slot": "Muñecas (malla)",
+          "for": null
+        },
+        {
+          "name": "Dream Prison Shackles",
+          "slot": "Muñecas (placas)",
+          "for": null
+        },
+        {
+          "name": "Gloves of Bitter Service",
+          "slot": "Manos (cuero)",
+          "for": null
+        },
+        {
+          "name": "Lucid Slumber Leggings",
+          "slot": "Piernas (tela)",
+          "for": null
+        },
+        {
+          "name": "Boots of Emerald Lightning",
+          "slot": "Pies (malla)",
+          "for": null
+        },
+        {
+          "name": "Band of the Bound Wyrm",
+          "slot": "Dedo",
+          "for": null
+        },
+        {
+          "name": "Bark of the Scale",
+          "slot": "Abalorio",
+          "for": null
+        },
+        {
+          "name": "Bough of the World Tree",
+          "slot": "Arma de dos manos",
+          "for": null
+        },
+        {
+          "name": "Secare'alas, Edge of Shattering Skies",
+          "slot": "Arma de una mano",
+          "for": null
+        },
+        {
+          "name": "Twisted Bough of the World Tree",
+          "slot": "Arma de dos manos",
+          "for": null
+        },
+        {
+          "name": "Despair's End",
+          "slot": "Sostener en mano secundaria",
+          "for": null
+        },
+        {
+          "name": "Undying Leaf",
+          "slot": "Sin confirmar",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/raids/hyjal-summit/nythus-the-dreambound",
+        "https://www.warcrafttavern.com/forever/guides/hyjal-summit/"
+      ]
+    },
+    {
+      "slug": "the-wild-king",
+      "name": "The Wild King",
+      "nameEs": null,
+      "order": 13,
+      "summary": "Jefe final: Valdrus Blackthorne, un druida elfo de la noche que rompió su juramento y se apropió del poder de los Dioses Salvajes, líder del Blackthorne Pact. Todavía no hay una guía completa y verificada: las fuentes solo describen habilidades sueltas y dicen que la pelea empeora por etapas, con cambios de forma al final.",
+      "abilities": [
+        {
+          "name": "Convoke the Spirits",
+          "nameEs": null,
+          "what": "Envía cada cierto tiempo (unos 8 segundos según una guía) un Wild Spirit que se acerca y explota."
+        },
+        {
+          "name": "Assimilation",
+          "nameEs": null,
+          "what": "Genera charcos grandes cerca del jefe que dañan a quien esté dentro y lo curan a él. Nadie debe pisarlos."
+        },
+        {
+          "name": "Dreamfall",
+          "nameEs": null,
+          "what": "Daño periódico a toda la banda cada 2 segundos; fue reducido por hotfix a mediados de diciembre."
+        },
+        {
+          "name": "Dire Laceration",
+          "nameEs": null,
+          "what": "Sangrado sobre el tanque que además reduce a la mitad la sanación que recibe."
+        },
+        {
+          "name": "Dreadful Screech",
+          "nameEs": null,
+          "what": "Miedo de 5 segundos. Usar Fear Ward y Tremor Totem."
+        },
+        {
+          "name": "Wild Form / Spider Form",
+          "nameEs": null,
+          "what": "Formas que adopta más adelante en la pelea; sus efectos concretos no están documentados. Una guía recomienda guardar cooldowns para Wild Form."
+        },
+        {
+          "name": "Crown of the Heavens",
+          "nameEs": null,
+          "what": "Según una guía, mantiene activas sus tres habilidades principales hasta el final del combate."
+        }
+      ],
+      "phases": [
+        {
+          "name": "Sin fases confirmadas",
+          "notes": [
+            "No hay umbrales de vida publicados en las fuentes consultadas.",
+            "El último tercio es el más exigente para el maná de los sanadores y las herramientas contra el miedo.",
+            "Las notas de hotfix también nombran Silken Tombs, Malignancy y Wild Spirit's Detonate, sin describir sus efectos."
+          ]
+        }
+      ],
+      "tanks": [
+        "Vigilar Dire Laceration: el tanque afectado recibe la mitad de sanación."
+      ],
+      "healers": [
+        "Reservar maná para el último tercio.",
+        "Cubrir el daño constante de Dreamfall."
+      ],
+      "dps": [
+        "No pisar los charcos de Assimilation: curan al jefe.",
+        "Evitar que los Wild Spirits exploten sobre el grupo."
+      ],
+      "loot": [
+        {
+          "name": "Corrupted Chestguard of the Harbinger",
+          "slot": "Pecho (ficha de tier)",
+          "for": "Guerrero, Chamán, Brujo (según una sola fuente, sin confirmar oficialmente)"
+        },
+        {
+          "name": "Corrupted Chestguard of the Sentinel",
+          "slot": "Pecho (ficha de tier)",
+          "for": "Paladín, Pícaro, Sacerdote (según una sola fuente, sin confirmar oficialmente)"
+        },
+        {
+          "name": "Corrupted Chestguard of the Warden",
+          "slot": "Pecho (ficha de tier)",
+          "for": "Cazador, Mago, Druida (según una sola fuente, sin confirmar oficialmente)"
+        },
+        {
+          "name": "Amalgamation Splitter",
+          "slot": "Hacha",
+          "for": null
+        },
+        {
+          "name": "Sorlandris, Branch of a Thousand Shapes",
+          "slot": "Bastón",
+          "for": null
+        },
+        {
+          "name": "Temerabor, Greatsword of Reckoning",
+          "slot": "Espada de dos manos",
+          "for": null
+        },
+        {
+          "name": "Worldspine Maul",
+          "slot": "Maza de dos manos",
+          "for": null
+        },
+        {
+          "name": "Thaloruun, Crown of the Wild King",
+          "slot": "Cabeza",
+          "for": null
+        },
+        {
+          "name": "King's Covenant",
+          "slot": "Cuello",
+          "for": null
+        },
+        {
+          "name": "Final Bloom Spaulders",
+          "slot": "Hombros",
+          "for": null
+        },
+        {
+          "name": "Mantle of Malignant Ascension",
+          "slot": "Hombros",
+          "for": null
+        },
+        {
+          "name": "Cloak of Wild Majesty",
+          "slot": "Espalda",
+          "for": null
+        },
+        {
+          "name": "Ritualforged Breastplate",
+          "slot": "Pecho",
+          "for": null
+        },
+        {
+          "name": "Bracers of Borrowed Power",
+          "slot": "Muñecas",
+          "for": null
+        },
+        {
+          "name": "Bracers of the Unmade King",
+          "slot": "Muñecas",
+          "for": null
+        },
+        {
+          "name": "Gloves of Stolen Divinity",
+          "slot": "Manos",
+          "for": null
+        },
+        {
+          "name": "Mortal King Legguards",
+          "slot": "Piernas",
+          "for": null
+        },
+        {
+          "name": "Darkened Apotheosis Signet",
+          "slot": "Dedo",
+          "for": null
+        },
+        {
+          "name": "Wild God's Blessing",
+          "slot": "Abalorio",
+          "for": null
+        },
+        {
+          "name": "Wild God's Favor",
+          "slot": "Abalorio",
+          "for": null
+        },
+        {
+          "name": "Gray Druid Moose Mount",
+          "slot": "Montura",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://warcraft.wiki.gg/wiki/The_Wild_King",
+        "https://frostyboost.com/blog/guides/wow-forever-hyjal-summit-raid-guide",
+        "https://www.icy-veins.com/wow-forever/the-wild-king-boss-guide",
+        "https://mobalytics.gg/wow-forever/raids/wild-king-boss-guide"
+      ]
+    }
+  ],
+  "sources": [
+    "https://worldofwarcraft.blizzard.com/en-us/news/24303009/world-of-warcraft-forever-raid-overview-locations-raid-sizes-and-attunement",
+    "https://news.blizzard.com/es-mx/article/24303009/",
+    "https://news.blizzard.com/en-us/article/24320506",
+    "https://www.warcrafttavern.com/forever/guides/hyjal-summit/",
+    "https://www.warcrafttavern.com/forever/guides/raids/",
+    "https://www.method.gg/wow-forever/raids",
+    "https://frostyboost.com/blog/guides/wow-forever-hyjal-summit-raid-guide",
+    "https://warcraft.wiki.gg/wiki/The_Wild_King"
+  ]
+}

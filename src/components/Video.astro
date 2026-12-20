@@ -1,0 +1,12 @@
+---
+// Miniatura que se convierte en el reproductor de YouTube al pulsarla.
+const { id, title } = Astro.props;
+---
+<div class="video">
+  <button type="button" data-yt={id} data-title={title} aria-label={`Reproducir: ${title}`}>
+    <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy" decoding="async" width="480" height="360" />
+    <span class="play" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5v14l11-7z" fill="currentColor" /></svg>
+    </span>
+  </button>
+</div>

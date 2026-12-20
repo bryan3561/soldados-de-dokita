@@ -1,0 +1,170 @@
+---
+import Base from '../layouts/Base.astro';
+import Video from '../components/Video.astro';
+import '../styles/opening.css';
+import '../styles/global.css';
+import { raids, classes, changes, videos, addons, roster, game, fecha, ROLE_LABEL } from '../lib/data.js';
+
+const latest = videos.find((v) => v.raid) ?? videos[0];
+const latestRaid = raids.find((r) => r.slug === latest?.raid);
+const recent = changes.slice(0, 6);
+const consumables = (game.raidConsumables ?? []).slice(0, 8);
+const required = (addons.addons ?? []).filter((a) => a.required);
+const members = roster.members ?? [];
+const bisCount = classes.reduce((n, c) => n + c.bis.length, 0);
+const withVideo = raids.reduce((n, r) => n + r.bosses.filter((b) => b.video).length, 0);
+---
+<Base home>
+  <section class="ts-register">
+    <h1 class="title">Los Soldados de Dokita</h1>
+    <p class="context">
+      Manual de raid del core 2 para WoW Forever: clases, talentos, consumibles y la táctica de cada jefe con su video.
+    </p>
+    <nav class="menu" data-ts-menu="Menú" aria-label="Principal">
+      <a href="/raids/">Raids</a>
+      <a href="/clases/">Clases</a>
+      <a href="/cambios/">Cambios</a>
+      <a href="/consumibles/">Consumibles</a>
+      <a href="/roster/">Roster</a>
+      <a href="/addons/">Addons</a>
+      <a href="/videos/" data-ts-keep>Videos</a>
+    </nav>
+    <div class="work">
+      <svg viewBox="0 0 660 400" role="img" aria-label="Una cruz roja de sanador y tres galones de soldado superpuestos">
+        <path class="ink-a" fill="var(--red)" d="M150 0h140v130h130v140H290v130H150V270H20V130h130z" />
+        <g class="ink-b" fill="var(--teal)" transform="translate(-100 0)">
+          <path d="M300 60l190 110 190-110v80L490 250 300 140z" />
+          <path d="M300 180l190 110 190-110v80L490 370 300 260z" />
+        </g>
+      </svg>
+    </div>
+    <div class="action"><a class="ts-button" href="/raids/">Abrir guías de raid</a></div>
+  </section>
+
+  <div class="flow">
+    <section class="raids" aria-labelledby="h-raids">
+      <h2 id="h-raids">Tres raids abiertas</h2>
+      <p class="lead">
+        Cada jefe tiene sus habilidades, qué hace cada rol y el video del canal WoW Forever | Guías en español.
+        {withVideo > 0 && ` ${withVideo} jefes ya tienen video.`}
+      </p>
+      {raids.map((r) => (
+        <a class="raid-row" href={`/raids/${r.slug}/`}>
+          <span class="name">{r.name}</span>
+          <span class="es">{r.nameEs}{r.size ? ` · ${r.size} jugadores` : ''}</span>
+          <span class="n">{r.bosses.length} {r.bosses.length === 1 ? 'jefe' : 'jefes'}</span>
+        </a>
+      ))}
+    </section>
+
+    {latest && (
+      <section class="feature" aria-labelledby="h-video">
+        <Video id={latest.id} title={latest.title} />
+        <div class="cap">
+          <h2 id="h-video">El último video del canal</h2>
+          <p class="lead" style="margin-block-start:1rem">{latest.title}</p>
+          <p style="margin-block-start:1rem">
+            {latestRaid
+              ? <a href={`/raids/${latestRaid.slug}/`}>Ver la guía de {latestRaid.name}</a>
+              : <a href="/videos/">Ver todos los videos</a>}
+          </p>
+        </div>
+      </section>
+    )}
+
+    <section aria-labelledby="h-clases">
+      <div class="grid6" style="margin-block-end:clamp(1.5rem,3vw,3rem)">
+        <h2 id="h-clases" style="grid-column:1/4">Nueve clases, con sus specs de raid</h2>
+        <p class="lead" style="grid-column:4/-1;align-self:end">
+          Talentos, rotación, estadísticas y consumibles de cada spec, más el equipo recomendado antes de entrar.
+        </p>
+      </div>
+      <div class="class-list">
+        {classes.map((c) => (
+          <a href={`/clases/${c.slug}/`} style={`--c:${c.color}`}>
+            <span class="dot"></span>
+            <span class="cn">{c.name}</span>
+            <span class="sp">{c.specs.map((s) => s.name).join(' · ')}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="grid6" aria-labelledby="h-cambios">
+      <div style="grid-column:1/3;display:grid;gap:1rem">
+        <h2 id="h-cambios">Qué cambió en tu clase</h2>
+        <p class="lead">Cada noche a las 12 se revisa Wowhead y se añaden aquí los cambios nuevos, en español.</p>
+        <p><a href="/cambios/">Ver todo el historial</a></p>
+      </div>
+      <div class="records" style="grid-column:3/-1">
+        {recent.length === 0 && <p class="empty">Todavía no hay cambios registrados.</p>}
+        {recent.map((ch) => (
+          <article>
+            <p class="when">{fecha(ch.date)}</p>
+            <div>
+              <p><a class="cname" style={`--c:${ch.color}`} href={`/clases/${ch.classSlug}/#cambios`}>{ch.className}</a> · {ch.title}</p>
+              <ul style="margin-block-start:.4rem">
+                {ch.items.slice(0, 3).map((i) => <li>{i}</li>)}
+                {ch.items.length > 3 && <li>y {ch.items.length - 3} más</li>}
+              </ul>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="grid6" aria-labelledby="h-cons">
+      <h2 id="h-cons" style="grid-column:2/-1">Lo que hay que traer en la mochila</h2>
+      <div class="records" style="grid-column:1/5">
+        {consumables.map((c) => (
+          <div>
+            <p class="when">{c.type}</p>
+            <p><strong>{c.name}</strong>{c.effect ? `. ${c.effect}` : ''}</p>
+          </div>
+        ))}
+        {consumables.length === 0 && <p class="empty">La lista general se está preparando. Los consumibles por spec ya están en cada clase.</p>}
+      </div>
+      <p style="grid-column:5/-1;align-self:end"><a class="btn plain" href="/consumibles/">Consumibles por spec</a></p>
+    </section>
+
+    <section class="grid6" aria-labelledby="h-roster">
+      <h2 id="h-roster" style="grid-column:1/4">El core</h2>
+      <div style="grid-column:4/-1;display:grid;gap:1rem">
+        {members.length > 0 ? (
+          <p class="big">
+            {members.length} soldados:
+            {' '}{['tank', 'healer', 'melee', 'ranged'].map((r) => `${members.filter((m) => m.role === r).length} ${ROLE_LABEL[r].toLowerCase()}`).join(', ')}.
+          </p>
+        ) : (
+          <p class="big">El roster todavía está vacío. Se llena desde un archivo del repositorio, un soldado por línea.</p>
+        )}
+        <p><a href="/roster/">Ver el roster</a></p>
+      </div>
+    </section>
+
+    <section class="grid6" aria-labelledby="h-addons">
+      <h2 id="h-addons" style="grid-column:1/-1">Addons que pedimos para raid</h2>
+      <ul class="records" style="grid-column:2/-1">
+        {required.map((a) => (
+          <li style="text-indent:0;padding:1rem 0">
+            <span class="when">{a.category}</span>
+            <span><a href={a.url} rel="noopener"><strong>{a.name}</strong></a>. {a.what}</span>
+          </li>
+        ))}
+      </ul>
+      <p style="grid-column:2/-1"><a href="/addons/">Ver los {(addons.addons ?? []).length} addons y qué permite Forever</a></p>
+    </section>
+
+    <section class="grid6" aria-labelledby="h-next">
+      <h2 id="h-next" style="grid-column:1/5">¿Raid esta semana? Repasa tu clase y los jefes antes de entrar.</h2>
+      <p style="grid-column:4/-1;display:flex;flex-wrap:wrap;gap:.8rem">
+        <a class="btn" href="/raids/">Guías de raid</a>
+        <a class="btn plain" href="/clases/">Mi clase{bisCount > 0 ? ' y equipo' : ''}</a>
+      </p>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .records li::before { content: none; }
+</style>

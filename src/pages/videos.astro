@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import Video from '../components/Video.astro';
+import { videos, raids, channel } from '../lib/data.js';
+const groups = [
+  ...raids.map((r) => ({ title: r.name, href: `/raids/${r.slug}/`, items: videos.filter((v) => v.raid === r.slug) })),
+  { title: 'Otras guías', href: null, items: videos.filter((v) => !v.raid) },
+].filter((g) => g.items.length > 0);
+---
+<Base title="Videos" description="Todos los videos del canal WoW Forever | Guías en español, ordenados por raid.">
+  <div class="page">
+    <header>
+      <h1>Videos</h1>
+      <p class="lead">
+        Todos los videos del canal <a href={channel} rel="noopener">WoW Forever | Guías en español</a>, ordenados por raid. La lista se actualiza sola cada noche.
+      </p>
+    </header>
+    {groups.map((g) => (
+      <section class="sec">
+        <h2>{g.href ? <a href={g.href}>{g.title}</a> : g.title}</h2>
+        <div class="vgrid">
+          {g.items.map((v) => (
+            <div>
+              <Video id={v.id} title={v.title} />
+              <p>{v.title}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>

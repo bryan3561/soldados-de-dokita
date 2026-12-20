@@ -1,0 +1,260 @@
+{
+  "slug": "cazador",
+  "name": "Cazador",
+  "nameEn": "Hunter",
+  "summary": "El Cazador de Forever es un DPS puro con tres caminos más marcados que en Classic: Beast Mastery potencia a la mascota y suma halcones invocados, Marksmanship se centra en disparos fuertes (con el nuevo Sniper Shot y la opción de jugar sin mascota con Lone Wolf) y Survival pasó de ser una rama de JcJ a un estilo que alterna cuerpo a cuerpo y distancia. Auto Shot ya no se corta al lanzar otras habilidades, las trampas se pueden usar en combate, las mascotas heredan estadísticas del cazador y Trueshot Aura solo da poder de ataque a distancia. Tras un inicio muy fuerte, todas las especializaciones recibieron una reducción de daño el 4 de diciembre.",
+  "roles": ["ranged", "melee"],
+  "specs": [
+    {
+      "slug": "bestias",
+      "name": "Bestias",
+      "nameEn": "Beast Mastery",
+      "role": "ranged",
+      "raid": "viable",
+      "summary": "DPS a distancia cuyo daño pasa en buena parte por la mascota, que hereda poder de ataque y crítico del cazador. Suma el botón nuevo Summon Hawk y dos reutilizaciones de daño (Rapid Fire y Bestial Wrath). La rotación es una lista de prioridades simple; la mascota perdió algo de daño con los ajustes del 4 y 8 de diciembre.",
+      "talents": {
+        "notes": "Build de mazmorras y banda 31/20/0: Beast Mastery completo hasta Summon Hawk y Bestial Wrath, saltando los talentos que no dan daño, y 20 puntos en Marksmanship para Lethal Attacks, Careful Aim, Mortal Shots y Trueshot Aura, que también mejoran a la mascota por la transferencia de estadísticas. La guía valora Mortal Shots apenas por encima de Improved Tracking.",
+        "key": [
+          { "name": "Summon Hawk", "nameEs": null, "why": "Talento nuevo: invoca un halcón que ataca al objetivo; es un botón más en la rotación." },
+          { "name": "Bestial Wrath", "nameEs": null, "why": "Reutilización de daño de la mascota." },
+          { "name": "Lethal Attacks", "nameEs": null, "why": "Talento de Marksmanship que, según la guía, también mejora a la mascota por la transferencia de estadísticas." },
+          { "name": "Careful Aim", "nameEs": null, "why": "Convierte el intelecto en poder de ataque." },
+          { "name": "Trueshot Aura", "nameEs": null, "why": "Poder de ataque a distancia para toda la banda (90 en rango máximo desde el 4 de diciembre)." },
+          { "name": "Mortal Shots", "nameEs": null, "why": "La guía lo valora apenas por encima de Improved Tracking para esta build." },
+          { "name": "Intimidation", "nameEs": null, "why": "Aturdimiento de la mascota; fuera de eso es un aumento de daño muy pequeño." }
+        ],
+        "calculatorUrl": "https://www.wowhead.com/forever/talent-calc/hunter/vgakgd5320001505101251-00530520014_t0/0ACbbbghhhhmhkkkQkkpRs1CFDGkmmmm",
+        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/talent-builds-pve-dps"
+      },
+      "rotation": [
+        "Mantén siempre Hunter's Mark en el objetivo.",
+        "Mantén Serpent Sting.",
+        "Usa Summon Hawk.",
+        "Arcane Shot cada tercera vuelta, en lugar de Summon Hawk.",
+        "Aimed Shot.",
+        "Rapid Fire y Bestial Wrath siempre que estén disponibles, junto con abalorios o raciales.",
+        "Tranquilizing Shot cuando te lo asignen."
+      ],
+      "stats": [
+        "Golpe (Hit) hasta 8%",
+        "Crítico",
+        "Celeridad (Haste)",
+        "Agilidad",
+        "Intelecto",
+        "Poder de ataque a distancia",
+        "Espíritu",
+        "Aguante"
+      ],
+      "consumables": [
+        { "name": "Flask of Natural Aggression", "nameEs": "Frasco de agresividad natural", "type": "frasco", "note": "Para Hyjal Summit y Barrow Deeps." },
+        { "name": "Flask of Distilled Wisdom", "nameEs": null, "type": "frasco", "note": "Alternativa de maná (Onyxia, Hyjal, Barrow Deeps)." },
+        { "name": "Elixir of the Mongoose", "nameEs": "Elixir de la mangosta", "type": "elixir", "note": "Agilidad y crítico." },
+        { "name": "Ground Scorpok Assay", "nameEs": null, "type": "otro", "note": "Consumible de las Tierras Devastadas." },
+        { "name": "Juju Might", "nameEs": "Poderío juju", "type": "elixir", "note": "Poder de ataque." },
+        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "Listado por Wowhead entre los elixires recomendados (sostén de maná)." },
+        { "name": "Elixir of Greater Fortitude", "nameEs": null, "type": "elixir", "note": "Vida." },
+        { "name": "Major Frenzy Potion", "nameEs": null, "type": "pocion", "note": "Poción de combate." },
+        { "name": "Major Mana Potion", "nameEs": null, "type": "pocion", "note": "Maná; también Demonic Rune o Dark Rune." },
+        { "name": "Lesser Mana Oil", "nameEs": null, "type": "arma", "note": "Aceite para el arma cuerpo a cuerpo." },
+        { "name": "Flank au Poivre", "nameEs": null, "type": "comida", "note": "Alternativa: Swiftstrike Steak." },
+        { "name": "Swiftfeather Arrow", "nameEs": null, "type": "otro", "note": "Munición para arco; con arma de fuego usa Swiftstrike Shot." },
+        { "name": "Goblin Sapper Charge", "nameEs": "Carga de zapador goblin", "type": "otro", "note": "Explosivos, junto con Ez-Thro Dynamite II." }
+      ],
+      "sources": [
+        "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/talent-builds-pve-dps",
+        "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/rotation-cooldowns-pve-dps",
+        "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/stat-priority-pve-dps",
+        "https://www.wowhead.com/forever/guide/classes/hunter/beast-mastery/enchants-consumables-pve-dps",
+        "https://www.warcrafttavern.com/forever/guides/hunter/"
+      ]
+    },
+    {
+      "slug": "punteria",
+      "name": "Puntería",
+      "nameEn": "Marksmanship",
+      "role": "ranged",
+      "raid": "meta",
+      "summary": "DPS a distancia de disparos fuertes y daño base alto; fue la especialización del cazador en el primer clear mundial de Hyjal Summit. Su talento final Sniper Shot tiene 4 segundos de lanzamiento y gasta mucho maná, así que gran parte de la build busca eficiencia. Lone Wolf permite jugar sin mascota, pero con el balance actual sigue rindiendo más llevarla. Aporta poca utilidad a la banda más allá de Trueshot Aura.",
+      "talents": {
+        "notes": "Build de mazmorras y banda 7/39/5: casi todo en Marksmanship (daño, reducción de coste y de reutilización de los disparos, incluido Efficiency a fondo por el coste de Sniper Shot), con Deadly Aspects en Beast Mastery e Improved Tracking en Survival como únicos talentos útiles fuera del árbol. El cazador del primer clear mundial usó una variante 5/41/5 de tipo torreta.",
+        "key": [
+          { "name": "Sniper Shot", "nameEs": null, "why": "Talento final nuevo: disparo de largo alcance con 4 s de lanzamiento y 15 s de reutilización." },
+          { "name": "Efficiency", "nameEs": null, "why": "Reduce costes de maná; necesario por lo caro que es Sniper Shot." },
+          { "name": "Careful Aim", "nameEs": null, "why": "Suma poder de ataque igual al 100% del intelecto." },
+          { "name": "Trueshot Aura", "nameEs": null, "why": "Poder de ataque a distancia para la banda; ya no da poder cuerpo a cuerpo." },
+          { "name": "Rapid Recuperation", "nameEs": null, "why": "Con Serpent Sting activo, parte de la regeneración de maná continúa mientras lanzas." },
+          { "name": "Deadly Aspects", "nameEs": null, "why": "El talento que vale la pena tomar en Beast Mastery." },
+          { "name": "Improved Tracking", "nameEs": null, "why": "5% más de daño contra el tipo de criatura que estés rastreando." },
+          { "name": "Lone Wolf", "nameEs": null, "why": "15% más de daño sin mascota; hoy rinde menos que llevar mascota." }
+        ],
+        "calculatorUrl": "https://www.wowhead.com/forever/talent-calc/hunter/vgakgd502-0053552501520051-5_t0/1CFGhhhkMNhhRs0A1E2A1D0C",
+        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps"
+      },
+      "rotation": [
+        "Mantén siempre Hunter's Mark en el objetivo.",
+        "Mantén Serpent Sting.",
+        "Arcane Shot.",
+        "Aimed Shot (comparte reutilización con Multi-Shot).",
+        "Sniper Shot si lo tienes por talentos.",
+        "Rapid Fire siempre que esté disponible, junto con abalorios o raciales.",
+        "Tranquilizing Shot cuando te lo asignen."
+      ],
+      "stats": [
+        "Golpe (Hit) hasta 8%",
+        "Crítico",
+        "Celeridad (Haste)",
+        "Agilidad",
+        "Intelecto",
+        "Poder de ataque a distancia",
+        "Espíritu",
+        "Aguante"
+      ],
+      "consumables": [
+        { "name": "Flask of Natural Aggression", "nameEs": "Frasco de agresividad natural", "type": "frasco", "note": "Para Hyjal Summit y Barrow Deeps." },
+        { "name": "Flask of Distilled Wisdom", "nameEs": null, "type": "frasco", "note": "Alternativa de maná (Onyxia, Hyjal, Barrow Deeps)." },
+        { "name": "Elixir of the Mongoose", "nameEs": "Elixir de la mangosta", "type": "elixir", "note": "Agilidad y crítico." },
+        { "name": "Ground Scorpok Assay", "nameEs": null, "type": "otro", "note": "Consumible de las Tierras Devastadas." },
+        { "name": "Juju Might", "nameEs": "Poderío juju", "type": "elixir", "note": "Poder de ataque." },
+        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "Listado por Wowhead entre los elixires recomendados (sostén de maná)." },
+        { "name": "Elixir of Greater Fortitude", "nameEs": null, "type": "elixir", "note": "Vida." },
+        { "name": "Major Frenzy Potion", "nameEs": null, "type": "pocion", "note": "Poción de combate." },
+        { "name": "Major Mana Potion", "nameEs": null, "type": "pocion", "note": "Maná; también Demonic Rune o Dark Rune." },
+        { "name": "Lesser Mana Oil", "nameEs": null, "type": "arma", "note": "Aceite para el arma cuerpo a cuerpo." },
+        { "name": "Flank au Poivre", "nameEs": null, "type": "comida", "note": "Alternativa: Swiftstrike Steak." },
+        { "name": "Swiftfeather Arrow", "nameEs": null, "type": "otro", "note": "Munición para arco; con arma de fuego usa Swiftstrike Shot." },
+        { "name": "Goblin Sapper Charge", "nameEs": "Carga de zapador goblin", "type": "otro", "note": "Explosivos, junto con Ez-Thro Dynamite II." }
+      ],
+      "sources": [
+        "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/overview-pve-dps",
+        "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/talent-builds-pve-dps",
+        "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/rotation-cooldowns-pve-dps",
+        "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/stat-priority-pve-dps",
+        "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/enchants-consumables-pve-dps",
+        "https://www.warcrafttavern.com/forever/news/what-specs-were-used-for-world-first-raids-in-wow-forever/"
+      ]
+    },
+    {
+      "slug": "supervivencia",
+      "name": "Supervivencia",
+      "nameEn": "Survival",
+      "role": "melee",
+      "raid": "viable",
+      "summary": "En Forever es la especialización de combate cercano del cazador: pelea cuerpo a cuerpo con Raptor Strike y Mongoose Bite, trampas en combate y la patada nueva Strider Kick, y puede alternar con disparos (weaving). Hay dos builds de banda, una totalmente cuerpo a cuerpo y otra que alterna con arma a dos manos. Varias listas de niveles la pusieron muy arriba al lanzamiento, antes de la reducción de daño del 4 de diciembre.",
+      "talents": {
+        "notes": "Build cuerpo a cuerpo 16/10/25: Survival hasta los talentos de daño cuerpo a cuerpo, 16 puntos en Beast Mastery para llegar a Summon Hawk y 10 en Marksmanship; se saltan Lightning Reflexes y Lacerating Strikes porque rinden poco. Build de weaving 0/20/31: Survival completa incluyendo Lacerating Strikes (mejora Mongoose Bite con arma a dos manos) y 20 puntos en Marksmanship para el daño a distancia.",
+        "key": [
+          { "name": "Strider Kick", "nameEs": null, "why": "Talento nuevo cuerpo a cuerpo; desde el 4 de diciembre comparte reutilización con Aimed Shot y Multi-Shot." },
+          { "name": "Summon Hawk", "nameEs": null, "why": "Botón extra de daño en la build cuerpo a cuerpo (16 puntos en Beast Mastery)." },
+          { "name": "Lacerating Strikes", "nameEs": null, "why": "Solo en la build de weaving con arma a dos manos; en cuerpo a cuerpo puro se omite." },
+          { "name": "Careful Aim", "nameEs": null, "why": "Si se toma, convierte el intelecto en poder de ataque." },
+          { "name": "Improved Tracking", "nameEs": null, "why": "5% más de daño contra el tipo de criatura rastreado." }
+        ],
+        "calculatorUrl": "https://www.wowhead.com/forever/talent-calc/hunter/vgakgd51202005001-005005-5002302300502201_t0/2ADeeeHGMsQ0ACEbHm1cccc2P1cF",
+        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/hunter/survival/talent-builds-pve-dps"
+      },
+      "rotation": [
+        "Mantén siempre Hunter's Mark en el objetivo.",
+        "Ten siempre Raptor Strike en cola.",
+        "Si Serpent Sting no está activo y tienes el beneficio de Strider Kick: sal, lanza Serpent Sting más un disparo automático y vuelve a entrar.",
+        "Mongoose Bite.",
+        "Immolation Trap.",
+        "Strider Kick.",
+        "Summon Hawk si lo tienes por talentos.",
+        "Rapid Fire siempre que esté disponible; Tranquilizing Shot cuando te lo asignen."
+      ],
+      "stats": [
+        "Golpe (Hit)",
+        "Crítico",
+        "Celeridad (Haste)",
+        "Agilidad",
+        "Intelecto",
+        "Fuerza",
+        "Poder de ataque",
+        "Espíritu",
+        "Aguante"
+      ],
+      "consumables": [
+        { "name": "Flask of Natural Aggression", "nameEs": "Frasco de agresividad natural", "type": "frasco", "note": "Para la build de weaving (Hyjal Summit y Barrow Deeps)." },
+        { "name": "Flask of Natural Precision", "nameEs": null, "type": "frasco", "note": "Para la build totalmente cuerpo a cuerpo." },
+        { "name": "Flask of Distilled Wisdom", "nameEs": null, "type": "frasco", "note": "Alternativa de maná." },
+        { "name": "Elixir of the Mongoose", "nameEs": "Elixir de la mangosta", "type": "elixir", "note": "Agilidad y crítico." },
+        { "name": "Elixir of Greater Strength", "nameEs": null, "type": "elixir", "note": "Fuerza para el daño cuerpo a cuerpo." },
+        { "name": "Ground Scorpok Assay", "nameEs": null, "type": "otro", "note": "Consumible de las Tierras Devastadas." },
+        { "name": "Juju Might", "nameEs": "Poderío juju", "type": "elixir", "note": "Poder de ataque." },
+        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "Listado por Wowhead entre los elixires recomendados (sostén de maná)." },
+        { "name": "Elixir of Greater Fortitude", "nameEs": null, "type": "elixir", "note": "Vida." },
+        { "name": "Major Frenzy Potion", "nameEs": null, "type": "pocion", "note": "Poción de combate." },
+        { "name": "Major Mana Potion", "nameEs": null, "type": "pocion", "note": "Maná; también Demonic Rune o Dark Rune." },
+        { "name": "Elemental Sharpening Stone", "nameEs": null, "type": "arma", "note": "Mano principal o arma a dos manos; Shadow Oil en la mano secundaria." },
+        { "name": "Flank au Poivre", "nameEs": null, "type": "comida", "note": "Alternativa: Swiftstrike Steak." },
+        { "name": "Dragonbreath Chili", "nameEs": "Ají aliento de dragón", "type": "comida", "note": "Efecto adicional al pelear cuerpo a cuerpo." },
+        { "name": "Swiftfeather Arrow", "nameEs": null, "type": "otro", "note": "Munición para arco; con arma de fuego usa Swiftstrike Shot." },
+        { "name": "Goblin Sapper Charge", "nameEs": "Carga de zapador goblin", "type": "otro", "note": "Explosivos, junto con Ez-Thro Dynamite II." }
+      ],
+      "sources": [
+        "https://www.wowhead.com/forever/guide/classes/hunter/survival/talent-builds-pve-dps",
+        "https://www.wowhead.com/forever/guide/classes/hunter/survival/rotation-cooldowns-pve-dps",
+        "https://www.wowhead.com/forever/guide/classes/hunter/survival/stat-priority-pve-dps",
+        "https://www.wowhead.com/forever/guide/classes/hunter/survival/enchants-consumables-pve-dps",
+        "https://www.warcrafttavern.com/forever/guides/hunter/"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-08",
+      "title": "Hotfix 8 dic",
+      "items": [
+        "Las mascotas ya no reciben demasiado índice de golpe: ahora lo heredan del golpe a distancia del cazador.",
+        "Se corrigió que el daño de Summon Hawk se hubiera reducido más de lo previsto.",
+        "La vida base de todas las mascotas aumenta 25% y su escalado de vida también 25% (compensación por el aumento de aguante de los jugadores).",
+        "El daño de ataque automático de las mascotas baja 20%, como corrección de un error que les daba daño de más.",
+        "La sanación de Mend Pet aumenta 25%."
+      ],
+      "sourceUrl": "https://www.wowhead.com/forever/news/buffs-to-pet-health-and-changes-to-writs-wow-forever-hotfixes-for-december-8-384153"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Hotfix 7 dic",
+      "items": [
+        "Se retiró el acceso involuntario a algunos talentos de cazador de etapas tempranas del desarrollo; los puntos gastados en ellos fueron devueltos."
+      ],
+      "sourceUrl": "https://www.wowhead.com/forever/news/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december-384134"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Reducción de daño 4 dic",
+      "items": [
+        "Blizzard redujo el daño de las tres especializaciones, también para bajar su daño explosivo en JcJ.",
+        "Strider Kick ahora comparte reutilización con Aimed Shot y Multi-Shot.",
+        "El daño de todos los rangos de Arcane Shot baja alrededor de 30%.",
+        "Hunter's Mark otorga 90 de poder de ataque a distancia en rango máximo (antes 143); los rangos menores bajan en proporción.",
+        "Trueshot Aura otorga 90 de poder de ataque a distancia en rango máximo (antes 100).",
+        "Lone Wolf aumenta el daño sin mascota en 15% (antes 20%).",
+        "Volley ahora tiene 30 segundos de reutilización.",
+        "El daño de Summon Hawk baja alrededor de 25%."
+      ],
+      "sourceUrl": "https://www.wowhead.com/forever/news/hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-december-384110"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Hotfix 25 nov",
+      "items": [
+        "Se corrigió que las mascotas tuvieran 0% de probabilidad de crítico en sus ataques básicos cuerpo a cuerpo.",
+        "Beast Mastery: los halcones invocados atacan al objetivo sobre el que se invocan aunque la mascota esté en pasivo.",
+        "Beast Mastery: los halcones invocados se retiran al completar Dismiss Pet o al hacer clic derecho en su icono.",
+        "Beast Mastery: los halcones invocados atacan a tu objetivo actual si no están atacando a nadie.",
+        "Beast Mastery: se corrigió que los halcones invocados tuvieran cerca de 5% menos de crítico de lo previsto."
+      ],
+      "sourceUrl": "https://www.wowhead.com/forever/news/fixes-for-legacy-points-classes-and-quests-wow-forever-hotfixes-for-november-384000"
+    }
+  ],
+  "sources": [
+    "https://www.wowhead.com/forever/guides/classes/hunter",
+    "https://www.wowhead.com/forever/guide/classes/hunter/marksmanship/overview-pve-dps",
+    "https://www.warcrafttavern.com/forever/guides/hunter/",
+    "https://www.wowhead.com/forever/news/hunter-nerfed-in-wow-forever-hotfixes-384099",
+    "https://www.warcrafttavern.com/forever/news/what-specs-were-used-for-world-first-raids-in-wow-forever/",
+    "https://www.wowhead.com/forever/news"
+  ]
+}

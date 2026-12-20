@@ -1,0 +1,358 @@
+{
+  "slug": "brujo",
+  "name": "Brujo",
+  "nameEn": "Warlock",
+  "summary": "En Forever el brujo conserva su identidad de lanzador con maldiciones, efectos de daño en el tiempo y demonios, pero con herramientas nuevas: Affliction canaliza Wrack para acelerar sus efectos periódicos, Demonology juega con Decimation y Soul Fire, y Destruction suma Incinerate, Conflagrate que no consume Immolate y Bane of Havoc para dañar a dos objetivos. Frente a Classic, las mascotas escalan distinto con el Aguante del brujo, las Spellstone solo aumentan el daño de Sombras y hay una categoría de hechizos Bane (Agony, Doom, Havoc).",
+  "roles": ["ranged"],
+  "specs": [
+    {
+      "slug": "afliccion",
+      "name": "Aflicción",
+      "nameEn": "Affliction",
+      "role": "ranged",
+      "raid": "meta",
+      "summary": "Mantiene Corruption, Siphon Life, Bane of Agony e Immolate y rellena con Wrack o Shadow Bolt. Tras las mejoras a Wrack es de lo más fuerte en un solo objetivo y además reparte daño entre varios enemigos en peleas de consejo. En los registros de Hyjal Summit del 19 de diciembre es la cuarta de 20 especializaciones de daño.",
+      "talents": {
+        "notes": "Method describe dos builds de nivel 60 sin publicar el reparto exacto de puntos. La build de Wrack (con bajada a Demonology) potencia Wrack con Soul Siphon, Shadow Mastery y Malevolence, y sacrifica al Imp para ganar 15 % de daño de Sombras; la guía la considera la mejor para un solo objetivo y algo más resistente. La build Shadow Mastery/Ruin baja a Destruction (Bane, Improved Shadow Bolt, Cataclysm, Ruin, Agonizing Flames) para convertir Shadow Bolt en una parte grande del daño. En ambas, Improved Corruption 5/5 vuelve instantánea Corruption y Suppression se conserva por la reducción de amenaza. El enlace es la calculadora general, no una build precargada.",
+        "key": [
+          { "name": "Wrack", "nameEs": null, "why": "Canalización nueva de Forever: daño de Sombras cada segundo durante 6 s y, mientras se canaliza, Siphon Life, Corruption y Bane of Agony hacen su daño periódico 100 % más rápido." },
+          { "name": "Soul Siphon", "nameEs": null, "why": "Aumenta Drain Life, Drain Soul y Wrack 4/8/12 % por cada Corruption, Siphon Life o Bane of Agony activo en el objetivo (máximo 36 %)." },
+          { "name": "Shadow Mastery", "nameEs": "Maestría de las Sombras", "why": "Aumento directo del daño de Sombras." },
+          { "name": "Malevolence", "nameEs": null, "why": "Potencia Wrack y Shadow Bolt en ambas builds." },
+          { "name": "Improved Corruption", "nameEs": "Corrupción mejorada", "why": "Con 5/5 Corruption es instantánea, clave en peleas con varios objetivos." },
+          { "name": "Nightfall", "nameEs": "Ocaso", "why": "Otorga Shadow Bolt instantáneos que tienen prioridad en la rotación." },
+          { "name": "Improved Shadow Bolt", "nameEs": null, "why": "Aumenta el daño cuando Shadow Bolt hace crítico, incluidos los de Nightfall." },
+          { "name": "Suppression", "nameEs": "Supresión", "why": "Reduce la amenaza; la guía recomienda mantenerlo incluso con el tope de golpe." },
+          { "name": "Demonic Sacrifice", "nameEs": "Sacrificio demoníaco", "why": "En la build de Wrack se sacrifica al Imp para obtener 15 % de daño de Sombras." },
+          { "name": "Ruin", "nameEs": "Ruina", "why": "Mayor daño crítico en la build Shadow Mastery/Ruin." }
+        ],
+        "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/affliction-warlock/talents"
+      },
+      "rotation": [
+        "Envía a la mascota a atacar y aplica la maldición que te asignó la banda.",
+        "Shadow Bolt cuando salte Nightfall.",
+        "Amplify Curse junto con Bane of Agony.",
+        "Corruption.",
+        "Siphon Life.",
+        "Immolate.",
+        "Rellena con Wrack o Shadow Bolt según tu build.",
+        "Life Tap bajo 30 % de maná, salvo en el último minuto de la pelea.",
+        "Deja que los efectos periódicos terminen antes de volver a aplicarlos: renovar antes no extiende la duración."
+      ],
+      "stats": [
+        "Golpe con hechizos (Hit) hasta 17 % contra jefes de banda",
+        "Daño con hechizos",
+        "Daño de Sombras",
+        "Penetración (Spell Piercing) hasta dejar la resistencia del objetivo en 0",
+        "Golpe crítico",
+        "Intelecto",
+        "Celeridad (la de menor valor: no acelera el daño en el tiempo)",
+        "MP5",
+        "Espíritu"
+      ],
+      "consumables": [
+        { "name": "Flask of Natural Aggression", "nameEs": null, "type": "frasco", "note": "El mejor frasco para Hyjal Summit y Barrow Deeps según Method." },
+        { "name": "Flask of Supreme Power", "nameEs": "Frasco de poder supremo", "type": "frasco", "note": "Para el resto de bandas y contenido." },
+        { "name": "Elixir of Shadow Power", "nameEs": "Elixir de poder de las Sombras", "type": "elixir", "note": "Daño de Sombras." },
+        { "name": "Greater Arcane Elixir", "nameEs": "Elixir Arcano superior", "type": "elixir", "note": "Daño con hechizos." },
+        { "name": "Baked Salmon", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
+        { "name": "Lobster Stew", "nameEs": null, "type": "comida", "note": "Alternativa de comida." },
+        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción de daño." },
+        { "name": "Living Action Potion", "nameEs": null, "type": "pocion", "note": "Poción de supervivencia." },
+        { "name": "Major Rejuvenation Potion", "nameEs": null, "type": "pocion", "note": "Poción de supervivencia." },
+        { "name": "Greater Spellstone", "nameEs": null, "type": "arma", "note": "Se aplica al arma antes del combate; en Forever solo aumenta el daño de Sombras." },
+        { "name": "Demonic Rune", "nameEs": "Runa demoníaca", "type": "otro", "note": "Recuperación de maná." },
+        { "name": "Healthstone", "nameEs": "Piedra de salud", "type": "otro", "note": "Prepárala antes del combate; deja también una Soulstone en un sanador." }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/class-guides/affliction-warlock/talents",
+        "https://www.method.gg/wow-forever/class-guides/affliction-warlock/rotation-and-playstyle",
+        "https://www.method.gg/wow-forever/class-guides/affliction-warlock/bis-gear-and-stats",
+        "https://www.method.gg/wow-forever/class-guides/affliction-warlock/enchants-and-consumables",
+        "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+        "https://wow.gg/meta/forever?boss=3338&raid=3002"
+      ]
+    },
+    {
+      "slug": "demonologia",
+      "name": "Demonología",
+      "nameEn": "Demonology",
+      "role": "ranged",
+      "raid": "viable",
+      "summary": "Daño apoyado en el demonio, con Bane of Doom, Corruption e Immolate de base y Soul Fire gratuito gracias a Decimation cuando el jefe baja de 35 %. Es una especialización muy resistente. Las fuentes discrepan sobre su nivel: una lista del 17 de diciembre la pone en A, mientras que los registros de Hyjal Summit del 19 de diciembre la dejan en el puesto 18 de 20.",
+      "talents": {
+        "notes": "Method presenta tres variantes sin reparto exacto por árbol. Fire Brand usa al Imp, Searing Pain como relleno y Soul Fire con Decimation; la guía la considera algo mejor con equipo inicial. Shadow Brand usa a la Succubus y Shadow Bolt en lugar de Searing Pain, y hoy rinde menos. Execute juega como Shadow Brand hasta 35 % de vida del jefe, momento en que sacrifica a la Succubus e invoca al Imp para obtener Decimation; se espera que mejore con mejor equipo. Suppression (Affliction) es opcional si falta golpe e Improved Sayaad puede cambiarse por Demonic Embrace. El enlace es la calculadora general, no una build precargada.",
+        "key": [
+          { "name": "Decimation", "nameEs": null, "why": "Permite lanzar Soul Fire sin gastar fragmentos de alma durante la fase de ejecución." },
+          { "name": "Demonic Brand", "nameEs": null, "why": "Marca que debe mantenerse en el objetivo; en la variante Shadow Brand se renueva con Searing Pain." },
+          { "name": "Demonic Sacrifice", "nameEs": "Sacrificio demoníaco", "why": "Se sacrifica un demonio antes del combate y, en la variante Execute, a la Succubus al llegar a 35 %." },
+          { "name": "Fel Domination", "nameEs": "Dominación vil", "why": "Permite invocar rápido al Imp tras el sacrificio en la variante Execute." },
+          { "name": "Demonic Embrace", "nameEs": "Abrazo demoníaco", "why": "Alternativa defensiva a Improved Sayaad con una pérdida pequeña de daño." },
+          { "name": "Improved Sayaad", "nameEs": null, "why": "La guía lo considera débil porque solo mejora Lash of Pain." },
+          { "name": "Suppression", "nameEs": "Supresión", "why": "Opcional si te cuesta llegar al tope de golpe." }
+        ],
+        "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/demonology-warlock/talents"
+      },
+      "rotation": [
+        "Bane of Doom si va a durar completo.",
+        "Corruption.",
+        "Immolate.",
+        "Soul Fire cuando tengas Decimation.",
+        "Searing Pain como relleno (Fire Brand); en Shadow Brand, Searing Pain solo para renovar Demonic Brand y Shadow Bolt como relleno.",
+        "Variante Execute: al 35 % usa Demonic Sacrifice sobre la Succubus, luego Fel Domination e invoca al Imp.",
+        "Life Tap bajo 30 % de maná, salvo en el último minuto de la pelea."
+      ],
+      "stats": [
+        "Golpe con hechizos (Hit) hasta 17 % contra jefes de banda",
+        "Daño con hechizos",
+        "Daño de Fuego o de Sombras según la variante (Fire Brand o Shadow Brand)",
+        "Spell Piercing hasta dejar la resistencia del objetivo en 0",
+        "Golpe crítico",
+        "Celeridad",
+        "Intelecto",
+        "MP5",
+        "Espíritu"
+      ],
+      "consumables": [
+        { "name": "Flask of Natural Aggression", "nameEs": null, "type": "frasco", "note": "Recomendado para Hyjal Summit y Barrow Deeps." },
+        { "name": "Flask of Supreme Power", "nameEs": "Frasco de poder supremo", "type": "frasco", "note": "Para el resto de bandas y contenido." },
+        { "name": "Elixir of Shadow Power", "nameEs": "Elixir de poder de las Sombras", "type": "elixir", "note": "Daño de Sombras." },
+        { "name": "Greater Arcane Elixir", "nameEs": "Elixir Arcano superior", "type": "elixir", "note": "Daño con hechizos." },
+        { "name": "Baked Salmon", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
+        { "name": "Lobster Stew", "nameEs": null, "type": "comida", "note": "Alternativa de comida." },
+        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción de daño." },
+        { "name": "Living Action Potion", "nameEs": null, "type": "pocion", "note": "Poción de supervivencia." },
+        { "name": "Major Rejuvenation Potion", "nameEs": null, "type": "pocion", "note": "Poción de supervivencia." },
+        { "name": "Demonic Rune", "nameEs": "Runa demoníaca", "type": "otro", "note": "Recuperación de maná." }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/class-guides/demonology-warlock/talents",
+        "https://www.method.gg/wow-forever/class-guides/demonology-warlock/rotation-and-playstyle",
+        "https://www.method.gg/wow-forever/class-guides/demonology-warlock/bis-gear-and-stats",
+        "https://www.method.gg/wow-forever/class-guides/demonology-warlock/enchants-and-consumables",
+        "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+        "https://wow.gg/meta/forever?boss=3338&raid=3002"
+      ]
+    },
+    {
+      "slug": "destruccion",
+      "name": "Destrucción",
+      "nameEn": "Destruction",
+      "role": "ranged",
+      "raid": "nicho",
+      "summary": "Lanzador de daño directo: mantiene Immolate, usa Conflagrate y Shadowburn y rellena con Incinerate, con mucho crítico proveniente de los talentos. Bane of Havoc le da daño a dos objetivos y tiene buen daño en área, pero es la especialización de brujo con menos presencia en bandas (puesto 19 de 20 en los registros de Hyjal Summit del 19 de diciembre).",
+      "talents": {
+        "notes": "Method propone una única build general de PvE para mazmorras y bandas, sin publicar el reparto exacto de puntos. Se apoya en Fire and Brimstone y Ruin para el crítico, Shadow and Flame para que Conflagrate no consuma Immolate, Bane of Havoc para el daño a dos objetivos y Suppression para necesitar menos golpe en el equipo. La guía reconoce que queda algo por detrás de Demonology y Affliction en un solo objetivo. El enlace es la calculadora general, no una build precargada.",
+        "key": [
+          { "name": "Fire and Brimstone", "nameEs": null, "why": "Aporta probabilidad de crítico gratuita, una de las bases de la build." },
+          { "name": "Ruin", "nameEs": "Ruina", "why": "Mucho daño adicional porque los hechizos de Destruction hacen crítico con frecuencia." },
+          { "name": "Shadow and Flame", "nameEs": null, "why": "Hace que Conflagrate no consuma Immolate; su bonificación de daño de Fuego o Sombras es 4/8/12/16/20 %." },
+          { "name": "Bane of Havoc", "nameEs": null, "why": "Daño repartido a un segundo objetivo; en área se aplica al objetivo principal con más vida." },
+          { "name": "Conflagrate", "nameEs": "Conflagrar", "why": "Golpe instantáneo que requiere Immolate activo." },
+          { "name": "Incinerate", "nameEs": "Incinerar", "why": "Relleno principal, exclusivo de Destruction." },
+          { "name": "Shadowburn", "nameEs": null, "why": "Golpe instantáneo de la rotación; en mazmorras puede sincronizarse con la muerte del enemigo para no perder el fragmento de alma." },
+          { "name": "Suppression", "nameEs": "Supresión", "why": "Reduce la cantidad de golpe necesaria en el equipo." }
+        ],
+        "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/destruction-warlock/talents"
+      },
+      "rotation": [
+        "Antes del pull: Incinerate desde lejos, ataque de la mascota e Immolate justo antes de que el tanque entre.",
+        "Aplica la maldición que te asignó la banda.",
+        "Bane of Doom si la pelea dura lo suficiente; si queda menos de 1 minuto, Bane of Agony con Amplify Curse.",
+        "Mantén Immolate y Corruption.",
+        "Conflagrate con Immolate activo.",
+        "Shadowburn.",
+        "Incinerate como relleno con Immolate activo.",
+        "Life Tap bajo 30 % de maná, salvo en el último minuto.",
+        "En área: Bane of Havoc en el objetivo principal, Corruption y Bane of Agony repartidos, y Rain of Fire o Hellfire."
+      ],
+      "stats": [
+        "Golpe con hechizos (Hit) hasta 17 % contra jefes de banda",
+        "Spell Piercing hasta dejar la resistencia del objetivo en 0",
+        "Daño con hechizos",
+        "Celeridad",
+        "Daño de Fuego",
+        "Daño de Sombras",
+        "Golpe crítico (vale menos porque los talentos ya dan mucho)",
+        "Intelecto",
+        "MP5",
+        "Espíritu"
+      ],
+      "consumables": [
+        { "name": "Flask of Natural Aggression", "nameEs": null, "type": "frasco", "note": "Recomendado para Hyjal Summit y Barrow Deeps." },
+        { "name": "Flask of Supreme Power", "nameEs": "Frasco de poder supremo", "type": "frasco", "note": "Para el resto de bandas y contenido." },
+        { "name": "Elixir of Shadow Power", "nameEs": "Elixir de poder de las Sombras", "type": "elixir", "note": "Daño de Sombras." },
+        { "name": "Greater Arcane Elixir", "nameEs": "Elixir Arcano superior", "type": "elixir", "note": "Daño con hechizos." },
+        { "name": "Baked Salmon", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
+        { "name": "Lobster Stew", "nameEs": null, "type": "comida", "note": "Alternativa de comida." },
+        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción de daño." },
+        { "name": "Living Action Potion", "nameEs": null, "type": "pocion", "note": "Poción de supervivencia." },
+        { "name": "Major Rejuvenation Potion", "nameEs": null, "type": "pocion", "note": "Poción de supervivencia." },
+        { "name": "Demonic Rune", "nameEs": "Runa demoníaca", "type": "otro", "note": "Recuperación de maná." }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/class-guides/destruction-warlock/talents",
+        "https://www.method.gg/wow-forever/class-guides/destruction-warlock/rotation-and-playstyle",
+        "https://www.method.gg/wow-forever/class-guides/destruction-warlock/bis-gear-and-stats",
+        "https://www.method.gg/wow-forever/class-guides/destruction-warlock/enchants-and-consumables",
+        "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+        "https://wow.gg/meta/forever?boss=3338&raid=3002"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-18",
+      "title": "Hotfix 18 dic",
+      "items": [
+        "Zevrost (Orgrimmar) y Ursula Deline (Ventormenta) otorgan gratis la equitación de aprendiz a los brujos que no la recibieron tras la misión de clase de nivel 40."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Hotfix 17 dic",
+      "items": [
+        "La canalización de Rain of Fire ya no se beneficia de la celeridad."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Hotfix 11 dic",
+      "items": [
+        "Drain Life: valor base de los rangos 1 a 4 aumentado 20 % y del rango 5 un 9 %; el rango 6 no cambia."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Hotfix 8 dic",
+      "items": [
+        "Vida base de todas las mascotas aumentada 25 %.",
+        "Escalado de vida de todas las mascotas aumentado 25 %.",
+        "Daño de los ataques automáticos de las mascotas reducido 20 %.",
+        "Sanación de Health Funnel aumentada 25 %.",
+        "Sanación de Healthstone (todos los rangos) aumentada 25 %.",
+        "Se corrigió que algunos brujos no aprendieran la equitación de aprendiz con su montura de nivel 40; montar la montura de clase lo soluciona."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Hotfix 3 dic",
+      "items": [
+        "Demonology: Demonic Aegis ya no hace que Demon Skin y Demon Armor se pierdan al entrar o salir de instancias."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Hotfix 1 dic",
+      "items": [
+        "Se corrigió la probabilidad de crítico con hechizos de Succubus e Incubus.",
+        "Affliction: Wrack ya no se coloca solo en las barras de acción al aprenderlo o al cambiar de especialización.",
+        "Demonology: el beneficio de Demonic Sacrifice ya no se pierde al iniciar sesión con una mascota de Demonic Pact activa.",
+        "Destruction: Bane of Havoc sigue funcionando cuando el objetivo cambia o desaparece."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Hotfix 25 nov",
+      "items": [
+        "Se corrigió que las mascotas tuvieran 0 % de probabilidad de crítico cuerpo a cuerpo.",
+        "Probabilidad de crítico de Succubus e Incubus reducida 5 % (estaba 5 % por encima de lo previsto).",
+        "Los brujos pueden recibir la equitación de oficial con la misión Dreadsteed of Xoroth; Zevrost y Ursula Deline la otorgan a quienes ya la habían completado."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Hotfix 23 nov",
+      "items": [
+        "Destruction: Intensity ahora funciona con Incinerate."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "Hotfix 20 nov",
+      "items": [
+        "Demonology: los efectos de Demonic Aegis ya no pueden conservarse en Demon Armor o Demon Skin tras quitar el talento; ambos se retiran al desaprender talentos."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "Hotfix 13 nov",
+      "items": [
+        "Siphon Life (rango 1) ya no puede lanzarse estando silenciado."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "Hotfix 10 nov",
+      "items": [
+        "Daño base de Firebolt del Imp aumentado en sus primeros 4 rangos.",
+        "Vida base de Imp, Voidwalker, Incubus y Succubus aumentada alrededor de 15 %.",
+        "El sonido del látigo de la Succubus ya no se reproduce con tanta frecuencia.",
+        "Affliction: Soul Siphon ahora aumenta Drain Life, Drain Soul y Wrack 4/8/12 % por cada Corruption, Siphon Life o Bane of Agony activo en el objetivo, hasta 36 % (antes contaba cualquier hechizo de Affliction).",
+        "Affliction: Wrack ahora inflige daño de Sombras cada segundo durante 6 s y, mientras se canaliza, Siphon Life, Corruption y Bane of Agony hacen su daño periódico 100 % más rápido.",
+        "Affliction: daño de Wrack reducido 30 % y ya no aumenta el daño de los efectos periódicos del brujo en el objetivo.",
+        "Destruction: Bane of Havoc ahora activa correctamente el enfriamiento global."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "Hotfix 9 nov",
+      "items": [
+        "Completar la misión Summon Felsteed ahora otorga la habilidad de equitación correspondiente.",
+        "Se corrigió que Incinerate estuviera disponible para especializaciones que no son Destruction."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-06",
+      "title": "Hotfix 6 nov",
+      "items": [
+        "Vida base del Voidwalker aumentada en unos 40 puntos en todos los niveles.",
+        "Soul Siphon ya no hace que Wrack aumente su propio daño.",
+        "Se corrigió que algunas habilidades de mascota se beneficiaran de más del racial orco Command."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Cambios de clase previos al lanzamiento",
+      "items": [
+        "Las Spellstone ahora solo aumentan el daño de Sombras (antes Sombras y Fuego).",
+        "Las mascotas ganan 2 de vida por cada punto de Aguante del brujo (antes 7,5).",
+        "Drain Soul: se redujo mucho la probabilidad de otorgar un fragmento de alma al hacer daño sin matar.",
+        "Bane of Agony ahora actualiza su daño de forma dinámica.",
+        "El costo total de entrenar habilidades de clase del nivel 1 al 60 queda en unos 206-207 de oro para todas las clases; al brujo se le descuenta el costo esperado de los grimorios de mascota.",
+        "Affliction: Amplify Curse ahora afecta correctamente a Curse of Exhaustion y Bane of Agony.",
+        "Affliction: Improved Drains aumenta el maná drenado por Drain Mana y deja de aumentar el daño de Wrack.",
+        "Affliction: se duplicó el coeficiente de daño con hechizos de Wrack y su daño base por segundo a nivel 60 pasa de 36 a 86.",
+        "Destruction: la bonificación de Shadow and Flame sube de 2/4/6/8/10 % a 4/8/12/16/20 %."
+      ],
+      "sourceUrl": "https://www.warcrafttavern.com/forever/news/wow-forever-pre-launch-class-changes-bug-fixes/"
+    }
+  ],
+  "sources": [
+    "https://worldofwarcraft.blizzard.com/en-us/news/24315281/",
+    "https://www.warcrafttavern.com/forever/news/wow-forever-pre-launch-class-changes-bug-fixes/",
+    "https://www.wowhead.com/forever/news/wow-forever-official-development-notes-and-class-tuning-383704",
+    "https://www.wowhead.com/forever/news/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december-384134",
+    "https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-18-2026-world-of-warcraft-blizzard-news-24315281",
+    "https://massivelyop.com/2026/12/09/world-of-warcraft-forever-buffs-hunter-and-warlock-pets-while-also-refining-its-crafting-system/",
+    "https://warcraft.wiki.gg/wiki/Warlock_abilities_(Forever)",
+    "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+    "https://wow.gg/meta/forever?boss=3338&raid=3002"
+  ]
+}

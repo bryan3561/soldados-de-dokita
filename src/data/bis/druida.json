@@ -1,0 +1,720 @@
+{
+  "slug": "druida",
+  "specs": [
+    {
+      "name": "Equilibrio",
+      "nameEn": "Balance",
+      "role": "ranged",
+      "preRaid": [
+        {
+          "slot": "Cabeza",
+          "item": "Feralheart Cowl",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Nacreous Shell Necklace",
+          "source": "Stratholme – Cannon Master Willey"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Feralheart Spaulders",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Arcanoweave Cloak",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 75 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Feralheart Vest",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Feralheart Wraps",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Manos",
+          "item": "Feralheart Hands",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Belt of the Archmage",
+          "source": "Fabricado – Sastrería"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Ironfeather Leggings",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Pies",
+          "item": "Feralheart Galoshes",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Channeler's Ring",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Rune Band of Wizardry",
+          "source": "Upper Blackrock Spire – Lord Valthalak"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Weakness Analyzer",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 125 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Eye of the Beast",
+          "source": "Misión de Blackrock Spire"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Headmaster's Charge",
+          "source": "Scholomance – Darkmaster Gandling"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Swarming Idol",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – Tarnished Undermine Reals"
+        }
+      ],
+      "raid": [
+        {
+          "slot": "Cabeza",
+          "item": "Starsong Circlet",
+          "source": "Hyjal Summit – Lady Starsong"
+        },
+        {
+          "slot": "Cuello",
+          "item": "King's Covenant",
+          "source": "Hyjal Summit – Valdrus Blackthorne"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Deepburn Mantle",
+          "source": "Banda (fase 1) – jefe sin confirmar"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Decayer's Drape",
+          "source": "Hyjal Summit – Ancient of Decay"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Starshaper Vestments",
+          "source": "Hyjal Summit – Anara Chillwind"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Bracers of the Unmade King",
+          "source": "Hyjal Summit – Valdrus Blackthorne"
+        },
+        {
+          "slot": "Manos",
+          "item": "Songwood Grasps",
+          "source": "Banda (fase 1) – jefe sin confirmar"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Belt of the Archmage",
+          "source": "Fabricado – Sastrería"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Miststalker Leggings",
+          "source": "Hyjal Summit – Old Gloomlurker"
+        },
+        {
+          "slot": "Pies",
+          "item": "Summitrider Footpads",
+          "source": "Hyjal Summit – Sylvestris Dusksong"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Band of the Bound Wyrm",
+          "source": "Hyjal Summit – Dreambound Cache (Nythus the Dreambound)"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Signet of Darkhallow",
+          "source": "Barrow Deeps – Cache of the Warden"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Weakness Analyzer",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 125 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Prism of Duality",
+          "source": "Hyjal Summit – Anara Chillwind"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Soulrip Staff",
+          "source": "Hyjal Summit – Kathris"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Swarming Idol",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – Tarnished Undermine Reals"
+        }
+      ],
+      "enchants": [
+        {
+          "slot": "Cabeza y Piernas",
+          "enchant": "Arcanum of Focus"
+        },
+        {
+          "slot": "Pecho",
+          "enchant": "Mystic Rugged Armor Kit"
+        },
+        {
+          "slot": "Muñecas",
+          "enchant": "Enchant Bracer – Greater Spellpower"
+        },
+        {
+          "slot": "Manos",
+          "enchant": "Enchant Gloves – Arcane Power (banda) o Natural Power (áreas)"
+        },
+        {
+          "slot": "Pies",
+          "enchant": "Mystic Rugged Armor Kit"
+        },
+        {
+          "slot": "Arma de una mano",
+          "enchant": "Enchant Weapon – Spell Power o Revelation"
+        },
+        {
+          "slot": "Arma de dos manos",
+          "enchant": "Enchant 2H Weapon – Spellblasting (alternativa: Mighty Spell Power)"
+        }
+      ],
+      "notes": null,
+      "sourceUrl": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-balance-druid-bis-gear/"
+    },
+    {
+      "name": "Feral (Gato)",
+      "nameEn": "Feral (Cat)",
+      "role": "melee",
+      "preRaid": [
+        {
+          "slot": "Cabeza",
+          "item": "Eye of Rend",
+          "source": "Upper Blackrock Spire – Warchief Rend Blackhand"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Mark of Fordring",
+          "source": "Misión: In Dreams (Western Plaguelands)"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Dark Warder's Pauldrons",
+          "source": "Blackrock Depths – Warder Stilgiss"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Cape of the Black Baron",
+          "source": "Stratholme – Baron Rivendare"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Timbermaw Tunic",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Warpwood Bracers",
+          "source": "Dire Maul – Lethtendris"
+        },
+        {
+          "slot": "Manos",
+          "item": "Timbermaw Brawlers",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Shifter's Belt",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Warbear Woolies",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Pies",
+          "item": "Swiftwalker Boots",
+          "source": "Blackrock Depths – botín de zona"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Cutthroat's Signet",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Don Julio's Band",
+          "source": "Reputación – Exaltado con Frostwolf Clan (Alterac Valley)"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Blackhand's Breadth",
+          "source": "Misión: For The Horde! (Upper Blackrock Spire)"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Behemoth Bones",
+          "source": "Blackmaw Hold – Blackmaw Behemoth"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "The Unstoppable Force",
+          "source": "Reputación – Exaltado con Frostwolf Clan (Alterac Valley)"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Idol of the Dream",
+          "source": "Fabricado – Encantamiento"
+        }
+      ],
+      "raid": [
+        {
+          "slot": "Cabeza",
+          "item": "Thaloruun, Crown of the Wild King",
+          "source": "Hyjal Summit – The Wild King"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Amulet of the Darkmoon",
+          "source": "Darkmoon Faire – 1200 vales (Gelvas Grimegate)"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Theramore Pauldrons",
+          "source": "Reputación – Exaltado con Theramore Expeditionary Force (pieza de Alianza según la fuente)"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Cloak of the Unerring",
+          "source": "Hyjal Summit – Tracker Stillwind"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Timbermaw Tunic",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Bands of the Abyss",
+          "source": "Hyjal Summit – Gharalis the Abyssal"
+        },
+        {
+          "slot": "Manos",
+          "item": "Theramore Gloves",
+          "source": "Reputación – Exaltado con Theramore Expeditionary Force (pieza de Alianza según la fuente)"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Shifter's Belt",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Warbear Woolies",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Pies",
+          "item": "Stillwater Striders",
+          "source": "Barrow Deeps – Well of Sorrow"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Don Julio's Band",
+          "source": "Reputación – Exaltado con Frostwolf Clan (Alterac Valley)"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Gloomrunner's Ring",
+          "source": "Hyjal Summit – Old Gloomlurker"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Blackhand's Breadth",
+          "source": "Misión: For The Horde! (Upper Blackrock Spire) (mazmorra)"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Behemoth Bones",
+          "source": "Blackmaw Hold – Blackmaw Behemoth (mazmorra)"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Sorlandris, Branch of a Thousand Shapes",
+          "source": "Hyjal Summit – The Wild King"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Idol of the Dream",
+          "source": "Fabricado – Encantamiento"
+        }
+      ],
+      "enchants": [
+        {
+          "slot": "Cabeza y Piernas",
+          "enchant": "Lesser Arcanum of Voracity"
+        },
+        {
+          "slot": "Cuello",
+          "enchant": "Enchant Necklace – Agility"
+        },
+        {
+          "slot": "Hombros",
+          "enchant": "Nature Mantle of the Dawn"
+        },
+        {
+          "slot": "Espalda",
+          "enchant": "Enchant Cloak – Agility"
+        },
+        {
+          "slot": "Pecho",
+          "enchant": "Enchant Chest – Greater Stats"
+        },
+        {
+          "slot": "Muñecas",
+          "enchant": "Enchant Bracer – Superior Agility"
+        },
+        {
+          "slot": "Manos",
+          "enchant": "Enchant Gloves – Greater Agility"
+        },
+        {
+          "slot": "Pies",
+          "enchant": "Enchant Boots – Greater Agility"
+        }
+      ],
+      "notes": "La lista de fase 1 de la fuente está hecha para Alianza en hombros y manos (reputación de Theramore); en Horda habrá que buscar el equivalente de Darkspear Raiders, que la fuente no detalla para druida.",
+      "sourceUrl": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-feral-druid-bis-gear/"
+    },
+    {
+      "name": "Feral (Oso)",
+      "nameEn": "Feral (Bear)",
+      "role": "tank",
+      "preRaid": [
+        {
+          "slot": "Cabeza",
+          "item": "Feralheart Faceguard",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Horn of Ve'han",
+          "source": "Misión: Work Well Done (Mount Hyjal)"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Feralheart Pauldrons",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Stalwart Cloak",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 75 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Feralheart Armor",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Feralheart Wristguards",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Manos",
+          "item": "Feralheart Grips",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Dinosaur Hide Belt",
+          "source": "The Shaper's Terrace – botín de zona (BoE)"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Feralheart Legguards",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Pies",
+          "item": "Feralheart Treads",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Ring of Protection",
+          "source": "Misión: Hidden Treasures"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Ouroboros Ring",
+          "source": "Misión: Blackmaw Reclamation (Blackmaw Hold)"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Adaptive Combat Assistant",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 125 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Vigilance Charm",
+          "source": "Dire Maul – Immol'thar"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Unyielding Maul",
+          "source": "Dire Maul – Tributo Gordok (Norte)"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Idol of Brutality",
+          "source": "Stratholme – Magistrate Barthilas"
+        }
+      ],
+      "raid": [],
+      "enchants": [],
+      "notes": "La fuente solo publica el set pre-raid para oso; no se encontró lista de banda ni encantamientos específicos.",
+      "sourceUrl": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-feral-druid-bis-gear/"
+    },
+    {
+      "name": "Restauración",
+      "nameEn": "Restoration",
+      "role": "healer",
+      "preRaid": [
+        {
+          "slot": "Cabeza",
+          "item": "Living Crown",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Animated Chain Necklace",
+          "source": "Stratholme – Ramstein the Gorger"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Feralheart Mantle",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Hide of the Wild",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Embrace of the Wind Serpent",
+          "source": "The Temple of Atal'Hakkar – Shade of Hakkar"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Feralheart Bindings",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Manos",
+          "item": "Feralheart Gauntlets",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Wisdom of the Timbermaw",
+          "source": "Fabricado – Sastrería"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Devout Skirt",
+          "source": "Stratholme – Baron Rivendare"
+        },
+        {
+          "slot": "Pies",
+          "item": "Feralheart Sandals",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Fordring's Seal",
+          "source": "Misión: In Dreams (Western Plaguelands)"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Blessed Band of Light",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Serenity Field",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Second Wind",
+          "source": "Blackrock Depths – Golem Lord Argelmach"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Gift of the Elven Magi",
+          "source": "Stratholme – botín de zona"
+        },
+        {
+          "slot": "Mano secundaria",
+          "item": "Penelope's Rose",
+          "source": "Misión de Kirtonos the Herald (Scholomance)"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Idol of Synthesis",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – Tarnished Undermine Reals"
+        }
+      ],
+      "raid": [
+        {
+          "slot": "Cabeza",
+          "item": "Grovekeeper Cover",
+          "source": "Misión: The Eyes of the Spire (Mount Hyjal) – tier"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Umbrinoth's Heart",
+          "source": "Barrow Deeps – Umbrinoth"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Grovekeeper Pauldrons",
+          "source": "Hyjal Summit – Kathris (tier)"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Shroud of Vitality",
+          "source": "Hyjal Summit – Elder Minderel"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Grovekeeper Chestguard",
+          "source": "Hyjal Summit – The Wild King (tier)"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Shackles of Lost Sisters",
+          "source": "Hyjal Summit – Kathris"
+        },
+        {
+          "slot": "Manos",
+          "item": "Grovekeeper Handguards",
+          "source": "Barrow Deeps – Ravus (tier)"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Belt of Restorative Gales",
+          "source": "Hyjal Summit – Sylvestris Dusksong"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Grovekeeper Legguards",
+          "source": "Banda (fase 1) – jefe sin confirmar (tier)"
+        },
+        {
+          "slot": "Pies",
+          "item": "Footpads of the Sisterhood",
+          "source": "Hyjal Summit – Mave Whisperwind"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Astraea's Promise",
+          "source": "Hyjal Summit – Vaelorian"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Warden's Signet of Resolve",
+          "source": "Reputación – Exaltado con The Watchers"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Serenity Field",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Darkmoon Card: Blue Dragon",
+          "source": "Darkmoon Faire – mazo Beast"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Taldramir, the Whispering Wood",
+          "source": "Hyjal Summit – cadena de misiones legendaria"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Idol of Swiftness",
+          "source": "Fabricado – Encantamiento"
+        }
+      ],
+      "enchants": [
+        {
+          "slot": "Cabeza y Piernas",
+          "enchant": "Lesser Arcane Amalgamation o Arcanum of Focus"
+        },
+        {
+          "slot": "Cuello",
+          "enchant": "Enchant Necklace – Healing Power"
+        },
+        {
+          "slot": "Espalda",
+          "enchant": "Enchant Cloak – Greater Resistance o Superior Defense"
+        },
+        {
+          "slot": "Pecho",
+          "enchant": "Enchant Chest – Greater Stats o Mystic Rugged Armor Kit"
+        },
+        {
+          "slot": "Muñecas",
+          "enchant": "Enchant Bracer – Healing Power (barato: Lesser Healing Power)"
+        },
+        {
+          "slot": "Manos",
+          "enchant": "Mystic Rugged Armor Kit"
+        },
+        {
+          "slot": "Pies",
+          "enchant": "Enchant Boots – Speed o Spirit"
+        },
+        {
+          "slot": "Arma de una mano",
+          "enchant": "Enchant Weapon – Healing Power"
+        },
+        {
+          "slot": "Arma de dos manos",
+          "enchant": "Enchant 2H Weapon – Mighty Healing Power"
+        },
+        {
+          "slot": "Mano secundaria",
+          "enchant": "Enchant Off-Hand – Excellent Spirit"
+        }
+      ],
+      "notes": "El arma de fase 1 es un bastón legendario ligado a una cadena de misiones de Hyjal Summit.",
+      "sourceUrl": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-restoration-druid-bis-gear/"
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "slug": "paladin",
+  "name": "Paladín",
+  "nameEn": "Paladin",
+  "summary": "El Paladín de Forever está disponible en ambas facciones (la Horda accede con el paladín no-muerto) y dejó atrás los problemas de Classic: Protection y Retribution fueron rehechas para ser especializaciones completas. Las bendiciones duran 1 hora en vez de 5 minutos, Judgement ya no consume el sello activo, Consecration es de base y hay herramientas nuevas como Holy Strike, Seal of Fury para tanquear, Light's Vigil para sanar en área y Unsealed Wrath para Retribution.",
+  "roles": ["healer", "tank", "melee"],
+  "specs": [
+    {
+      "slug": "sagrado",
+      "name": "Sagrado",
+      "nameEn": "Holy",
+      "role": "healer",
+      "raid": "meta",
+      "summary": "Sanador centrado en un solo objetivo que toda banda quiere tener por sus bendiciones, auras y sentencias. Su novedad es Light's Vigil, que junto con Holy Shock le da por fin una sanación de grupo. Empezó las bandas con poca sanación total y Blizzard lo mejoró con fuerza el 7 y el 15 de diciembre (Holy Shock, Oath of Light, Infusion of Light e Illumination).",
+      "talents": {
+        "notes": "Build de banda 31/7/13: Holy completo hasta Light's Vigil tomando todos los aumentos de sanación, Divine Intellect en Protection y Conviction en Retribution. Los últimos puntos son de utilidad o defensa; la guía sugiere Pursuit of Justice y Sacred Duty. El sanador paladín del primer clear mundial jugó una variante 32/7/12. Ojo: la página de talentos de Wowhead es del 4 de noviembre, anterior a las mejoras de diciembre.",
+        "key": [
+          { "name": "Light's Vigil", "nameEs": null, "why": "Talento final nuevo: marca a un aliado y el siguiente Holy Shock sobre él sana a todo su grupo sin gastar la reutilización." },
+          { "name": "Holy Shock", "nameEs": null, "why": "Sanación instantánea y activador de Light's Vigil; su sanación base se duplicó el 15 de diciembre." },
+          { "name": "Illumination", "nameEs": null, "why": "Devuelve maná con los críticos (70% del coste base desde el 15 de diciembre); pilar del manejo de maná." },
+          { "name": "Infusion of Light", "nameEs": null, "why": "Los críticos de Holy Shock y Flash of Light acortan Holy Light; ahora dura los 15 segundos completos sin cargas." },
+          { "name": "Divine Intellect", "nameEs": null, "why": "El talento que la guía recomienda tomar en el árbol de Protection; el intelecto da maná y crítico con hechizos." },
+          { "name": "Conviction", "nameEs": null, "why": "El talento que la guía recomienda tomar en el árbol de Retribution." },
+          { "name": "Reverence", "nameEs": null, "why": "Permite que 30% de la regeneración de maná continúe mientras lanzas." }
+        ],
+        "calculatorUrl": "https://www.wowhead.com/forever/talent-calc/paladin/vgakgd50320115022101251-50002-050330002_t0/0ADCHgMnkqRkfSt1A2BDeeJe1E",
+        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/paladin/holy/talent-builds-pve-healer"
+      },
+      "rotation": [
+        "Antes de la pelea: bendiciones y aura correctas, y Oath of Light sobre tu objetivo principal de sanación.",
+        "Aplica y mantén tu sentencia asignada en el jefe; refrescarla con golpes automáticos es mejor que volver a lanzar Judgement.",
+        "Si hace falta sanación de grupo: Light's Vigil y luego Holy Shock sobre el mismo aliado.",
+        "Gasta los efectos de Infusion of Light en Holy Light.",
+        "Holy Shock cuando no hay tiempo para un hechizo con lanzamiento.",
+        "Flash of Light como sanación rápida y barata; Holy Light cuando se necesita una sanación grande."
+      ],
+      "stats": [
+        "Poder de sanación",
+        "Intelecto",
+        "Crítico con hechizos",
+        "Espíritu = MP5"
+      ],
+      "consumables": [
+        { "name": "Flask of Distilled Wisdom", "nameEs": null, "type": "frasco", "note": "Frasco recomendado (maná)." },
+        { "name": "Greater Cleric's Elixir", "nameEs": null, "type": "elixir", "note": "Listado por Wowhead entre los elixires de Holy." },
+        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "Listado por Wowhead entre los elixires de Holy." },
+        { "name": "Elixir of the Owl", "nameEs": null, "type": "elixir", "note": "Listado por Wowhead entre los elixires de Holy." },
+        { "name": "Lesser Mana Oil", "nameEs": null, "type": "arma", "note": "Aceite de arma para regeneración de maná." },
+        { "name": "Sage's Tea", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
+        { "name": "Major Mana Potion", "nameEs": null, "type": "pocion", "note": "Poción de maná en combate." },
+        { "name": "Dark Rune", "nameEs": null, "type": "otro", "note": "Maná extra; alternativa equivalente: Demonic Rune." }
+      ],
+      "sources": [
+        "https://www.wowhead.com/forever/guide/classes/paladin/holy/overview-pve-healer",
+        "https://www.wowhead.com/forever/guide/classes/paladin/holy/talent-builds-pve-healer",
+        "https://www.wowhead.com/forever/guide/classes/paladin/holy/rotation-cooldowns-pve-healer",
+        "https://www.wowhead.com/forever/guide/classes/paladin/holy/stat-priority-pve-healer",
+        "https://www.wowhead.com/forever/guide/classes/paladin/holy/enchants-consumables-pve-healer",
+        "https://www.wowhead.com/forever/news/holy-paladin-and-restoration-shamans-struggling-in-wow-forever-raids-384183"
+      ]
+    },
+    {
+      "slug": "proteccion",
+      "name": "Protección",
+      "nameEn": "Protection",
+      "role": "tank",
+      "raid": "meta",
+      "summary": "Tanque de escudo que escala con poder con hechizos, de ritmo lento y metódico: cerca de un tercio de su daño viene de los golpes automáticos con Seal of Fury y el resto de Consecration, Holy Shield y Holy Strike. El maná es su límite real. Le sobran globales para dar utilidad (Cleanse, Blessing of Freedom, Blessing of Protection). Estuvo en la composición del primer clear mundial y su amenaza subió con el ajuste del 7 de diciembre.",
+      "talents": {
+        "notes": "Build estándar 0/35/16: toma todos los talentos defensivos fuertes de Protection (Anticipation antes que Toughness hasta llegar al tope de defensa), Shieldsworn, Iron Creed, Holy Shield y Reckoning, y 16 puntos en Retribution que incluyen Sacred Arbiter y Pursuit of Justice. Es la misma distribución que usó el tanque paladín del primer clear mundial. Variante de la guía: ShockProt 23/28/0 con Holy Shock.",
+        "key": [
+          { "name": "Holy Shield", "nameEs": null, "why": "Mitigación activa y amenaza; hay que mantenerlo en reutilización." },
+          { "name": "Shieldsworn", "nameEs": null, "why": "Talento nuevo: muy fuerte contra daño mágico y baja la reutilización de Holy Strike en 4 segundos." },
+          { "name": "Iron Creed", "nameEs": null, "why": "Reducción de daño ligada a Holy Strike; con Shieldsworn puede estar activa casi siempre." },
+          { "name": "Improved Righteous Fury", "nameEs": null, "why": "Reducción de daño pasiva mientras Righteous Fury está activa (4/8/12% tras el 7 de diciembre)." },
+          { "name": "Reckoning", "nameEs": null, "why": "Junto con Holy Shield y Shield Specialization, se activa al bloquear y sostiene tu daño y tu maná." },
+          { "name": "Anticipation", "nameEs": null, "why": "Defensa; da la entrada de daño más pareja hasta el tope de defensa." },
+          { "name": "Sacred Arbiter", "nameEs": null, "why": "Holy Strike refresca las sentencias del objetivo; valioso si la banda no lleva Retribution." },
+          { "name": "Templar's Bulwark", "nameEs": null, "why": "Reutilización defensiva nueva, reservada para picos de daño." },
+          { "name": "Pursuit of Justice", "nameEs": null, "why": "Velocidad de movimiento; libera el encantamiento de botas." }
+        ],
+        "calculatorUrl": "https://www.wowhead.com/forever/talent-calc/paladin/vgakgd-05302102313501531-50233000201_t0/1BCEfHjjkMnqRSnt2ACDEJm1nnnj",
+        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/paladin/protection/talent-builds-pve-tank"
+      },
+      "rotation": [
+        "Antes de tirar: Righteous Fury y Retribution Aura activos.",
+        "En objetivos que vivan más de 20-30 segundos, abre sentenciando Seal of the Crusader o Seal of Wisdom.",
+        "Mantén Seal of Fury mientras tanqueas.",
+        "Judgement cada vez que esté disponible (no usa el global).",
+        "Consecration si el maná lo permite; es lo primero que se recorta.",
+        "Holy Shock si lo tienes por talentos.",
+        "Holy Shield.",
+        "Holy Strike (intenta meter dos dentro de cada ventana de Holy Shield).",
+        "Exorcism contra no-muertos o demonios.",
+        "Hammer of Wrath si tanqueas uno o ningún objetivo."
+      ],
+      "stats": [
+        "Prioridad equilibrada (la recomendada para empezar):",
+        "Aguante",
+        "Poder con hechizos",
+        "Golpe (Hit) hasta 8% cuerpo a cuerpo",
+        "Defensa hasta 440",
+        "Armadura",
+        "Pericia (Expertise) hasta 6.5%",
+        "Agilidad",
+        "Probabilidad de bloqueo",
+        "Defensa por encima de 440",
+        "Parada y esquiva"
+      ],
+      "consumables": [
+        { "name": "Flask of the Titans", "nameEs": "Frasco de los Titanes", "type": "frasco", "note": "Opción de vida. Alternativa: Flask of Natural Precision." },
+        { "name": "Flask of Supreme Power", "nameEs": null, "type": "frasco", "note": "Opción de poder con hechizos para más amenaza." },
+        { "name": "Flask of Chromatic Resistance", "nameEs": null, "type": "frasco", "note": "Para peleas con mucho daño mágico." },
+        { "name": "Greater Arcane Elixir", "nameEs": null, "type": "elixir", "note": "Poder con hechizos." },
+        { "name": "Elixir of Holy Power", "nameEs": null, "type": "elixir", "note": "Daño sagrado." },
+        { "name": "Elixir of the Phalanx", "nameEs": "Elixir de la falange", "type": "elixir", "note": "Vida y armadura." },
+        { "name": "Elixir of the Mongoose", "nameEs": "Elixir de la mangosta", "type": "elixir", "note": "Agilidad y crítico." },
+        { "name": "Juju Power", "nameEs": "Poder juju", "type": "elixir", "note": "Fuerza." },
+        { "name": "Juju Might", "nameEs": "Poderío juju", "type": "elixir", "note": "Poder de ataque." },
+        { "name": "Clam Linguine", "nameEs": null, "type": "comida", "note": "Comida de aguante. Alternativa: Savory Turtle Stew." },
+        { "name": "Lobster Stew", "nameEs": null, "type": "comida", "note": "Comida de poder con hechizos. Alternativa: Baked Salmon." },
+        { "name": "Frost Oil", "nameEs": null, "type": "arma", "note": "Mejora de arma para daño y amenaza. Alternativa: Shadow Oil." }
+      ],
+      "sources": [
+        "https://www.wowhead.com/forever/guide/classes/paladin/protection/talent-builds-pve-tank",
+        "https://www.wowhead.com/forever/guide/classes/paladin/protection/rotation-cooldowns-pve-tank",
+        "https://www.wowhead.com/forever/guide/classes/paladin/protection/stat-priority-pve-tank",
+        "https://www.wowhead.com/forever/guide/classes/paladin/protection/enchants-consumables-pve-tank",
+        "https://www.warcrafttavern.com/forever/news/what-specs-were-used-for-world-first-raids-in-wow-forever/"
+      ]
+    },
+    {
+      "slug": "reprension",
+      "name": "Reprensión",
+      "nameEn": "Retribution",
+      "role": "melee",
+      "raid": "viable",
+      "summary": "DPS cuerpo a cuerpo con arma a dos manos que mezcla daño físico y sagrado, bastante más activo que en Classic gracias a Holy Strike y a que Judgement no consume el sello. La build principal gira en torno a Unsealed Wrath: acumulas cargas de Seal of Command y las descargas cambiando un golpe a Seal of Righteousness. No tiene reutilización de daño propia y su límite es el maná. Hubo paladines Retribution en el primer clear mundial; existe también la variante Shockadin basada en Holy Shock.",
+      "talents": {
+        "notes": "Build de banda 12/8/31: Retribution completa hasta Unsealed Wrath con Seal of Command, Vengeance, Champion of the Light y Sacred Arbiter, más 12 puntos en Holy y 8 en Protection (Precision). Por Champion of the Light, el poder con hechizos y el intelecto escalan muy bien. Flexibles: cambiar 2 puntos de Precision por Reverence si falta maná, y el punto suelto de Unyielding Faith. La misma build sirve para mazmorras. Alternativa Shockadin (23/0/28 en el segundo equipo del mundo): baja a Holy por Holy Shock y Consecrated Ground y renuncia a Unsealed Wrath.",
+        "key": [
+          { "name": "Unsealed Wrath", "nameEs": null, "why": "Talento final nuevo: guarda cargas del sello actual con cada golpe y las gasta al cambiar de sello." },
+          { "name": "Seal of Command", "nameEs": null, "why": "Sello principal con armas lentas (2.8 de velocidad o más lentas)." },
+          { "name": "Champion of the Light", "nameEs": null, "why": "Hace que poder con hechizos e intelecto sean de sus mejores estadísticas." },
+          { "name": "Sacred Arbiter", "nameEs": null, "why": "Holy Strike pega 20% más y refresca todas las sentencias del objetivo, incluso las de otros paladines." },
+          { "name": "Vengeance", "nameEs": null, "why": "Uno de los talentos de Retribution que aumentan el daño sagrado." },
+          { "name": "Sanctified Judgement", "nameEs": null, "why": "Devuelve parte del maná del sello al sentenciar." },
+          { "name": "Benediction", "nameEs": null, "why": "Abarata hechizos y habilidades instantáneas." },
+          { "name": "Holy Conduit", "nameEs": null, "why": "Reduce bastante el coste de Consecration y Exorcism." },
+          { "name": "Precision", "nameEs": null, "why": "Índice de golpe desde Protection; sustituible por Reverence." }
+        ],
+        "calculatorUrl": "https://www.wowhead.com/forever/talent-calc/paladin/vgakgd050050002-503-05233011201301351_t0/2BCEhJddmNdRqgSt0BEJ1AC",
+        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/talent-builds-pve-dps"
+      },
+      "rotation": [
+        "Antes de tirar: Seal of the Crusader y Judgement para dejar el perjuicio en jefes; luego cambia a Seal of Command.",
+        "Mantén Seal of Command activo.",
+        "Judgement cada vez que esté disponible.",
+        "Hammer of Wrath en objetivos con menos de 20% de vida.",
+        "Holy Strike en reutilización para refrescar las sentencias.",
+        "Al llegar a 3 cargas de Unsealed Wrath, cambia a Seal of Righteousness para un golpe y vuelve a Seal of Command.",
+        "Exorcism si el objetivo es no-muerto o demonio.",
+        "Consecration solo si hace falta daño en área y el maná lo permite."
+      ],
+      "stats": [
+        "Golpe (Hit): tope de 8% cuerpo a cuerpo (17% para hechizos sagrados)",
+        "Pericia (Expertise): tope blando 6.5%",
+        "Crítico",
+        "Celeridad (Haste)",
+        "Habilidad con armas",
+        "DPS del arma",
+        "Fuerza",
+        "Daño con hechizos",
+        "Agilidad",
+        "Intelecto",
+        "Poder de ataque"
+      ],
+      "consumables": [
+        { "name": "Flask of Supreme Power", "nameEs": null, "type": "frasco", "note": "Mejor frasco para daño." },
+        { "name": "Elixir of Holy Power", "nameEs": null, "type": "elixir", "note": "Daño sagrado." },
+        { "name": "Greater Arcane Elixir", "nameEs": null, "type": "elixir", "note": "Poder con hechizos." },
+        { "name": "Elixir of the Mongoose", "nameEs": "Elixir de la mangosta", "type": "elixir", "note": "Agilidad y crítico." },
+        { "name": "Elixir of the Phalanx", "nameEs": "Elixir de la falange", "type": "elixir", "note": "Supervivencia extra." },
+        { "name": "Juju Power", "nameEs": "Poder juju", "type": "elixir", "note": "Fuerza." },
+        { "name": "Juju Might", "nameEs": "Poderío juju", "type": "elixir", "note": "Poder de ataque. Alternativa: Winterfall Firewater." },
+        { "name": "R.O.I.D.S.", "nameEs": "R.O.I.D.S.", "type": "otro", "note": "Consumible único de las Tierras Devastadas; al expirar, sigue con Ground Scorpok Assay y luego Cerebral Cortex Compound." },
+        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción de combate nueva de Forever." },
+        { "name": "Major Mana Potion", "nameEs": null, "type": "pocion", "note": "Para cuando falta maná (comparte reutilización con las demás pociones)." },
+        { "name": "Demonic Rune", "nameEs": null, "type": "otro", "note": "Maná extra; equivalente a Dark Rune. Comparte reutilización con las piedras de salud." },
+        { "name": "Shadow Oil", "nameEs": null, "type": "arma", "note": "Mejora de arma para un solo objetivo; Brilliant Wizard Oil para área." },
+        { "name": "Lobster Stew", "nameEs": null, "type": "comida", "note": "Alternativa: Baked Salmon. Come primero y luego Dragonbreath Chili." },
+        { "name": "Dragonbreath Chili", "nameEs": "Ají aliento de dragón", "type": "comida", "note": "Efecto adicional; úsalo después de la comida principal." },
+        { "name": "Rumsey Rum Black Label", "nameEs": null, "type": "otro", "note": "Bebida de aguante. Alternativa: Gordok Green Grog." }
+      ],
+      "sources": [
+        "https://www.wowhead.com/forever/guide/classes/paladin/retribution/talent-builds-pve-dps",
+        "https://www.wowhead.com/forever/guide/classes/paladin/retribution/rotation-cooldowns-pve-dps",
+        "https://www.wowhead.com/forever/guide/classes/paladin/retribution/stat-priority-pve-dps",
+        "https://www.wowhead.com/forever/guide/classes/paladin/retribution/enchants-consumables-pve-dps",
+        "https://www.warcrafttavern.com/forever/news/what-specs-were-used-for-world-first-raids-in-wow-forever/"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-18",
+      "title": "Hotfix 18 dic",
+      "items": [
+        "Se añadió una opción en varios PNJ para que los paladines que se quedaron sin la habilidad de equitación de aprendiz tras la misión de montura de nivel 40 la reciban gratis (Danitha Morr en Bandarion Keep para los Renegados y Lord Grayson Shadowbreaker en la Catedral de Ventormenta para la Alianza)."
+      ],
+      "sourceUrl": "https://www.wowhead.com/forever/news/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes-384307"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Mejoras a Holy 15 dic (anunciadas el 11 dic)",
+      "items": [
+        "La sanación base de Holy Shock (antes del poder con hechizos) aumenta 100%.",
+        "La bonificación de Oath of Light a Holy Shock sube 74% (600 a nivel máximo, antes 345).",
+        "La bonificación de Oath of Light a Flash of Light sube 100% (350 a nivel máximo, antes 175).",
+        "Oath of Light ya no cuesta maná.",
+        "Infusion of Light ya no tiene cargas: reduce 1 segundo el lanzamiento de Holy Light durante sus 15 segundos completos.",
+        "Illumination devuelve 70% del coste base de maná de Flash of Light, Holy Light, Light's Vigil o Holy Shock (antes 50%).",
+        "El coste de maná de Light's Vigil (todos los rangos) baja 20%."
+      ],
+      "sourceUrl": "https://www.wowhead.com/forever/news/holy-paladin-and-restoration-shaman-buffs-coming-next-week-upcoming-wow-forever-384207"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Hotfix 8 dic",
+      "items": [
+        "Se corrigió un error por el que algunos paladines no aprendían equitación de aprendiz al obtener su montura de nivel 40; intentar montar la montura de clase ahora la otorga."
+      ],
+      "sourceUrl": "https://www.wowhead.com/forever/news/buffs-to-pet-health-and-changes-to-writs-wow-forever-hotfixes-for-december-8-384153"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Ajuste de clases 7 dic",
+      "items": [
+        "Righteous Fury: la bonificación a toda la amenaza generada sube a 80% (antes 33%).",
+        "El daño de Seal of Fury, Judgement of Fury y Holy Shield se reduce alrededor de 18%.",
+        "Seal of Fury ahora convierte 100% del daño que inflige en una absorción (antes 50%).",
+        "Improved Righteous Fury reduce el daño recibido en 4/8/12% mientras Righteous Fury está activa (antes 3/6/9%).",
+        "Holy: el valor base de sanación de Holy Shock antes de modificadores aumenta 20%.",
+        "Holy: los beneficios de Oath of Light aumentan alrededor de 50%."
+      ],
+      "sourceUrl": "https://www.wowhead.com/forever/news/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december-384134"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Hotfix 3 dic",
+      "items": [
+        "Retribution: Eye for an Eye ya no daña al objetivo actual del paladín en lugar de a quien lo golpeó.",
+        "Retribution: Eye for an Eye ya no inflige daño cuando el paladín recibe una sanación crítica de un efecto de sanación en el tiempo.",
+        "Retribution: el talento Sanctified Judgements ya no restaura más maná del previsto al combinarse con Benediction."
+      ],
+      "sourceUrl": "https://www.wowhead.com/forever/news/eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd-384091"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Hotfix 25 nov",
+      "items": [
+        "Se corrigió que las sentencias sobre enemigos no se refrescaran con ataques si bajaban de 20 segundos de duración.",
+        "Se corrigió que Exorcism no pudiera ser golpe crítico.",
+        "Holy: la duración de Oath of Light aumenta a 60 minutos."
+      ],
+      "sourceUrl": "https://www.wowhead.com/forever/news/fixes-for-legacy-points-classes-and-quests-wow-forever-hotfixes-for-november-384000"
+    }
+  ],
+  "sources": [
+    "https://www.wowhead.com/forever/guides/classes/paladin",
+    "https://www.wowhead.com/forever/guide/classes/paladin/holy/overview-pve-healer",
+    "https://www.warcrafttavern.com/forever/guides/paladin/",
+    "https://www.warcrafttavern.com/forever/news/class-adjustments-raid-nerfs-wow-forever-hotfixes-for-december-15/",
+    "https://www.warcrafttavern.com/forever/news/what-specs-were-used-for-world-first-raids-in-wow-forever/",
+    "https://www.wowhead.com/forever/news"
+  ]
+}

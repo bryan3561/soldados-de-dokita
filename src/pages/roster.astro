@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import { roster, classes, ROLE_LABEL } from '../lib/data.js';
+const members = roster.members ?? [];
+const byClass = Object.fromEntries(classes.map((c) => [c.slug, c]));
+const roles = ['tank', 'healer', 'melee', 'ranged'];
+---
+<Base title="Roster" description="Los Soldados de Dokita: composición del core 2.">
+  <div class="page">
+    <header>
+      <h1>Roster</h1>
+      <p class="lead">Quiénes forman el core 2 y con qué juega cada uno.</p>
+      {members.length > 0 && (
+        <dl class="facts">
+          <dt>Soldados</dt><dd>{members.length}</dd>
+          {roles.map((r) => (<><dt>{ROLE_LABEL[r]}</dt><dd>{members.filter((m) => m.role === r).length}</dd></>))}
+        </dl>
+      )}
+    </header>
+
+    {members.length === 0 ? (
+      <div class="empty">
+        <p><strong>El roster está vacío.</strong></p>
+        <p style="margin-block-start:.6rem">
+          Para llenarlo, edita <code>src/data/roster.json</code> en el repositorio y añade un soldado por línea, así:
+        </p>
+        <pre style="overflow-x:auto;font-size:.9rem;margin-block:1rem 0">{`{ "name": "Dokita", "class": "sacerdote", "spec": "Holy", "role": "healer", "note": "Líder de raid" }`}</pre>
+        <p style="margin-block-start:.6rem" class="src">
+          Clases: {classes.map((c) => c.slug).join(', ')}. Roles: tank, healer, melee, ranged.
+        </p>
+      </div>
+    ) : (
+      roles.map((r) => {
+        const group = members.filter((m) => m.role === r);
+        return group.length > 0 && (
+          <section class="block">
+            <div class="head"><h3>{ROLE_LABEL[r]}</h3><p class="lead">{group.length}</p></div>
+            <div class="body">
+              <div class="scroll">
+                <table>
+                  <thead><tr><th>Soldado</th><th>Clase</th><th>Spec</th><th>Nota</th></tr></thead>
+                  <tbody>
+                    {group.map((m) => (
+                      <tr>
+                        <td><strong>{m.name}</strong></td>
+                        <td><a class="cname" style={`--c:${byClass[m.class]?.color ?? '#555'}`} href={`/clases/${m.class}/`}>{byClass[m.class]?.name ?? m.class}</a></td>
+                        <td>{m.spec}</td>
+                        <td>{m.note}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+        );
+      })
+    )}
+  </div>
+</Base>

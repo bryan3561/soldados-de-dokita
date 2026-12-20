@@ -1,0 +1,270 @@
+{
+  "slug": "picaro",
+  "name": "Pícaro",
+  "nameEn": "Rogue",
+  "summary": "En Forever el pícaro sigue siendo el especialista en sigilo, control y daño cuerpo a cuerpo con energía y puntos de combo, pero sus tres árboles fueron rehechos: Assassination gira en torno a venenos y Mutilate, Combat a golpes directos con algo de cleave y Subtlety a sangrados. Frente a Classic gana la habilidad Shank, puede equipar hachas de una mano, combina venenos con piedras de afilar y Expose Armor ya no bloquea el Sunder Armor del guerrero.",
+  "roles": ["melee"],
+  "specs": [
+    {
+      "slug": "sutileza",
+      "name": "Sutileza",
+      "nameEn": "Subtlety",
+      "role": "melee",
+      "raid": "meta",
+      "summary": "Especialización de sangrados: Hemorrhage aumenta el daño de tu Rupture y Garrote, y entras y sales de sigilo con Vanish para reaplicar Garrote. Tras los buffs del 7 de diciembre es la spec de DPS mejor ubicada en los listados de raid (tier S en Timesaver y primera en los registros de wow.gg para Hyjal Summit), aunque es puramente de un solo objetivo y pierde mucho si el jefe es inmune o resistente a sangrados.",
+      "talents": {
+        "notes": "Method describe dos builds sin publicar el reparto exacto de puntos. 'Deathmark' prioriza 100% de Garrote, mantiene Slice and Dice con pocos puntos de combo, usa Rupture a 3 puntos y Death Mark a 5. 'Hemo Seal Fate' usa Rupture a 4+ puntos y gasta el excedente en Eviscerate; es la recomendada cuando el encuentro tiene resistencia a sangrados. Ambas toman puntos en Assassination para la economía de energía y algunos en Combat para golpe.",
+        "key": [
+          { "name": "Hemorrhage", "nameEs": null, "why": "Generador principal de puntos de combo; aumenta el daño de Rupture y Garrote sobre el objetivo (40% desde el 7 dic)." },
+          { "name": "Death Mark", "nameEs": null, "why": "Cooldown que da nombre a la build Deathmark; se lanza con 5 puntos de combo." },
+          { "name": "Elusiveness", "nameEs": null, "why": "Permite usar Vanish más seguido en combate para reaplicar Garrote o lanzar Ambush." },
+          { "name": "Boot Knife", "nameEs": "Cuchillo de bota", "why": "Junto con Initiative da más remates por encuentro; además abarata 10 de energía el siguiente remate cuando se activa." },
+          { "name": "Initiative", "nameEs": null, "why": "Más puntos de combo y, por lo tanto, más remates a lo largo de la pelea." },
+          { "name": "Premeditation", "nameEs": null, "why": "Se usa antes del pull para abrir con Slice and Dice." },
+          { "name": "Preparation", "nameEs": null, "why": "Reinicia cooldowns (incluido Shank) durante la apertura." },
+          { "name": "Blood Splatter", "nameEs": null, "why": "Talento de Assassination que aumenta mucho el valor de Garrote." },
+          { "name": "Ruthlessness / Vigor / Relentless Strikes", "nameEs": null, "why": "Talentos de Assassination que mejoran de forma notable la economía de energía y puntos de combo." },
+          { "name": "Precision", "nameEs": null, "why": "Talento de Combat que sube la probabilidad de golpe." }
+        ],
+        "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/subtlety-rogue/talents"
+      },
+      "rotation": [
+        "Antes del pull: Deadly Poison e Instant Poison en las armas y Premeditation.",
+        "Apertura: Slice and Dice, Vanish + Garrote, (Preparation y Death Mark en la build Deathmark), Hemorrhage, Shank, Rupture.",
+        "Reaplicar Garrote con Ghostly Strike; usar Vanish cuando Ghostly Strike falle.",
+        "Mantener Slice and Dice con la menor cantidad posible de puntos de combo.",
+        "Mantener Rupture (a 3 puntos en Deathmark, 4+ en Hemo Seal Fate).",
+        "Death Mark a 5 puntos de combo cuando esté disponible (build Deathmark).",
+        "Shank siempre que se pueda sin topar energía.",
+        "Hemorrhage como generador principal.",
+        "Hemo Seal Fate: gastar puntos sobrantes en Eviscerate (Cold Blood + Eviscerate a 5 puntos en la apertura).",
+        "Omitir Expose Armor si hay un guerrero aplicando Sunder Armor."
+      ],
+      "stats": ["Daño de arma", "Golpe = Pericia", "Agilidad", "Golpe crítico", "Fuerza", "Aguante"],
+      "consumables": [
+        { "name": "Flask of Natural Accuracy", "nameEs": null, "type": "frasco", "note": "Frasco recomendado por Method para las tres specs de pícaro." },
+        { "name": "Elixir of the Mongoose", "nameEs": null, "type": "elixir", "note": "Elixir ofensivo principal." },
+        { "name": "Grilled Squid", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
+        { "name": "Major Frenzy Potion", "nameEs": null, "type": "pocion", "note": "Poción ofensiva." },
+        { "name": "Major Healing Potion", "nameEs": null, "type": "pocion", "note": "Mejor poción de sanación disponible; combinar con vendas." },
+        { "name": "Deadly Poison", "nameEs": null, "type": "arma", "note": "Veneno para una de las armas." },
+        { "name": "Instant Poison", "nameEs": null, "type": "arma", "note": "Veneno para la otra arma." },
+        { "name": "Elemental Sharpening Stone", "nameEs": null, "type": "arma", "note": "En Forever se puede (y se debe) aplicar además de los venenos." },
+        { "name": "Thistle Tea", "nameEs": null, "type": "otro", "note": "Recupera energía." },
+        { "name": "Heavy Runecloth Bandage", "nameEs": null, "type": "otro", "note": "Consumible defensivo que puede decidir un encuentro." }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/class-guides/subtlety-rogue",
+        "https://www.method.gg/wow-forever/class-guides/subtlety-rogue/talents",
+        "https://www.method.gg/wow-forever/class-guides/subtlety-rogue/rotation-and-playstyle",
+        "https://www.method.gg/wow-forever/class-guides/subtlety-rogue/enchants-and-consumables",
+        "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+        "https://wow.gg/meta/forever?raid=3002"
+      ]
+    },
+    {
+      "slug": "asesinato",
+      "name": "Asesinato",
+      "nameEn": "Assassination",
+      "role": "melee",
+      "raid": "viable",
+      "summary": "Spec centrada en venenos y dagas: Mutilate genera puntos de combo y pega más fuerte a objetivos envenenados, y buena parte del daño ignora armadura. Aparece en tier A en los listados de raid (por debajo de Subtlety); no aporta cleave ni utilidad única y pierde valor contra jefes inmunes a Naturaleza.",
+      "talents": {
+        "notes": "Method presenta dos builds sin reparto exacto de puntos. 'Mutilate' maximiza venenos y Mutilate. 'Combat Venom' desplaza daño de los venenos hacia Shank, Venom, Dual Wield Specialization y Flash of Steel, y desbloquea Blade Flurry; se recomienda si preocupan las resistencias a veneno.",
+        "key": [
+          { "name": "Mutilate", "nameEs": "Mutilar", "why": "Talento dorado de 21 puntos; generador principal. Desde el 7 dic hace 100% de daño de arma y 50% más a objetivos envenenados." },
+          { "name": "Venom", "nameEs": null, "why": "Talento dorado de 31 puntos que aumenta el daño y la probabilidad de aplicar venenos." },
+          { "name": "Ruthlessness / Vigor / Relentless Strikes", "nameEs": null, "why": "Mejoran la economía de energía y puntos de combo." },
+          { "name": "Blood Splatter", "nameEs": null, "why": "Aumenta mucho el valor de Garrote, que se aplica desde sigilo o con Vanish." },
+          { "name": "Cold Blood", "nameEs": null, "why": "Se combina con Eviscerate a 5 puntos de combo." },
+          { "name": "Improved Expose Armor", "nameEs": null, "why": "Obligatorio solo si te toca aplicar Expose Armor." },
+          { "name": "Flash of Steel", "nameEs": null, "why": "Aumenta el tiempo activo de Venom (build Combat Venom)." },
+          { "name": "Precision / Weapon Expertise", "nameEs": null, "why": "Golpe y pericia: de las mayores ganancias de daño disponibles." }
+        ],
+        "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/assassination-rogue/talents"
+      },
+      "rotation": [
+        "Antes del pull: Deadly Poison e Instant Poison en las armas.",
+        "Apertura (Mutilate): Mutilate, Vanish + Garrote, Shank, Slice and Dice, Cold Blood + Eviscerate a 5 puntos.",
+        "Usar Vanish cada vez que esté disponible para reaplicar Garrote.",
+        "Mantener Slice and Dice con 1 punto de combo.",
+        "Mutilate como generador principal (Sinister Strike en la variante Combat Venom, abriendo con Blade Flurry).",
+        "Shank siempre que se pueda sin desperdiciar energía.",
+        "Eviscerate a 5 puntos de combo.",
+        "Omitir Expose Armor si hay un guerrero en el grupo."
+      ],
+      "stats": ["Daño de arma", "Golpe = Pericia", "Agilidad", "Golpe crítico", "Fuerza", "Aguante"],
+      "consumables": [
+        { "name": "Flask of Natural Accuracy", "nameEs": null, "type": "frasco", "note": "Frasco recomendado." },
+        { "name": "Elixir of the Mongoose", "nameEs": null, "type": "elixir", "note": "Elixir ofensivo principal." },
+        { "name": "Grilled Squid", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
+        { "name": "Major Frenzy Potion", "nameEs": null, "type": "pocion", "note": "Poción ofensiva." },
+        { "name": "Major Healing Potion", "nameEs": null, "type": "pocion", "note": "Poción de sanación; combinar con vendas." },
+        { "name": "Deadly Poison", "nameEs": null, "type": "arma", "note": "Veneno de arma." },
+        { "name": "Instant Poison", "nameEs": null, "type": "arma", "note": "Veneno de arma." },
+        { "name": "Elemental Sharpening Stone", "nameEs": null, "type": "arma", "note": "Se aplica junto con los venenos." },
+        { "name": "Thistle Tea", "nameEs": null, "type": "otro", "note": "Recupera energía." },
+        { "name": "Heavy Runecloth Bandage", "nameEs": null, "type": "otro", "note": "Consumible defensivo." }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/class-guides/assassination-rogue",
+        "https://www.method.gg/wow-forever/class-guides/assassination-rogue/talents",
+        "https://www.method.gg/wow-forever/class-guides/assassination-rogue/rotation-and-playstyle",
+        "https://www.method.gg/wow-forever/class-guides/assassination-rogue/enchants-and-consumables",
+        "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+        "https://wow.gg/meta/forever?raid=3002"
+      ]
+    },
+    {
+      "slug": "combate",
+      "name": "Combate",
+      "nameEn": "Combat",
+      "role": "melee",
+      "raid": "viable",
+      "summary": "La spec más dependiente de autoataques y golpes directos: Sinister Strike (o Backstab con dagas) para generar y Eviscerate para rematar, con Blade Flurry como cleave y Adrenaline Rush como ráfaga. Es la única spec de pícaro con cleave real; en los listados figura entre tier A (Timesaver) y B (registros de wow.gg), por debajo de Subtlety y Assassination en un solo objetivo.",
+      "talents": {
+        "notes": "Method ofrece dos variantes sin reparto exacto de puntos: 'Sinister Strike Focused' si no usas dagas y 'Backstab Focused' si las usas. Ambas bajan a Assassination por la economía de recursos. Con Hack and Slash hay combinaciones de armas a evitar: maza + maza, daga + hacha/espada y daga en mano principal con arma de puño.",
+        "key": [
+          { "name": "Hack and Slash", "nameEs": null, "why": "Reemplaza las antiguas especializaciones de arma; el bono depende del tipo (mazas: penetración de armadura; hachas y espadas: ataque extra de mano principal; dagas y armas de puño: crítico en su mano)." },
+          { "name": "Aggression", "nameEs": null, "why": "Aumenta 10/20/30% el daño de Eviscerate y Sinister Strike desde el 7 dic." },
+          { "name": "Flawless Execution", "nameEs": null, "why": "Talento dorado de 16 puntos que reduce el costo de energía de Eviscerate." },
+          { "name": "Blade Flurry", "nameEs": null, "why": "Cleave; abre la pelea." },
+          { "name": "Adrenaline Rush", "nameEs": null, "why": "Cooldown de ráfaga de energía." },
+          { "name": "Precision / Weapon Expertise", "nameEs": null, "why": "Golpe y pericia, de las mayores ganancias de daño." },
+          { "name": "Puncturing Wounds", "nameEs": null, "why": "Variante de Backstab: probabilidad de punto de combo extra, por eso se remata a 4 puntos." },
+          { "name": "Deflection", "nameEs": null, "why": "Paso necesario para llegar a Riposte." },
+          { "name": "Ruthlessness / Vigor / Composure", "nameEs": null, "why": "Talentos de Assassination para la economía de recursos." },
+          { "name": "Blood Splatter", "nameEs": null, "why": "Aumenta el valor de Garrote aplicado con Vanish." }
+        ],
+        "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/combat-rogue/talents"
+      },
+      "rotation": [
+        "Antes del pull: Deadly Poison e Instant Poison en las armas.",
+        "Apertura: Blade Flurry, Sinister Strike (o Backstab), Vanish + Garrote, Shank, Slice and Dice, Adrenaline Rush, Cold Blood + Eviscerate a 5 puntos.",
+        "Usar Vanish para reaplicar Garrote.",
+        "Mantener Slice and Dice siempre activo con la menor cantidad posible de puntos de combo.",
+        "Shank siempre que no tope la energía.",
+        "Sinister Strike como generador principal (Backstab en la variante de dagas).",
+        "Eviscerate a 5 puntos de combo (a 4 en la variante Backstab para no desperdiciar los puntos extra de Puncturing Wounds).",
+        "Omitir Expose Armor si hay un guerrero en el grupo."
+      ],
+      "stats": ["Daño de arma", "Golpe = Pericia", "Agilidad", "Golpe crítico", "Fuerza", "Aguante"],
+      "consumables": [
+        { "name": "Flask of Natural Accuracy", "nameEs": null, "type": "frasco", "note": "Frasco recomendado." },
+        { "name": "Elixir of the Mongoose", "nameEs": null, "type": "elixir", "note": "Elixir ofensivo principal." },
+        { "name": "Grilled Squid", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
+        { "name": "Major Frenzy Potion", "nameEs": null, "type": "pocion", "note": "Poción ofensiva." },
+        { "name": "Major Healing Potion", "nameEs": null, "type": "pocion", "note": "Poción de sanación; combinar con vendas." },
+        { "name": "Deadly Poison", "nameEs": null, "type": "arma", "note": "Veneno de arma." },
+        { "name": "Instant Poison", "nameEs": null, "type": "arma", "note": "Veneno de arma." },
+        { "name": "Elemental Sharpening Stone", "nameEs": null, "type": "arma", "note": "Se aplica junto con los venenos." },
+        { "name": "Thistle Tea", "nameEs": null, "type": "otro", "note": "Recupera energía." },
+        { "name": "Heavy Runecloth Bandage", "nameEs": null, "type": "otro", "note": "Consumible defensivo." }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/class-guides/combat-rogue",
+        "https://www.method.gg/wow-forever/class-guides/combat-rogue/talents",
+        "https://www.method.gg/wow-forever/class-guides/combat-rogue/rotation-and-playstyle",
+        "https://www.method.gg/wow-forever/class-guides/combat-rogue/enchants-and-consumables",
+        "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+        "https://wow.gg/meta/forever?raid=3002"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-07",
+      "title": "Ajuste de clases del 7 dic",
+      "items": [
+        "Eviscerate: daño aumentado 11%.",
+        "Deadly Poison: daño aumentado 35%.",
+        "Instant Poison: daño aumentado 20%.",
+        "Garrote y Rupture: daño aumentado 18%.",
+        "Assassination: Mutilate ahora hace 100% del daño de arma (antes 90%) y 50% de daño extra a objetivos envenenados (antes 20%).",
+        "Combat: Aggression aumenta el daño de Eviscerate y Sinister Strike en 10/20/30% (antes 5/10/15%).",
+        "Subtlety: Hemorrhage hace 145% del daño de arma (antes 100%), 210% con daga (antes 145%), y aumenta el daño de Rupture y Garrote en 40% (antes 15%).",
+        "Subtlety: Boot Knife (Cuchillo de bota) ahora también reduce 10 de energía el costo del siguiente remate al activarse.",
+        "Subtlety: el tope de daño almacenado de Death Mark sube 50%."
+      ],
+      "sourceUrl": "https://www.wowhead.com/forever/news/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december-384134"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Hotfix 3 dic",
+      "items": [
+        "Assassination: se corrigió que Relentless Strikes se tratara siempre como si estuviera a 5/5.",
+        "Subtlety: se corrigió que Preparation no reiniciara el cooldown de Shank (Punzar)."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Hotfix 1 dic",
+      "items": [
+        "Se corrigió que Hack and Slash no se reaplicara al resucitar en un campo de batalla.",
+        "Sap ya no puede subir la habilidad de arma."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Hotfix 25 nov",
+      "items": [
+        "Todos los venenos de pícaro y Blinding Powder pasan temporalmente a ligarse al recogerlos.",
+        "Se corrigió que Poised no se quitara al lanzar Sap o Distract desde sigilo."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "Hotfix 20 nov",
+      "items": ["Blade Flurry ahora hace que el daño de Shank golpee correctamente a un objetivo adicional."],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Hotfix 16 nov",
+      "items": [
+        "Los rangos de veneno ya no pueden superar el rango máximo.",
+        "Se corrigió que Shank quitara puntos de combo de otros objetivos al usarse sin tenerlos."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
+    },
+    {
+      "date": "2026-11-06",
+      "title": "Hotfix 6 nov",
+      "items": [
+        "Shank ahora muestra Rango 1 y Rango 2 en su descripción.",
+        "Con Boot Knife, Shank muestra correctamente cuántos puntos de combo otorga."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "Análisis de clase de la beta (pícaro)",
+      "items": [
+        "Los venenos tienen más cargas y pueden convivir con encantamientos temporales como piedras de afilar.",
+        "Feint reduce el doble de amenaza; Sap ya no rompe el sigilo; Distract reduce la detección de sigilo de los enemigos durante 10 s.",
+        "Expose Armor reduce más armadura y ya no bloquea Sunder Armor.",
+        "Los pícaros pueden equipar hachas de una mano.",
+        "Assassination: Mutilate (talento dorado de 21 puntos) y Venom (dorado de 31 puntos) son nuevos; Malice afecta a todos los ataques y venenos; Improved Expose Armor fue rediseñado.",
+        "Combat: Hack and Slash reemplaza las especializaciones de daga, maza, espada y arma de puño y agrega bono de hacha; Flawless Execution (dorado de 16 puntos) abarata Eviscerate; Puncturing Wounds reemplaza Improved Backstab.",
+        "Subtlety: nuevos Quietus, Cutthroat, Improved Distract y Thousand Cuts (dorado de 31 puntos); Premeditation pasa a dorado de 16 puntos y dura 20 s; se eliminan Sleight of Hand y Deadliness."
+      ],
+      "sourceUrl": "https://www.warcrafttavern.com/forever/news/poison-pets-rogue-warlock-deep-dive-for-wow-forever/"
+    }
+  ],
+  "sources": [
+    "https://worldofwarcraft.blizzard.com/en-us/news/24315281",
+    "https://worldofwarcraft.blizzard.com/en-us/news/24310968",
+    "https://www.warcrafttavern.com/forever/news/poison-pets-rogue-warlock-deep-dive-for-wow-forever/",
+    "https://warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7",
+    "https://www.wowhead.com/forever/news/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december-384134",
+    "https://www.method.gg/wow-forever/class-guides",
+    "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+    "https://wow.gg/meta/forever?raid=3002"
+  ]
+}

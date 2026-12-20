@@ -1,0 +1,191 @@
+{
+  "slug": "onyxias-lair",
+  "name": "Onyxia's Lair",
+  "nameEs": "Guarida de Onyxia",
+  "size": 40,
+  "location": "The Wyrmbog, Dustwallow Marsh (Marjal Revolcafango); el portal está cerca de las coordenadas 52, 77",
+  "release": "2026-12-09",
+  "lockout": "semanal (NA/LatAm: martes 7:00 a. m. PST; Europa: miércoles 5:00 a. m. CET)",
+  "attunement": "Cada jugador debe llevar el Drakefire Amulet (Amuleto Pirodraco) en las bolsas; no hace falta equiparlo. Alianza: la cadena empieza con \"Dragonkin Menace\" (Helendis Riverhorn, Burning Steppes), sigue con \"The True Masters\", el rescate de Marshal Windsor en Blackrock Depths (\"Marshal Windsor\", \"Abandoned Hope\", \"A Crumpled Up Note\", \"A Shred of Hope\", \"Jail Break!\"), luego \"Stormwind Rendezvous\", \"The Great Masquerade\", \"The Dragon's Eye\" y termina con \"Drakefire Amulet\", que pide la sangre de General Drakkisath en Upper Blackrock Spire. Horda: empieza en Kargath (Badlands) con Warlord Goretooth y \"Warlord's Command\" en Lower Blackrock Spire, continúa con Eitrigg y Thrall, \"For the Horde!\" (cabeza de Rend Blackhand), \"What the Wind Carries\", \"The Champion of the Horde\" (Rexxar en Desolace), \"The Testament of Rexxar\", \"Oculus Illusions\", \"Emberstrife\", las cuatro \"The Test of Skulls\", \"Ascension...\" y \"Blood of the Black Dragon Champion\" (General Drakkisath en Upper Blackrock Spire) antes de volver con Rexxar. Conviene empezarla pronto: requiere varias mazmorras de nivel alto y misiones de élite.",
+  "summary": "Es la única banda clásica que regresa en el primer tier de WoW Forever: un solo jefe, Onyxia, en un combate de tres fases para 40 jugadores. El fuego domina el encuentro, así que la resistencia al fuego y la colocación a los costados de la dragona son la base. A diferencia de Classic, en Forever los jefes de banda no tienen inmunidades a tipos de daño y Onyxia sí puede ser provocada (taunt). Las guías indican que el combate recibió reducciones fuertes durante la primera semana.",
+  "prep": [
+    "Todos necesitan el Drakefire Amulet en el inventario antes de la noche de raid; revisarlo con anticipación.",
+    "Blizzard recomienda acumular resistencia al fuego antes de entrar. No hay un mínimo confirmado; la prioridad es el tanque principal, que recibe Flame Breath.",
+    "Fuentes de resistencia al fuego citadas por guías: Fire Resistance Aura (paladín) y Fire Resistance Totem (chamán), encantamientos de capa de resistencia al fuego y Greater Fire Protection Potion como absorción de emergencia. No está verificado si aura y tótem se acumulan.",
+    "Composición orientativa: 2-3 tanques, 8-12 sanadores y 25-30 DPS, con preferencia por distancia y bastante daño en área para las crías.",
+    "Llevar Tremor Totem (chamanes) y rotar Fear Ward (sacerdotes) sobre el tanque principal para Bellowing Roar.",
+    "Antes del jefe hay cuatro Onyxian Warders (élite 60-63): atraerlos de uno en uno y mantenerse a distancia por su Fire Nova.",
+    "Los cazadores pueden rastrear dragonantes para ubicar a Onyxia en el minimapa durante la fase aérea; conviene cantar su posición por voz.",
+    "Los world buffs se eliminan al entrar a la banda, así que no vale la pena reunirlos."
+  ],
+  "bosses": [
+    {
+      "slug": "onyxia",
+      "name": "Onyxia",
+      "nameEs": "Onyxia",
+      "order": 1,
+      "summary": "Dragona del Vuelo Negro y hermana menor de Nefarian, es el único jefe de la banda. El combate alterna una fase en tierra, una fase aérea con crías y una fase final en tierra con miedos y erupciones de lava.",
+      "abilities": [
+        {
+          "name": "Flame Breath",
+          "nameEs": null,
+          "what": "Cono frontal de fuego. Solo el tanque principal debe estar delante; el resto se coloca a los costados."
+        },
+        {
+          "name": "Cleave",
+          "nameEs": null,
+          "what": "Golpe en cono frontal. Mismo manejo: nadie más que el tanque delante de ella."
+        },
+        {
+          "name": "Wing Buffet",
+          "nameEs": null,
+          "what": "Empujón frontal. El tanque se coloca de espaldas a la pared para no salir despedido lejos."
+        },
+        {
+          "name": "Tail Sweep",
+          "nameEs": null,
+          "what": "Barrido con la cola que golpea a quien esté detrás. No colocarse en la parte trasera."
+        },
+        {
+          "name": "Knock Away",
+          "nameEs": null,
+          "what": "Empuja al tanque y le reduce la amenaza un 25 %. Los DPS deben vigilar su amenaza."
+        },
+        {
+          "name": "Fireball",
+          "nameEs": null,
+          "what": "En la fase aérea lanza bolas de fuego con daño de salpicadura que aplican Engulfing Flames y además borran la amenaza del objetivo. Mantenerse dispersos."
+        },
+        {
+          "name": "Deep Breath",
+          "nameEs": null,
+          "what": "Cruza la sala volando y deja una franja de fuego prácticamente letal. Hay que salir de su trayectoria en cuanto se anuncia."
+        },
+        {
+          "name": "Bellowing Roar",
+          "nameEs": null,
+          "what": "Miedo a toda la banda en la fase 3; al mismo tiempo dispara Eruption. Se mitiga con Tremor Totem y Fear Ward."
+        },
+        {
+          "name": "Eruption",
+          "nameEs": null,
+          "what": "Las grietas de lava del suelo salpican daño a quien esté encima. Colocarse siempre entre grietas."
+        },
+        {
+          "name": "Onyxian Whelps / Guards",
+          "nameEs": null,
+          "what": "En la fase 2 salen crías de los huevos y aparecen guardias. Los tanques secundarios los agrupan y se eliminan con daño en área y foco."
+        }
+      ],
+      "phases": [
+        {
+          "name": "Fase 1 (100 % – 65 %)",
+          "notes": [
+            "Combate en tierra.",
+            "El tanque la lleva a la pared del fondo y la mantiene de frente a él.",
+            "El resto de la banda se reparte en los costados, nunca delante ni detrás."
+          ]
+        },
+        {
+          "name": "Fase 2 (65 % – 40 %)",
+          "notes": [
+            "Onyxia despega.",
+            "Dispersarse, eliminar las crías con daño en área y que los DPS a distancia sigan dañándola en el aire.",
+            "Estar atentos a Deep Breath y moverse fuera de la franja."
+          ]
+        },
+        {
+          "name": "Fase 3 (40 % – 0 %)",
+          "notes": [
+            "Aterriza y repite las mecánicas de la fase 1.",
+            "Se suman Bellowing Roar y Eruption: colocarse entre las grietas de lava.",
+            "Dejar que el tanque recupere la amenaza antes de volver a hacer daño fuerte."
+          ]
+        }
+      ],
+      "tanks": [
+        "El tanque principal lleva a la jefa; uno o dos tanques más recogen crías y guardias.",
+        "Tras la fase aérea hay que reconstruir amenaza desde cero; en Forever se puede usar taunt.",
+        "Guardar los cooldowns defensivos para la fase 3.",
+        "Es el rol que más se beneficia de la resistencia al fuego."
+      ],
+      "healers": [
+        "Dejar a unos pocos sanadores fijos en el tanque principal.",
+        "Subir la vida de toda la banda entre cada Bellowing Roar.",
+        "En la fase aérea, cubrir el daño de Fireball sobre jugadores dispersos."
+      ],
+      "dps": [
+        "Mejor composición con muchos DPS a distancia y buen daño en área para las crías.",
+        "En la fase 3 frenar el daño hasta que el tanque tenga amenaza y usar habilidades de reducción de amenaza.",
+        "No colocarse nunca delante ni detrás de Onyxia."
+      ],
+      "loot": [
+        {
+          "name": "Ancient Cornerstone Grimoire",
+          "slot": "Mano secundaria",
+          "for": null
+        },
+        {
+          "name": "Deathbringer",
+          "slot": "Hacha de una mano",
+          "for": null
+        },
+        {
+          "name": "Eskhandar's Collar",
+          "slot": "Cuello",
+          "for": null
+        },
+        {
+          "name": "Head of Onyxia",
+          "slot": "Objeto de misión",
+          "for": null
+        },
+        {
+          "name": "Mature Black Dragon Sinew",
+          "slot": "Objeto de misión",
+          "for": null
+        },
+        {
+          "name": "Onyxia Hide Backpack",
+          "slot": "Bolsa",
+          "for": null
+        },
+        {
+          "name": "Ring of Binding",
+          "slot": "Dedo",
+          "for": null
+        },
+        {
+          "name": "Sapphiron Drape",
+          "slot": "Espalda",
+          "for": null
+        },
+        {
+          "name": "Shard of the Scale",
+          "slot": "Abalorio",
+          "for": null
+        },
+        {
+          "name": "Vis'kag the Bloodletter",
+          "slot": "Espada de una mano",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/onyxias-lair/",
+        "https://worldofwarcraft.blizzard.com/en-us/news/24303009/world-of-warcraft-forever-raid-overview-locations-raid-sizes-and-attunement",
+        "https://rankedboost.com/world-of-warcraft/forever/raids/raid-prep/"
+      ]
+    }
+  ],
+  "sources": [
+    "https://worldofwarcraft.blizzard.com/en-us/news/24303009/world-of-warcraft-forever-raid-overview-locations-raid-sizes-and-attunement",
+    "https://news.blizzard.com/es-mx/article/24303009/",
+    "https://news.blizzard.com/en-us/article/24320506",
+    "https://www.warcrafttavern.com/forever/guides/onyxias-lair/",
+    "https://www.warcrafttavern.com/forever/guides/onyxias-lair-attunement-alliance/",
+    "https://www.warcrafttavern.com/forever/guides/onyxias-lair-attunement-horde/",
+    "https://www.warcrafttavern.com/forever/guides/raids/",
+    "https://rankedboost.com/world-of-warcraft/forever/raids/raid-prep/"
+  ]
+}

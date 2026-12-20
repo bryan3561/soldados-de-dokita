@@ -1,0 +1,566 @@
+{
+  "slug": "sacerdote",
+  "specs": [
+    {
+      "name": "Disciplina",
+      "nameEn": "Discipline",
+      "role": "healer",
+      "preRaid": [
+        {
+          "slot": "Cabeza",
+          "item": "Virtuous Crown",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Animated Chain Necklace",
+          "source": "Stratholme – Ramstein the Gorger (lado no-muerto)"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Virtuous Mantle",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Hide of the Wild",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Truefaith Vestments",
+          "source": "Fabricado – Sastrería"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Virtuous Bracers",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Manos",
+          "item": "Virtuous Mitts",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Penitent's Cinch",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 100 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Virtuous Skirt",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Pies",
+          "item": "Virtuous Sandals",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Blessed Band of Light",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 75 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Fordring's Seal",
+          "source": "Misión: In Dreams (Western Plaguelands)"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Royal Seal of Eldre'Thalas",
+          "source": "Misión: Holy Bologna: What the Light Won't Tell You (Dire Maul)"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Serenity Field",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 125 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Gift of the Elven Magi",
+          "source": "Stratholme – Balnazzar / Grand Crusader Dathrohan (lado vivo)"
+        },
+        {
+          "slot": "Mano secundaria",
+          "item": "Penelope's Rose",
+          "source": "Misión de Kirtonos the Herald (Scholomance)"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Wand of Eternal Light",
+          "source": "Blackrock Depths – Secret Safe"
+        }
+      ],
+      "raid": [
+        {
+          "slot": "Cabeza",
+          "item": "Virtuous Crown",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Animated Chain Necklace",
+          "source": "Stratholme – Ramstein the Gorger (lado no-muerto)"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Virtuous Mantle",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Hide of the Wild",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Truefaith Vestments",
+          "source": "Fabricado – Sastrería"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Virtuous Bracers",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Manos",
+          "item": "Virtuous Mitts",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Penitent's Cinch",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 100 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Virtuous Skirt",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Pies",
+          "item": "Virtuous Sandals",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Blessed Band of Light",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 75 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Fordring's Seal",
+          "source": "Misión: In Dreams (Western Plaguelands)"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Royal Seal of Eldre'Thalas",
+          "source": "Misión: Holy Bologna: What the Light Won't Tell You (Dire Maul)"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Serenity Field",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 125 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Gift of the Elven Magi",
+          "source": "Stratholme – Balnazzar / Grand Crusader Dathrohan (lado vivo)"
+        },
+        {
+          "slot": "Mano secundaria",
+          "item": "Penelope's Rose",
+          "source": "Misión de Kirtonos the Herald (Scholomance)"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Wand of Eternal Light",
+          "source": "Blackrock Depths – Secret Safe"
+        }
+      ],
+      "enchants": [
+        {
+          "slot": "Cabeza y Piernas",
+          "enchant": "Lesser Arcane Amalgamation o Arcanum of Focus"
+        },
+        {
+          "slot": "Cuello",
+          "enchant": "Enchant Necklace – Healing Power"
+        },
+        {
+          "slot": "Espalda",
+          "enchant": "Enchant Cloak – Greater Resistance"
+        },
+        {
+          "slot": "Pecho",
+          "enchant": "Enchant Chest – Greater Stats"
+        },
+        {
+          "slot": "Muñecas",
+          "enchant": "Enchant Bracer – Healing Power (barato: Lesser Healing Power)"
+        },
+        {
+          "slot": "Manos",
+          "enchant": "Enchant Gloves – Minor Haste"
+        },
+        {
+          "slot": "Pies",
+          "enchant": "Enchant Boots – Speed"
+        },
+        {
+          "slot": "Arma de una mano",
+          "enchant": "Enchant Weapon – Insight"
+        },
+        {
+          "slot": "Arma de dos manos",
+          "enchant": "Enchant 2H Weapon – Mighty Healing Power"
+        },
+        {
+          "slot": "Mano secundaria",
+          "enchant": "Enchant Off-Hand – Wisdom"
+        }
+      ],
+      "notes": "La lista de fase 1 publicada por la fuente todavía no incluye botín de banda para esta spec: repite piezas de mazmorra, fabricadas y de reputación. Conviene revisarla cuando se clasifique el botín de las bandas. Por eso la lista de banda coincide con la pre-raid (6 piezas del set Virtuous).",
+      "sourceUrl": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-discipline-priest-bis-gear/"
+    },
+    {
+      "name": "Sagrado",
+      "nameEn": "Holy",
+      "role": "healer",
+      "preRaid": [
+        {
+          "slot": "Cabeza",
+          "item": "Mooncloth Circlet",
+          "source": "Fabricado – Sastrería"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Animated Chain Necklace",
+          "source": "Stratholme – Ramstein the Gorger"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Pauldrons of Conviction",
+          "source": "Fabricado – Sastrería"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Hide of the Wild",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Truefaith Vestments",
+          "source": "Fabricado – Sastrería"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Nethergeld Cuffs",
+          "source": "Fabricado – Sastrería"
+        },
+        {
+          "slot": "Manos",
+          "item": "Mooncloth Gloves",
+          "source": "Fabricado – Sastrería"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Wisdom of the Timbermaw",
+          "source": "Fabricado – Sastrería"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Padre's Trousers",
+          "source": "Dire Maul – Illyanna Ravenoak"
+        },
+        {
+          "slot": "Pies",
+          "item": "Swarmtender's Footpads",
+          "source": "Fabricado – Sastrería"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Fordring's Seal",
+          "source": "Misión: In Dreams (Western Plaguelands)"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Band of Mending",
+          "source": "Stratholme – Grand Crusader Dathrohan"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Royal Seal of Eldre'Thalas",
+          "source": "Misión: Holy Bologna: What the Light Won't Tell You (Dire Maul)"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Second Wind",
+          "source": "Blackrock Depths – Golem Lord Argelmach"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Gift of the Elven Magi",
+          "source": "Stratholme – Grand Crusader Dathrohan"
+        },
+        {
+          "slot": "Mano secundaria",
+          "item": "Tome of Divine Right",
+          "source": "Blackrock Spire – Mor Grayhoof"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Torch of Light",
+          "source": "Fabricado – Encantamiento"
+        }
+      ],
+      "raid": [],
+      "enchants": [
+        {
+          "slot": "Espalda",
+          "enchant": "Enchant Cloak – Superior Defense"
+        },
+        {
+          "slot": "Pecho",
+          "enchant": "Enchant Chest – Major Intellect"
+        },
+        {
+          "slot": "Muñecas",
+          "enchant": "Enchant Bracer – Healing Power"
+        },
+        {
+          "slot": "Manos",
+          "enchant": "Enchant Gloves – Healing Power"
+        },
+        {
+          "slot": "Pies",
+          "enchant": "Enchant Boots – Spirit"
+        },
+        {
+          "slot": "Arma principal",
+          "enchant": "Enchant Weapon – Healing Power"
+        },
+        {
+          "slot": "Mano secundaria",
+          "enchant": "Enchant Off-Hand – Wisdom"
+        }
+      ],
+      "notes": "Lista pre-raid muy cargada de sastrería (8 piezas fabricadas). No se encontró una lista de banda de fase 1 publicada y completa para Holy.",
+      "sourceUrl": "https://timesaver.gg/tools/wow-forever/bis/priest/holy"
+    },
+    {
+      "name": "Sombra",
+      "nameEn": "Shadow",
+      "role": "ranged",
+      "preRaid": [
+        {
+          "slot": "Cabeza",
+          "item": "Spellweaver's Turban",
+          "source": "Upper Blackrock Spire – General Drakkisath"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Nacreous Shell Necklace",
+          "source": "Stratholme – Cannon Master Willey"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Felcloth Shoulders",
+          "source": "Fabricado – Sastrería"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Arcanoweave Cloak",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 75 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Robe of Winter Night",
+          "source": "Fabricado – Sastrería"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Tearfall Bracers of Shadow Wrath",
+          "source": "Stratholme – The Unforgiven"
+        },
+        {
+          "slot": "Manos",
+          "item": "Felcloth Gloves",
+          "source": "Fabricado – Sastrería"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Ban'thok Sash",
+          "source": "Blackrock Depths – Ok'thor the Breaker"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Leggings of Torment",
+          "source": "Upper Blackrock Spire – Lord Valthalak"
+        },
+        {
+          "slot": "Pies",
+          "item": "Omnicast Boots",
+          "source": "Blackrock Depths – Golem Lord Argelmach"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Channeler's Ring",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Rune Band of Wizardry",
+          "source": "Upper Blackrock Spire – Lord Valthalak"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Weakness Analyzer",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 125 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Eye of the Beast",
+          "source": "Misión de Blackrock Spire"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Headmaster's Charge",
+          "source": "Scholomance – Darkmaster Gandling"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Skul's Ghastly Touch",
+          "source": "Stratholme – Skul"
+        }
+      ],
+      "raid": [
+        {
+          "slot": "Cabeza",
+          "item": "Crown of the Hollow Queen",
+          "source": "Barrow Deeps – Chillhowl"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Shockseed Amulet",
+          "source": "Hyjal Summit – Sylvestris Dusksong"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Deepburn Mantle",
+          "source": "Banda (fase 1) – jefe sin confirmar"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Decayer's Drape",
+          "source": "Hyjal Summit – Ancient of Decay"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Robe of Withered Boughs",
+          "source": "Hyjal Summit – Ancient of Decay"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Moonwake Bands",
+          "source": "Hyjal Summit – Bandalar, Summit Guardian"
+        },
+        {
+          "slot": "Manos",
+          "item": "Gloves of Distant Self",
+          "source": "Banda (fase 1) – Del'lynar's Effects"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Belt of the Archmage",
+          "source": "Fabricado – Sastrería"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Leggings of Overwhelming Power",
+          "source": "Barrow Deeps – Well of Sorrow"
+        },
+        {
+          "slot": "Pies",
+          "item": "Shriekstep Slippers",
+          "source": "Hyjal Summit – Kathris"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Signet of Darkhallow",
+          "source": "Barrow Deeps – Cache of the Warden"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Warden's Signet of Brilliance",
+          "source": "Reputación – Exaltado con The Watchers"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Weakness Analyzer",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 125 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Prism of Duality",
+          "source": "Hyjal Summit – Anara Chillwind"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Soulrip Staff",
+          "source": "Hyjal Summit – Kathris"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Wand of Forgotten Wails",
+          "source": "Hyjal Summit – Old Gloomlurker"
+        }
+      ],
+      "enchants": [
+        {
+          "slot": "Cabeza",
+          "enchant": "Arcanum of Focus"
+        },
+        {
+          "slot": "Cuello",
+          "enchant": "Enchant Necklace – Spell Power"
+        },
+        {
+          "slot": "Hombros",
+          "enchant": "Shadow Mantle of the Dawn"
+        },
+        {
+          "slot": "Espalda",
+          "enchant": "Enchant Cloak – Greater Resistance"
+        },
+        {
+          "slot": "Pecho",
+          "enchant": "Mystic Rugged Armor Kit"
+        },
+        {
+          "slot": "Muñecas",
+          "enchant": "Enchant Bracer – Greater Spellpower"
+        },
+        {
+          "slot": "Manos",
+          "enchant": "Mystic Rugged Armor Kit"
+        },
+        {
+          "slot": "Piernas",
+          "enchant": "Arcanum of Focus"
+        },
+        {
+          "slot": "Pies",
+          "enchant": "Mystic Rugged Armor Kit (alternativa: Enchant Boots – Speed)"
+        },
+        {
+          "slot": "Arma de una mano",
+          "enchant": "Enchant Weapon – Spell Power"
+        }
+      ],
+      "notes": "Varias piezas de banda figuran en la guía de Shadow con jefe sin confirmar; el origen de guantes, botas y anillo se completó con las otras guías de lanzadores de la misma web.",
+      "sourceUrl": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-shadow-priest-bis-gear/"
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "slug": "druida",
+  "name": "Druida",
+  "nameEn": "Druid",
+  "summary": "En Forever el druida es la clase híbrida que cubre los cuatro roles de banda: tanque (oso), daño cuerpo a cuerpo (gato), daño a distancia (Balance) y sanación (Restoration). Sus árboles fueron reordenados a fondo respecto de Classic: Feral recibe Lacerate, Primal Bite, Predatory Discipline y Shifting Power (y pierde Berserk), Restoration suma Wild Growth y Bloom, Balance obtiene Eclipse y Dreamstate, y Leader of the Pack pasa a afectar a toda la banda sin acumularse con el aura de Moonkin.",
+  "roles": ["tank", "healer", "melee", "ranged"],
+  "specs": [
+    {
+      "slug": "restauracion",
+      "name": "Restauración",
+      "nameEn": "Restoration",
+      "role": "healer",
+      "raid": "meta",
+      "summary": "Sanador de efectos en el tiempo: cubre la banda con Rejuvenation antes del daño, usa Regrowth y Swiftmend para urgencias y Wild Growth como sanación en área. Aporta además Rebirth e Innervate. En los registros de Hyjal Summit del 19 de diciembre es el sanador número 1 de 5.",
+      "talents": {
+        "notes": "Method sugiere una build principal de PvE que baja profundo por Restoration hasta Wild Growth, sin publicar el reparto exacto de puntos. En Restoration destacan Heart of the Wild, Reflection, Improved Tranquility, Bloom, Improved Regrowth y Naturalist; en Balance toma Genesis, Nature's Majesty, Nature's Splendor y Moonglow. Como alternativa propone dos puntos en el talento de Wrath mejorado en lugar de Improved Tranquility (ojo: ese talento fue renombrado Starlight Wrath el 25 de noviembre y ahora afecta a Starfire). Se omite Subtlety porque la amenaza rara vez es un problema. El enlace es la calculadora general, no una build precargada.",
+        "key": [
+          { "name": "Wild Growth", "nameEs": "Crecimiento salvaje", "why": "Sanación en área y remate del árbol; lanzamiento base de 3 s que Naturalist acorta, e instantáneo con Nature's Swiftness." },
+          { "name": "Bloom", "nameEs": null, "why": "Al expirar Rejuvenation o Regrowth sana al objetivo por el 100 % de tu Espíritu; da sanación de ráfaga." },
+          { "name": "Naturalist", "nameEs": "Naturalista", "why": "Reduce hasta 0,5 s el lanzamiento de Wild Growth." },
+          { "name": "Genesis", "nameEs": "Génesis", "why": "Hasta 10 % más de sanación y daño periódicos." },
+          { "name": "Nature's Splendor", "nameEs": null, "why": "Alarga Rejuvenation y Regrowth (la guía advierte que choca un poco con Bloom)." },
+          { "name": "Nature's Majesty", "nameEs": null, "why": "Más crítico con hechizos y requisito de Nature's Splendor." },
+          { "name": "Reflection", "nameEs": "Reflexión", "why": "Regeneración de maná en combate." },
+          { "name": "Improved Tranquility", "nameEs": "Tranquilidad mejorada", "why": "Baja el enfriamiento de Tranquility a 2 minutos." },
+          { "name": "Improved Regrowth", "nameEs": "Recrecimiento mejorado", "why": "Refuerza una de las sanaciones directas principales." },
+          { "name": "Heart of the Wild", "nameEs": "Corazón de lo Salvaje", "why": "10 % de Intelecto; ahora está en el árbol de Restoration." }
+        ],
+        "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/restoration-druid/talents"
+      },
+      "rotation": [
+        "Reparte Rejuvenation por la banda antes del daño previsto.",
+        "Regrowth para sanar puntualmente a quien lo necesite.",
+        "Swiftmend como sanación instantánea de emergencia sobre objetivos con tu Rejuvenation o Regrowth.",
+        "Wild Growth para daño de grupo, de preferencia con Omen of Clarity por su alto costo de maná.",
+        "Healing Touch al tanque con moderación: es caro.",
+        "Nature's Swiftness con Healing Touch o con Wild Growth para una sanación instantánea grande.",
+        "Tranquility en momentos de daño fuerte a toda la banda.",
+        "Innervate para sostener el maná en peleas largas y Rebirth cuando pueda salvar el intento."
+      ],
+      "stats": [
+        "Poder de sanación",
+        "Intelecto",
+        "Espíritu (gana valor con Living Spirit y Bloom)",
+        "MP5",
+        "Golpe crítico (los efectos de sanación en el tiempo pueden hacer crítico en Forever)",
+        "Celeridad"
+      ],
+      "consumables": [
+        { "name": "Flask of Distilled Wisdom", "nameEs": "Frasco de sabiduría destilada", "type": "frasco", "note": "Solo un frasco activo a la vez." },
+        { "name": "Flask of Natural Swiftness", "nameEs": null, "type": "frasco", "note": "Frasco alternativo nuevo de Forever." },
+        { "name": "Greater Cleric's Elixir", "nameEs": null, "type": "elixir", "note": "Elixir de sanación listado por la guía." },
+        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "Regeneración de maná." },
+        { "name": "Elixir of the Sages", "nameEs": null, "type": "elixir", "note": "Elixir adicional listado por la guía." },
+        { "name": "Sage's Tea", "nameEs": null, "type": "comida", "note": "Única comida o bebida listada por la guía." },
+        { "name": "Major Mana Potion", "nameEs": "Poción de maná sublime", "type": "pocion", "note": "Las pociones comparten enfriamiento." },
+        { "name": "Major Rejuvenation Potion", "nameEs": null, "type": "pocion", "note": "Vida y maná." },
+        { "name": "Major Mender's Potion", "nameEs": null, "type": "pocion", "note": "Poción listada por la guía." },
+        { "name": "Living Action Potion", "nameEs": null, "type": "pocion", "note": "Poción de supervivencia." },
+        { "name": "Brilliant Wizard Oil", "nameEs": null, "type": "arma", "note": "Aceite para el arma." },
+        { "name": "Lesser Mana Oil", "nameEs": null, "type": "arma", "note": "Alternativa centrada en maná." }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/class-guides/restoration-druid/talents",
+        "https://www.method.gg/wow-forever/class-guides/restoration-druid/rotation-and-playstyle",
+        "https://www.method.gg/wow-forever/class-guides/restoration-druid/bis-gear-and-stats",
+        "https://www.method.gg/wow-forever/class-guides/restoration-druid/enchants-and-consumables",
+        "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+        "https://wow.gg/meta/forever?boss=3338&raid=3002"
+      ]
+    },
+    {
+      "slug": "feral-tanque",
+      "name": "Feral (Tanque)",
+      "nameEn": "Feral Tank (Bear)",
+      "role": "tank",
+      "raid": "meta",
+      "summary": "Tanque en forma de oso con mucha vida y armadura: acumula Lacerate, usa Primal Bite al salir de enfriamiento y gasta la ira sobrante en Maul. Barkskin es su única reducción de daño activa. En los registros de Hyjal Summit del 19 de diciembre es el tanque número 1 de 3, y las listas de niveles lo destacan como el más sólido contra daño constante y el mejor tanque secundario.",
+      "talents": {
+        "notes": "Method recomienda la Main Bear Spec, pensada para tanquear en banda y sobrevivir conservando casi todos los talentos de daño, útil para un solo objetivo, cambios de tanque, varios objetivos y peleas con mucho tiempo en gato. Existe una variante optimizada solo para daño a un objetivo que cambia Feral Instinct, Blood Frenzy y Primal Bite por más talentos de Balance; no se recomienda como build principal de tanque. La guía no publica el reparto exacto de puntos. Talentos legado sugeridos para nivel máximo: Reagent Economy, Gourmand y Permanence. El enlace es la calculadora general, no una build precargada.",
+        "key": [
+          { "name": "Lacerate", "nameEs": "Lacerar", "why": "Sangrado acumulable de mucha amenaza; ahora es un talento de Feral y tras el ajuste del 7 de diciembre hace 20 % de daño de arma por carga." },
+          { "name": "Primal Bite", "nameEs": null, "why": "Ataque de daño y amenaza altos que se usa cada vez que está disponible." },
+          { "name": "Thick Hide", "nameEs": "Pellejo grueso", "why": "Más armadura; mejorado respecto de Classic y de nuevo el 7 de diciembre." },
+          { "name": "Natural Reaction", "nameEs": null, "why": "Hasta 10 % de esquive desde el 7 de diciembre." },
+          { "name": "Feral Instinct", "nameEs": "Instinto feral", "why": "Aumenta 30 % el daño de Swipe para la amenaza en área." },
+          { "name": "Blood Frenzy", "nameEs": null, "why": "Parte de la build principal; pierde algo de valor porque la ira sobra contra jefes." },
+          { "name": "Heart of the Wild", "nameEs": "Corazón de lo Salvaje", "why": "Aguante en forma de oso; ahora se toma en el árbol de Restoration." },
+          { "name": "Leader of the Pack", "nameEs": "Líder de la manada", "why": "Aura de crítico para toda la banda; no se acumula con el aura de Moonkin." }
+        ],
+        "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/feral-tank-druid/talents"
+      },
+      "rotation": [
+        "Al iniciar: deja Maul en cola para amenaza inmediata, luego Faerie Fire y carga.",
+        "Renueva Lacerate si tiene 5 cargas y le quedan 3 s o menos.",
+        "Faerie Fire si el objetivo no tiene reducción de armadura menor.",
+        "Primal Bite cuando esté disponible.",
+        "Demoralizing Roar si falta la reducción de poder de ataque.",
+        "Lacerate como relleno.",
+        "Maul con más de 35 de ira.",
+        "Con 3 o más enemigos: Swipe como relleno en lugar de Lacerate.",
+        "Barkskin pronto y a menudo, salvo que haya que guardarlo para una mecánica concreta."
+      ],
+      "stats": [
+        "Pericia (tope blando 6,5 % contra esquives; tope duro 14 % contra paradas)",
+        "Golpe (tope de 8 %)",
+        "Golpe crítico",
+        "Celeridad",
+        "Esquive",
+        "Defensa (tope blando de 440 para no recibir críticos)",
+        "Aguante",
+        "Agilidad",
+        "Fuerza",
+        "Armadura (su peso bruto subestima su valor: se multiplica en forma de oso temible)"
+      ],
+      "consumables": [
+        { "name": "Flask of the Titans", "nameEs": "Frasco de los titanes", "type": "frasco", "note": "Frasco de vida." },
+        { "name": "Greater Stoneshield Potion", "nameEs": null, "type": "pocion", "note": "Primera en la lista de la guía por valor defensivo." },
+        { "name": "Elixir of the Phalanx", "nameEs": null, "type": "elixir", "note": "Elixir defensivo nuevo de Forever." },
+        { "name": "Elixir of the Mongoose", "nameEs": "Elixir de la mangosta", "type": "elixir", "note": "O Elixir of Cunning como alternativa." },
+        { "name": "Greater Arcane Elixir", "nameEs": "Elixir Arcano superior", "type": "elixir", "note": "Opción menor de amenaza." },
+        { "name": "Savory Turtle Stew", "nameEs": null, "type": "comida", "note": "Comida listada por la guía." },
+        { "name": "Dragonbreath Chili", "nameEs": null, "type": "comida", "note": "Alternativa orientada a daño." },
+        { "name": "Rumsey Rum Black Label", "nameEs": null, "type": "otro", "note": "Bebida de Aguante." },
+        { "name": "Lung Juice Cocktail", "nameEs": null, "type": "otro", "note": "Beneficio listado por la guía." },
+        { "name": "Dense Weightstone", "nameEs": null, "type": "arma", "note": "Piedra para el arma." },
+        { "name": "Juju Power", "nameEs": null, "type": "otro", "note": "Fuerza; Juju Might como opción de poder de ataque." },
+        { "name": "Gift of Arthas", "nameEs": null, "type": "otro", "note": "Beneficio listado por la guía." },
+        { "name": "Major Healthstone", "nameEs": null, "type": "otro", "note": "Pídela a un brujo; su sanación subió 25 % el 8 de diciembre." }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/class-guides/feral-tank-druid/talents",
+        "https://www.method.gg/wow-forever/class-guides/feral-tank-druid/rotation-and-playstyle",
+        "https://www.method.gg/wow-forever/class-guides/feral-tank-druid/bis-gear-and-stats",
+        "https://www.method.gg/wow-forever/class-guides/feral-tank-druid/enchants-and-consumables",
+        "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+        "https://wow.gg/meta/forever?boss=3338&raid=3002"
+      ]
+    },
+    {
+      "slug": "feral-dps",
+      "name": "Feral (Daño)",
+      "nameEn": "Feral DPS (Cat)",
+      "role": "melee",
+      "raid": "meta",
+      "summary": "Daño cuerpo a cuerpo en forma de gato: mantiene Rip y Rake, genera puntos de combo con Shred desde atrás y remata con Ferocious Bite. Aporta Leader of the Pack a toda la banda y puede pasar a oso si hace falta un tanque. En los registros de Hyjal Summit del 19 de diciembre es la séptima de 20 especializaciones de daño.",
+      "talents": {
+        "notes": "Method describe dos builds sin reparto exacto de puntos. Mono Cat (daño puro) se apoya en Shredding Attacks, Blood Frenzy y Predatory Discipline. La build híbrida gato/oso cambia Shredding Attacks, Blood Frenzy y Furor por Lacerate, Primal Bite, Feral Instinct y Thick Hide; en ella Rake y Claw generan los puntos de combo y Shred se reserva para Omen of Clarity. Ambas toman puntos fijos fuera de Feral: Genesis, Nature's Majesty y Nature's Reach (4 % de golpe) en Balance, y Heart of the Wild y Naturalist (10 % de daño) en Restoration. El enlace es la calculadora general, no una build precargada.",
+        "key": [
+          { "name": "Shredding Attacks", "nameEs": null, "why": "Convierte a Shred en el generador principal de puntos de combo." },
+          { "name": "Blood Frenzy", "nameEs": null, "why": "Los críticos otorgan el doble de puntos de combo." },
+          { "name": "Predatory Discipline", "nameEs": null, "why": "Ferocious Bite conserva el daño extra por energía sobrante sin gastarla." },
+          { "name": "Shifting Power", "nameEs": null, "why": "Convierte maná en energía; reemplaza al antiguo cambio de forma con Furor." },
+          { "name": "Leader of the Pack", "nameEs": "Líder de la manada", "why": "Aura de crítico para toda la banda." },
+          { "name": "Naturalist", "nameEs": "Naturalista", "why": "10 % más de daño." },
+          { "name": "Nature's Reach", "nameEs": null, "why": "4 % de golpe." },
+          { "name": "Heart of the Wild", "nameEs": "Corazón de lo Salvaje", "why": "10 % de Fuerza en forma de gato (antes 20 %)." },
+          { "name": "Genesis", "nameEs": "Génesis", "why": "Más daño periódico para los sangrados." },
+          { "name": "Rend and Tear", "nameEs": null, "why": "Bonificación de daño de 3/6/9/12/15 % ligada a los sangrados." }
+        ],
+        "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/feral-dps-druid/talents"
+      },
+      "rotation": [
+        "Mantén Faerie Fire en el objetivo.",
+        "Ferocious Bite con 4-5 puntos de combo si a Rip le quedan al menos 3 s y tienes la energía necesaria.",
+        "Shifting Power cada vez que esté disponible, siempre que no te pases de energía (úsalo con 55 o menos).",
+        "Shred cuando salte Omen of Clarity.",
+        "Mantén Rip, idealmente con 5 puntos de combo.",
+        "Mantén Rake sin sobrescribir uno que siga activo.",
+        "Gasta la energía sobrante en Shred; usa Claw si no puedes ponerte detrás del objetivo.",
+        "Con varios enemigos: reparte Rake y mantén Rip en los objetivos prioritarios."
+      ],
+      "stats": [
+        "DPS del arma (el daño en forma de gato escala con el arma en Forever)",
+        "Fuerza",
+        "Agilidad",
+        "Golpe (tope de 8 %)",
+        "Pericia (tope de 6,5 %)",
+        "Celeridad",
+        "Espíritu",
+        "Intelecto",
+        "Aguante"
+      ],
+      "consumables": [
+        { "name": "Flask of Natural Aggression", "nameEs": null, "type": "frasco", "note": "Frasco ofensivo nuevo de Forever." },
+        { "name": "Flask of Natural Precision", "nameEs": null, "type": "frasco", "note": "Alternativa nueva de Forever." },
+        { "name": "Flask of the Titans", "nameEs": "Frasco de los titanes", "type": "frasco", "note": "Opción defensiva." },
+        { "name": "Elixir of the Mongoose", "nameEs": "Elixir de la mangosta", "type": "elixir", "note": "Agilidad; Elixir of Cunning como alternativa." },
+        { "name": "Elixir of the Grizzly", "nameEs": null, "type": "elixir", "note": "Fuerza; también figuran Elixir of Ferocity y Elixir of Greater Strength." },
+        { "name": "Juju Might", "nameEs": null, "type": "otro", "note": "Poder de ataque; alternativas: Winterfall Firewater o Distilled Firewater." },
+        { "name": "Steaming Stag Steak", "nameEs": null, "type": "comida", "note": "También figuran Swiftstrike Steak, Poached Sunscale Salmon y Dragonbreath Chili." },
+        { "name": "Dense Sharpening Stone", "nameEs": null, "type": "arma", "note": "O Dense Weightstone según el arma." },
+        { "name": "Mighty Rage Potion", "nameEs": null, "type": "pocion", "note": "También figura Major Frenzy Potion." },
+        { "name": "Major Mana Potion", "nameEs": "Poción de maná sublime", "type": "pocion", "note": "Maná para sostener Shifting Power." },
+        { "name": "Thistle Tea", "nameEs": null, "type": "otro", "note": "Recupera energía." },
+        { "name": "Demonic Rune", "nameEs": "Runa demoníaca", "type": "otro", "note": "Maná; Dark Rune es equivalente." },
+        { "name": "Manual Crowd Pummeler", "nameEs": null, "type": "otro", "note": "Arma con efecto de uso listada por la guía entre los objetos de ingeniería." }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/class-guides/feral-dps-druid/talents",
+        "https://www.method.gg/wow-forever/class-guides/feral-dps-druid/rotation-and-playstyle",
+        "https://www.method.gg/wow-forever/class-guides/feral-dps-druid/bis-gear-and-stats",
+        "https://www.method.gg/wow-forever/class-guides/feral-dps-druid/enchants-and-consumables",
+        "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+        "https://wow.gg/meta/forever?boss=3338&raid=3002"
+      ]
+    },
+    {
+      "slug": "equilibrio",
+      "name": "Equilibrio",
+      "nameEn": "Balance",
+      "role": "ranged",
+      "raid": "nicho",
+      "summary": "Lanzador a distancia en forma de Moonkin: mantiene Moonfire e Insect Swarm, lanza Starfire cuando Eclipse está activo y rellena con Wrath. Rinde bien repartiendo daño entre dos o tres objetivos, pero es casi estático y sufre cuando hay que moverse. En los registros de Hyjal Summit del 19 de diciembre ocupa el puesto 15 de 20.",
+      "talents": {
+        "notes": "Method presenta una build base que toma todos los talentos que aumentan el daño y deja 7 puntos flexibles, sin publicar el reparto exacto. Con esos puntos se elige entre Nature's Focus (por defecto), Heart of the Wild (10 % de Intelecto), Dreamstate, Subtlety, Improved Starfire u Overgrowth; para peleas concretas se pueden mover 2 puntos de Genesis a Overgrowth. La guía es del 30 de noviembre, posterior al rediseño de Balance del 25 de noviembre. El enlace es la calculadora general, no una build precargada.",
+        "key": [
+          { "name": "Eclipse", "nameEs": "Eclipse", "why": "Marca cuándo lanzar Starfire; además aumenta el crítico de Wrath 7/13/20 %." },
+          { "name": "Moonkin Form", "nameEs": null, "why": "Aumenta 10 % el daño Arcano y de Naturaleza; su aura de crítico no se acumula con Leader of the Pack." },
+          { "name": "Starlight Wrath", "nameEs": null, "why": "Antes Improved Wrath; reduce hasta 0,5 s el lanzamiento de Starfire." },
+          { "name": "Genesis", "nameEs": "Génesis", "why": "Hasta 10 % más de daño periódico para Moonfire e Insect Swarm." },
+          { "name": "Dreamstate", "nameEs": null, "why": "Al usar Innervate sobre otro jugador recibes hasta el 100 % de su beneficio." },
+          { "name": "Nature's Focus", "nameEs": null, "why": "Opción por defecto para los puntos flexibles." },
+          { "name": "Heart of the Wild", "nameEs": "Corazón de lo Salvaje", "why": "10 % de Intelecto, cerca de 0,5 % de daño según la guía." },
+          { "name": "Subtlety", "nameEs": "Sutileza", "why": "Reducción de amenaza; probablemente innecesaria con los números actuales." }
+        ],
+        "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/balance-druid/talents"
+      },
+      "rotation": [
+        "Antes del pull: dos Wrath empezando 3 s antes.",
+        "Moonfire si el objetivo no lo tiene.",
+        "Insect Swarm si el objetivo no lo tiene.",
+        "Starfire mientras Eclipse esté activo.",
+        "Wrath como relleno.",
+        "2-3 objetivos: mantén Moonfire e Insect Swarm en todos y lanza al prioritario.",
+        "4-5 objetivos: efectos periódicos en todos y luego Hurricane; con 6 o más, solo Hurricane."
+      ],
+      "stats": [
+        "Spell Pierce (solo rinde a partir de 6 puntos y ocupa mucho presupuesto de objeto)",
+        "Golpe con hechizos (Hit) hasta 17 %",
+        "Celeridad (la guía indica que todavía no aparece en el equipo)",
+        "Daño con hechizos",
+        "Golpe crítico",
+        "Daño Arcano",
+        "Daño de Naturaleza",
+        "Intelecto",
+        "MP5",
+        "Espíritu"
+      ],
+      "consumables": [
+        { "name": "Flask of Supreme Power", "nameEs": "Frasco de poder supremo", "type": "frasco", "note": "Frasco recomendado." },
+        { "name": "Greater Arcane Elixir", "nameEs": "Elixir Arcano superior", "type": "elixir", "note": "Daño con hechizos." },
+        { "name": "Elixir of Nature Power", "nameEs": null, "type": "elixir", "note": "Daño de Naturaleza." },
+        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "Regeneración de maná." },
+        { "name": "Elixir of Sages", "nameEs": null, "type": "elixir", "note": "También figuran Elixir of the Owl y Elixir of the Whale." },
+        { "name": "Baked Salmon", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
+        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción de daño." },
+        { "name": "Major Mana Potion", "nameEs": "Poción de maná sublime", "type": "pocion", "note": "Poción de maná." },
+        { "name": "Potion of Elemental Purging", "nameEs": null, "type": "pocion", "note": "Poción ofensiva listada por la guía junto con Dragonfire Potion, Caustic Smog Potion y Potion of Venomous Blood." },
+        { "name": "Living Action Potion", "nameEs": null, "type": "pocion", "note": "Supervivencia; también figuran pociones de protección por escuela." },
+        { "name": "Brilliant Wizard Oil", "nameEs": null, "type": "arma", "note": "Aceite para el arma." },
+        { "name": "Demonic Rune", "nameEs": "Runa demoníaca", "type": "otro", "note": "Maná; Dark Rune es equivalente." },
+        { "name": "Goblin Sapper Charge", "nameEs": null, "type": "otro", "note": "Explosivo de ingeniería para daño en área." }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/class-guides/balance-druid/talents",
+        "https://www.method.gg/wow-forever/class-guides/balance-druid/rotation-and-playstyle",
+        "https://www.method.gg/wow-forever/class-guides/balance-druid/bis-gear-and-stats",
+        "https://www.method.gg/wow-forever/class-guides/balance-druid/enchants-and-consumables",
+        "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+        "https://wow.gg/meta/forever?boss=3338&raid=3002"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-07",
+      "title": "Ajuste de clases 4-7 dic",
+      "items": [
+        "Natural Reaction: bonificación de esquive a 2/4/6/8/10 % (antes 1/2/3/4/5 %).",
+        "Thick Hide: armadura a 1/2/3 por nivel (antes 0,66/1,33/2).",
+        "Lacerate: daño de arma por carga a 20 % (antes 10 %).",
+        "Maul: multiplicador de amenaza a 1,2 (antes 1,75).",
+        "Lacerate: multiplicador de amenaza del daño de arma a 1,5 (antes 3,33) y del daño periódico a 2,3 (antes 3,33).",
+        "Primal Bite: multiplicador de amenaza a 2,1 (antes 3).",
+        "Whitemane's Chapeau ahora reduce correctamente el tiempo de lanzamiento de Revive."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Hotfix 1 dic",
+      "items": [
+        "Demoralizing Roar ahora marca correctamente a los objetivos como del druida al lanzarlo.",
+        "Feral Charge (gato) ya no rompe Prowl cuando falla por falta de camino o de línea de visión."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Hotfix 25 nov (rediseño de Balance)",
+      "items": [
+        "Improved Wrath pasa a llamarse Starlight Wrath y reduce el lanzamiento de Starfire 0,1/0,2/0,3/0,4/0,5 s.",
+        "Improved Moonfire pasa a llamarse Moon and Stars: Starfire tiene 50/100 % de probabilidad de no perder tiempo de lanzamiento al recibir daño.",
+        "Improved Starfire baja a 2 puntos (antes 5) con 8/15 % de probabilidad; a quienes tenían 3 o más puntos se les reiniciaron los talentos.",
+        "Eclipse aumenta el crítico de Wrath 7/13/20 %.",
+        "Moonfury fue eliminado y reemplazado por Dreamstate, que otorga 20/40/60/80/100 % del beneficio de Innervate al usarlo sobre otros.",
+        "Moonkin Form ahora aumenta 10 % el daño Arcano y de Naturaleza.",
+        "Genesis ahora aumenta el daño de Hurricane y la sanación de Tranquility.",
+        "Hurricane ahora asesta correctamente su último golpe.",
+        "Talento legado The Quick and the Dead: Moonkin Form y Travel Form pasan a ser gratuitas."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Hotfix 23 nov",
+      "items": [
+        "El bono de 4 piezas del conjunto Feralheart ahora otorga 4 de energía por segundo durante 5 s."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Hotfix 16 nov",
+      "items": [
+        "Los rangos de Wild Growth ahora entran correctamente en enfriamiento.",
+        "Genesis ahora aumenta el daño de sangrado de Pounce."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "Hotfix 13 nov",
+      "items": [
+        "Wild Growth ya no puede lanzarse en movimiento.",
+        "Wild Growth: coeficiente de sanación con hechizos aumentado a 6,6 % (antes 3,3 %)."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "Hotfix 11 nov",
+      "items": [
+        "Feral: Rend and Tear ahora funciona con el sangrado de Pounce."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "Hotfix 10 nov",
+      "items": [
+        "Omen of Clarity ahora se activa correctamente tras cambiar de especialización.",
+        "Restoration: Nature's Swiftness ahora también vuelve instantáneo a Wild Growth."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "Hotfix 9 nov",
+      "items": [
+        "Feral Charge (gato) ahora pone al druida en combate de inmediato.",
+        "Natural Instinct ahora se aplica correctamente a Lacerate y Pounce.",
+        "El aturdimiento de Pounce ahora aparece entre los perjuicios del enemigo.",
+        "El gestor de enfriamientos ya no muestra Berserk y muestra Lacerate cuando se aprende.",
+        "Idol of Ferocity ya no menciona a Mangle entre las habilidades que abarata."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-06",
+      "title": "Hotfix 6 nov",
+      "items": [
+        "Bloom ahora sana correctamente al objetivo.",
+        "Se corrigieron las descripciones de Bear Form, Ravage y Swiftmend sin cambios de funcionamiento.",
+        "Se corrigió que los druidas elfos de la noche con Shadowmeld pudieran usar Ravage y Pounce."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-05",
+      "title": "Hotfix 5 nov",
+      "items": [
+        "Lotheluum Starbreeze, en Zephras, ahora ofrece entrenamiento a los druidas."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Cambios de clase previos al lanzamiento",
+      "items": [
+        "Lacerate pasa a ser un talento de Feral de 1 punto (fila 4), gana dos rangos y ya no lo aprenden todos los druidas.",
+        "Bear Form y Dire Bear Form: bonificación de amenaza de 50 % a 115 %.",
+        "Nueva pasiva Poised (nivel 32): reduce en 10 el costo de energía de tu siguiente habilidad de energía.",
+        "Daño de arma: Shred de 155 % a 200 %, Claw de 110 % a 140 % y Ravage de 350 % a 435 %.",
+        "Ferocious Bite recibe un rango 1 nuevo a nivel 24 y alrededor de 25 % más de daño base y escalado; Rip, Rake y Pounce también suben cerca de 25 %.",
+        "Starfire: daño base aumentado alrededor de 40 %.",
+        "Genesis: bonificación periódica de 1/2/3/4/5 % a 2/4/6/8/10 %.",
+        "Las auras de crítico de Moonkin Form y Leader of the Pack vuelven a aplicarse a todo tipo de crítico y son excluyentes entre sí.",
+        "Heart of the Wild pasa al árbol de Restoration e intercambia lugar con Furor, que pasa a Feral.",
+        "Nuevo talento Predatory Discipline (reemplaza a Shifting Power en la fila 4): Ferocious Bite ya no gasta la energía sobrante pero conserva el daño extra.",
+        "Rend and Tear: bonificación de daño de 2/4/6/8/10 % a 3/6/9/12/15 %.",
+        "Berserk fue eliminado.",
+        "Primal Bite y Shifting Power pasan a ser talentos de 1 punto en la fila 7.",
+        "Naturalist: bonificación de daño de 1/2/3/4/5 % a 2/4/6/8/10 % y reduce hasta 0,5 s el lanzamiento de Wild Growth.",
+        "Gift of the Earthmother fue eliminado; nuevo talento Bloom: al expirar Rejuvenation o Regrowth sana por el 100 % de tu Espíritu (50 % si se disipa).",
+        "Swiftmend ahora requiere que el Rejuvenation o Regrowth del objetivo sea tuyo.",
+        "Wild Growth: tiempo de lanzamiento base de 3 s."
+      ],
+      "sourceUrl": "https://www.warcrafttavern.com/forever/news/wow-forever-pre-launch-class-changes-bug-fixes/"
+    }
+  ],
+  "sources": [
+    "https://worldofwarcraft.blizzard.com/en-us/news/24315281/",
+    "https://www.warcrafttavern.com/forever/news/wow-forever-pre-launch-class-changes-bug-fixes/",
+    "https://warcrafttavern.com/forever/news/hunter-nerfs-rogue-buffs-wow-forever-class-tuning-for-december-4-7",
+    "https://www.wowhead.com/forever/news/massive-talent-tree-changes-to-druids-and-paladins-class-tuning-for-wow-forever-383670",
+    "https://www.wowhead.com/forever/news/druid-and-hunter-class-deep-dives-in-world-of-warcraft-forever-383190",
+    "https://www.wowhead.com/forever/news/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december-384134",
+    "https://www.wowhead.com/blue-tracker/topic/eu/class-tuning-incoming-december-4-7-648194",
+    "https://warcraft.wiki.gg/wiki/Druid_abilities_(Forever)",
+    "https://timesaver.gg/guides/wow-forever/tier-list/raid",
+    "https://wow.gg/meta/forever?boss=3338&raid=3002"
+  ]
+}

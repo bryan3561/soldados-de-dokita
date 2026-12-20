@@ -1,0 +1,658 @@
+{
+  "slug": "picaro",
+  "specs": [
+    {
+      "name": "Asesinato",
+      "nameEn": "Assassination",
+      "role": "melee",
+      "preRaid": [
+        {
+          "slot": "Cabeza",
+          "item": "Shadowcraft Cap",
+          "source": "Scholomance – Darkmaster Gandling"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Mark of Fordring",
+          "source": "Misión: In Dreams (Western Plaguelands)"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Truestrike Shoulders",
+          "source": "Upper Blackrock Spire – Pyroguard Emberseer"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Cape of the Black Baron",
+          "source": "Stratholme – Baron Rivendare"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Shadowcraft Tunic",
+          "source": "Upper Blackrock Spire – General Drakkisath"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Bracers of the Eclipse",
+          "source": "Dire Maul – Prince Tortheldrin (Oeste)"
+        },
+        {
+          "slot": "Manos",
+          "item": "Shadowcraft Gloves",
+          "source": "Lower Blackrock Spire – Shadow Hunter Vosh'gajin"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Assassin's Waistguard",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 100 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Shadowcraft Pants",
+          "source": "Stratholme – Baron Rivendare"
+        },
+        {
+          "slot": "Pies",
+          "item": "Shadowcraft Boots",
+          "source": "Scholomance – Rattlegore"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Blackstone Ring",
+          "source": "Maraudon – Princess Theradras"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Cutthroat's Signet",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 75 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Blackhand's Breadth",
+          "source": "Misión: For The Horde! (Upper Blackrock Spire)"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Heart of Wyrmthalak",
+          "source": "Lower Blackrock Spire – Overlord Wyrmthalak"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Pip's Skinner",
+          "source": "Upper Blackrock Spire – The Beast"
+        },
+        {
+          "slot": "Mano secundaria",
+          "item": "Bonescraper",
+          "source": "Stratholme – Baron Rivendare"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Satyr's Bow",
+          "source": "Dire Maul – Zevrim Thornhoof (Este)"
+        }
+      ],
+      "raid": [
+        {
+          "slot": "Cabeza",
+          "item": "Darkmantle Cap",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar (Saving the Best for Last)"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Mark of Fordring",
+          "source": "Misión: In Dreams (Western Plaguelands)"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Stormshroud Shoulders",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Howler's Furs",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Stormshroud Armor",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Darkmantle Bracers",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar (An Earnest Proposition)"
+        },
+        {
+          "slot": "Manos",
+          "item": "Stormshroud Gloves",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Assassin's Waistguard",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Darkmantle Pants",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar (Anthion's Parting Words)"
+        },
+        {
+          "slot": "Pies",
+          "item": "Darkmantle Footpads",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar (Anthion's Parting Words)"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Don Julio's Band",
+          "source": "Reputación – Exaltado con Frostwolf Clan (Alterac Valley)"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Cutthroat's Signet",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Hand of Justice",
+          "source": "Blackrock Depths – Emperor Dagran Thaurissan"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Heart of Wyrmthalak",
+          "source": "Lower Blackrock Spire – Overlord Wyrmthalak"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Felstriker",
+          "source": "Upper Blackrock Spire – Warchief Rend Blackhand"
+        },
+        {
+          "slot": "Mano secundaria",
+          "item": "Distracting Dagger",
+          "source": "Dire Maul – Prince Tortheldrin"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Satyr's Bow",
+          "source": "Dire Maul – Zevrim Thornhoof"
+        }
+      ],
+      "enchants": [
+        {
+          "slot": "Arma principal y Mano secundaria",
+          "enchant": "Enchant Weapon – Crusader o Enchant Weapon – Agility"
+        },
+        {
+          "slot": "Cabeza y Piernas",
+          "enchant": "Lesser Arcanum of Voracity (Agility) o Arcanum of Rapidity"
+        },
+        {
+          "slot": "Cuello",
+          "enchant": "Enchant Necklace – Agility"
+        },
+        {
+          "slot": "Espalda",
+          "enchant": "Enchant Cloak – Agility"
+        },
+        {
+          "slot": "Pecho",
+          "enchant": "Enchant Chest – Greater Stats"
+        },
+        {
+          "slot": "Muñecas",
+          "enchant": "Enchant Bracer – Superior Agility"
+        },
+        {
+          "slot": "Manos",
+          "enchant": "Enchant Gloves – Greater Agility"
+        },
+        {
+          "slot": "Pies",
+          "enchant": "Enchant Boots – Speed o Greater Agility"
+        }
+      ],
+      "notes": "La lista de fase 1 publicada por la fuente todavía no incluye botín de banda para esta spec: repite piezas de mazmorra, fabricadas y de reputación. Conviene revisarla cuando se clasifique el botín de las bandas. La lista pre-raid es el set de mazmorras y misiones de la fuente (dagas).",
+      "sourceUrl": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-assassination-rogue-bis-gear/"
+    },
+    {
+      "name": "Combate",
+      "nameEn": "Combat",
+      "role": "melee",
+      "preRaid": [
+        {
+          "slot": "Cabeza",
+          "item": "Darkmantle Cap",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar (Saving the Best for Last)"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Mark of Fordring",
+          "source": "Misión: In Dreams (Western Plaguelands)"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Darkmantle Spaulders",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar (Anthion's Parting Words)"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Howler's Furs",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 75 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Dawn Armor",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Darkmantle Bracers",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar (An Earnest Proposition)"
+        },
+        {
+          "slot": "Manos",
+          "item": "Devilsaur Gauntlets",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Assassin's Waistguard",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 100 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Devilsaur Leggings",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Pies",
+          "item": "Darkmantle Footpads",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar (Anthion's Parting Words)"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Don Julio's Band",
+          "source": "Reputación – Exaltado con Frostwolf Clan (Alterac Valley)"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Cutthroat's Signet",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 75 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Blackhand's Breadth",
+          "source": "Misión: For The Horde! (Upper Blackrock Spire)"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Heart of Wyrmthalak",
+          "source": "Lower Blackrock Spire – Overlord Wyrmthalak"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Teebu's Blazing Longsword",
+          "source": "Botín del mundo (BoE) / Casa de subastas"
+        },
+        {
+          "slot": "Mano secundaria",
+          "item": "Flurry Axe",
+          "source": "Botín del mundo (BoE) / Casa de subastas"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Satyr's Bow",
+          "source": "Dire Maul – Zevrim Thornhoof (Este)"
+        }
+      ],
+      "raid": [
+        {
+          "slot": "Cabeza",
+          "item": "Thaloruun, Crown of the Wild King",
+          "source": "Hyjal Summit – The Wild King"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Locket of Forbidden Love",
+          "source": "Barrow Deeps – Darlissa"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Grimstitch Spaulders",
+          "source": "Hyjal Summit – Kathris"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Eskhandar's Pelt",
+          "source": "Barrow Deeps – Chillhowl"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Grimstitch Chestpiece",
+          "source": "Hyjal Summit – Valdrus Blackthorne"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Nightwarden Bindings",
+          "source": "Barrow Deeps – Sonya Darkhallow"
+        },
+        {
+          "slot": "Manos",
+          "item": "Grimstitch Gloves",
+          "source": "Barrow Deeps – Ravus"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Moonsplitter Cord",
+          "source": "Hyjal Summit – Anara Chillwind"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Grimstitch Pants",
+          "source": "Barrow Deeps – Sonya Darkhallow"
+        },
+        {
+          "slot": "Pies",
+          "item": "Grimstitch Boots",
+          "source": "Hyjal Summit – Tracker Stillwind"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Loop of Lingering Echoes",
+          "source": "Hyjal Summit – Gharalis the Abyssal"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Band of Fallen Ambition",
+          "source": "Hyjal Summit – Valdrus Blackthorne"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Heart of Wyrmthalak",
+          "source": "Lower Blackrock Spire – Overlord Wyrmthalak (mazmorra)"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Darkmoon Card: Maelstrom",
+          "source": "Darkmoon Faire – mazo Elementals"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Deathbringer",
+          "source": "Onyxia's Lair – Onyxia"
+        },
+        {
+          "slot": "Mano secundaria",
+          "item": "Rumination",
+          "source": "Hyjal Summit – Vaelorian"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Crystalstring Hornbow",
+          "source": "Barrow Deeps – Chillhowl"
+        }
+      ],
+      "enchants": [
+        {
+          "slot": "Cabeza y Piernas",
+          "enchant": "Lesser Arcanum of Voracity (Agility)"
+        },
+        {
+          "slot": "Cuello",
+          "enchant": "Enchant Necklace – Agility"
+        },
+        {
+          "slot": "Espalda",
+          "enchant": "Enchant Cloak – Agility"
+        },
+        {
+          "slot": "Pecho",
+          "enchant": "Enchant Chest – Greater Stats"
+        },
+        {
+          "slot": "Muñecas",
+          "enchant": "Enchant Bracer – Superior Agility"
+        },
+        {
+          "slot": "Manos",
+          "enchant": "Enchant Gloves – Superior Agility"
+        },
+        {
+          "slot": "Pies",
+          "enchant": "Enchant Boots – Minor Speed"
+        },
+        {
+          "slot": "Arma principal",
+          "enchant": "Enchant Weapon – Crusader"
+        },
+        {
+          "slot": "Mano secundaria",
+          "enchant": "Enchant Weapon – Crusader o Agility"
+        }
+      ],
+      "notes": "Es la spec de pícaro con lista de banda completa en la fuente (tier Grimstitch). La fuente atribuye Thaloruun a Valdrus Blackthorne en esta guía y a The Wild King en las demás; se usa esta última. La banda de Gharalis the Abyssal se tomó de la guía de druida Feral de la misma web.",
+      "sourceUrl": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-combat-rogue-bis-gear/"
+    },
+    {
+      "name": "Sutileza",
+      "nameEn": "Subtlety",
+      "role": "melee",
+      "preRaid": [
+        {
+          "slot": "Cabeza",
+          "item": "Darkmantle Cap",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar (Saving the Best for Last)"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Mark of Fordring",
+          "source": "Misión: In Dreams (Western Plaguelands)"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Darkmantle Spaulders",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar (Anthion's Parting Words)"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Howler's Furs",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 75 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Dawn Armor",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Darkmantle Bracers",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar (An Earnest Proposition)"
+        },
+        {
+          "slot": "Manos",
+          "item": "Devilsaur Gauntlets",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Assassin's Waistguard",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 100 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Devilsaur Leggings",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Pies",
+          "item": "Darkmantle Footpads",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar (Anthion's Parting Words)"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Don Julio's Band",
+          "source": "Reputación – Exaltado con Frostwolf Clan (Alterac Valley)"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Cutthroat's Signet",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 75 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Highborne Research Tablet",
+          "source": "Misión: Your Final Reward (Azshara) – la fuente la marca como solo Alianza"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Heart of Wyrmthalak",
+          "source": "Lower Blackrock Spire – Overlord Wyrmthalak"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Felstriker",
+          "source": "Upper Blackrock Spire – Warchief Rend Blackhand"
+        },
+        {
+          "slot": "Mano secundaria",
+          "item": "Distracting Dagger",
+          "source": "Dire Maul – Prince Tortheldrin (Oeste)"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Precisely Calibrated Boomstick",
+          "source": "Botín del mundo (BoE) / Casa de subastas"
+        }
+      ],
+      "raid": [
+        {
+          "slot": "Cabeza",
+          "item": "Darkmantle Cap",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar (Saving the Best for Last)"
+        },
+        {
+          "slot": "Cuello",
+          "item": "Mark of Fordring",
+          "source": "Misión: In Dreams (Western Plaguelands)"
+        },
+        {
+          "slot": "Hombros",
+          "item": "Darkmantle Spaulders",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar (Anthion's Parting Words)"
+        },
+        {
+          "slot": "Espalda",
+          "item": "Howler's Furs",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 75 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Pecho",
+          "item": "Dawn Armor",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Muñecas",
+          "item": "Darkmantle Bracers",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar (An Earnest Proposition)"
+        },
+        {
+          "slot": "Manos",
+          "item": "Devilsaur Gauntlets",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Cintura",
+          "item": "Assassin's Waistguard",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 100 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Piernas",
+          "item": "Devilsaur Leggings",
+          "source": "Fabricado – Peletería"
+        },
+        {
+          "slot": "Pies",
+          "item": "Darkmantle Footpads",
+          "source": "Cadena de misiones del set de mazmorra 2 (Tier 0.5) – Mokvar, Orgrimmar (Anthion's Parting Words)"
+        },
+        {
+          "slot": "Anillo 1",
+          "item": "Don Julio's Band",
+          "source": "Reputación – Exaltado con Frostwolf Clan (Alterac Valley)"
+        },
+        {
+          "slot": "Anillo 2",
+          "item": "Cutthroat's Signet",
+          "source": "Vendedor Pix Xizzix (Booty Bay) – 75 Tarnished Undermine Reals"
+        },
+        {
+          "slot": "Abalorio 1",
+          "item": "Highborne Research Tablet",
+          "source": "Misión: Your Final Reward (Azshara) – la fuente la marca como solo Alianza"
+        },
+        {
+          "slot": "Abalorio 2",
+          "item": "Heart of Wyrmthalak",
+          "source": "Lower Blackrock Spire – Overlord Wyrmthalak"
+        },
+        {
+          "slot": "Arma principal",
+          "item": "Felstriker",
+          "source": "Upper Blackrock Spire – Warchief Rend Blackhand"
+        },
+        {
+          "slot": "Mano secundaria",
+          "item": "Distracting Dagger",
+          "source": "Dire Maul – Prince Tortheldrin (Oeste)"
+        },
+        {
+          "slot": "A distancia/Reliquia",
+          "item": "Precisely Calibrated Boomstick",
+          "source": "Botín del mundo (BoE) / Casa de subastas"
+        }
+      ],
+      "enchants": [
+        {
+          "slot": "Arma principal",
+          "enchant": "Enchant Weapon – Crusader"
+        },
+        {
+          "slot": "Mano secundaria",
+          "enchant": "Enchant Weapon – Agility"
+        },
+        {
+          "slot": "Cabeza y Piernas",
+          "enchant": "Lesser Arcanum of Voracity"
+        },
+        {
+          "slot": "Cuello",
+          "enchant": "Enchant Necklace – Agility"
+        },
+        {
+          "slot": "Espalda",
+          "enchant": "Enchant Cloak – Agility"
+        },
+        {
+          "slot": "Pecho",
+          "enchant": "Enchant Chest – Greater Stats"
+        },
+        {
+          "slot": "Muñecas",
+          "enchant": "Enchant Bracer – Superior Agility"
+        },
+        {
+          "slot": "Manos",
+          "enchant": "Enchant Gloves – Greater Agility"
+        },
+        {
+          "slot": "Pies",
+          "enchant": "Enchant Boots – Speed"
+        }
+      ],
+      "notes": "La lista de fase 1 publicada por la fuente todavía no incluye botín de banda para esta spec: repite piezas de mazmorra, fabricadas y de reputación. Conviene revisarla cuando se clasifique el botín de las bandas. Por eso la lista de banda coincide con la pre-raid. Ojo: el abalorio Highborne Research Tablet figura como solo Alianza; en Horda usa Blackhand's Breadth como en la lista de Combat.",
+      "sourceUrl": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-subtlety-rogue-bis-gear/"
+    }
+  ]
+}

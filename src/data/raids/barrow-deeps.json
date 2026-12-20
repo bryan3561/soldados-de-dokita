@@ -1,0 +1,1071 @@
+{
+  "slug": "barrow-deeps",
+  "name": "Barrow Deeps",
+  "nameEs": "Cavernas del Túmulo",
+  "size": 10,
+  "location": "Bajo Mount Hyjal (Monte Hyjal). Tres entradas: Mount Hyjal (colinas del centro-este, aprox. 70, 62), Winterspring (Ruins of Kel'Theril, aprox. 51, 47) y un portal dentro de la mazmorra Blackmaw Hold, detrás del jefe final Varrox Bleakhoof",
+  "release": "2026-12-09",
+  "lockout": "semanal (NA/LatAm: martes 7:00 a. m. PST; Europa: miércoles 5:00 a. m. CET)",
+  "attunement": "No requiere cadena de armonización para entrar. Sin embargo, los últimos jefes están tras una puerta que se abre con el Brooch of the Wardens, que se arma con fragmentos que sueltan los cinco primeros jefes e implica reputación con The Watchers. El nivel exacto de reputación no está confirmado; reportes de terceros indican que un solo broche abre la puerta para toda la banda.",
+  "summary": "Banda nueva para 10 jugadores ambientada en la prisión que retuvo a Illidan durante diez mil años. Blizzard cuenta ocho jefes oficiales; además existe Umbrinoth, un noveno jefe oculto y opcional que no entra en el conteo ni en el desafío de Legacy \"Conqueror of the Deeps\". Los cinco primeros jefes entregan los fragmentos del broche que abre la puerta hacia el tramo final. Varias peleas son carreras de daño donde el espacio útil de la sala se va reduciendo.",
+  "prep": [
+    "Composición recomendada: 2 tanques, 2-3 sanadores y 5-6 DPS, con variedad de clases para cubrir bufos, disipaciones y utilidad.",
+    "Juntar los fragmentos de los cinco primeros jefes para armar el Brooch of the Wardens y avanzar a la segunda mitad.",
+    "Llevar suficientes disipaciones de veneno (Khalith) y ralentizaciones a distancia con disponibilidad permanente, como Frostbolt o Concussive Shot.",
+    "La resistencia a la escarcha ayuda en Well of Sorrow (Merciless Flood y Hydraulic Press); las guías no dan una cifra objetivo.",
+    "Evitar composiciones demasiado cargadas de cuerpo a cuerpo: Chillhowl y otras peleas castigan estar cerca del jefe.",
+    "Traer daño explosivo para tótems (Elder Tangleclaw); los tótems son inmunes a perjuicios, lo que penaliza a especializaciones de daño en el tiempo.",
+    "Para Umbrinoth (opcional), las guías sugieren pociones de protección contra el fuego y alguien capaz de disipar Mark of Doom.",
+    "Los world buffs se eliminan al entrar a la banda."
+  ],
+  "bosses": [
+    {
+      "slug": "chillhowl",
+      "name": "Chillhowl",
+      "nameEs": null,
+      "order": 1,
+      "summary": "Bestia de escarcha sin esbirros y primer jefe al entrar por Winterspring. Es una carrera contra el frío: hay que matarlo antes de que las acumulaciones de Bitter Cold y las zonas del suelo vuelvan la sala inmanejable.",
+      "abilities": [
+        {
+          "name": "Bitter Cold",
+          "nameEs": null,
+          "what": "Perjuicio acumulable en los tanques que aumenta el daño de Rime Slam. No caduca, así que crece mientras dure la pelea; obliga a alternar tanques."
+        },
+        {
+          "name": "Rime Slam",
+          "nameEs": null,
+          "what": "Golpe fuerte al objetivo actual, potenciado por Bitter Cold. Guardar defensivos cuando las acumulaciones sean altas."
+        },
+        {
+          "name": "Snowy Boulder",
+          "nameEs": null,
+          "what": "Lanza una roca a un jugador al azar; daña y empuja a todos en 5 yardas. Se evita saliendo de la zona de impacto. (El nombre oficial de la habilidad no está confirmado.)"
+        },
+        {
+          "name": "Stalagmite Upheaval",
+          "nameEs": null,
+          "what": "Dos estalagmitas sobre jugadores al azar que golpean en 5 yardas. No se puede esquivar: mantenerse separados y curar."
+        },
+        {
+          "name": "Frigid Squall",
+          "nameEs": null,
+          "what": "Durante 10 segundos atrae a todos los que estén a menos de 35 yardas mientras una ventisca los daña. Correr en dirección contraria: la velocidad de movimiento supera ligeramente al tirón."
+        },
+        {
+          "name": "Furious Smash",
+          "nameEs": null,
+          "what": "Al terminar Frigid Squall golpea el suelo: daño alto a 20 yardas y deja una zona dañina. Hay que terminar el tirón a más de 20 yardas del jefe."
+        }
+      ],
+      "phases": [],
+      "tanks": [
+        "Dos tanques con cambio constante para repartir Bitter Cold.",
+        "Tanquearlo en una esquina o borde de la sala para que las zonas del suelo no ocupen el centro.",
+        "Limpiar la sala antes de iniciar."
+      ],
+      "healers": [
+        "Dos sanadores: ráfagas sobre el tanque activo más daño en área regular.",
+        "Durante Frigid Squall, curar la ventisca manteniéndose lejos del jefe; los jugadores a distancia pueden quedarse fuera del radio de 20 yardas."
+      ],
+      "dps": [
+        "Lo que más importa es la velocidad de la muerte.",
+        "Mantener 5 yardas o más entre jugadores.",
+        "Alejarse del jefe durante Frigid Squall."
+      ],
+      "loot": [
+        {
+          "name": "Corrupted Chillhowl Shard",
+          "slot": "Objeto de misión",
+          "for": null
+        },
+        {
+          "name": "Crystalstring Hornbow",
+          "slot": "Arco",
+          "for": null
+        },
+        {
+          "name": "Deepscar Knucklebreaker",
+          "slot": "Maza de una mano",
+          "for": null
+        },
+        {
+          "name": "Eskhandar's Pelt",
+          "slot": "Espalda",
+          "for": null
+        },
+        {
+          "name": "Crown of the Hollow Queen",
+          "slot": "Cabeza (tela)",
+          "for": null
+        },
+        {
+          "name": "Winterhide Cinch",
+          "slot": "Cintura (cuero)",
+          "for": null
+        },
+        {
+          "name": "Auroral Epaulets",
+          "slot": "Hombros (cuero)",
+          "for": null
+        },
+        {
+          "name": "Snowrunners",
+          "slot": "Pies (malla)",
+          "for": null
+        },
+        {
+          "name": "Legguards of Bitter Cold",
+          "slot": "Piernas (malla)",
+          "for": null
+        },
+        {
+          "name": "Chillhowl's Dominion",
+          "slot": "Manos (placas)",
+          "for": null
+        },
+        {
+          "name": "Deepwell Armguards",
+          "slot": "Muñecas (placas)",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/chillhowl/",
+        "https://www.method.gg/wow-forever/raids/the-barrow-deeps/chillhowl"
+      ]
+    },
+    {
+      "slug": "elder-tangleclaw",
+      "name": "Elder Tangleclaw",
+      "nameEs": null,
+      "order": 2,
+      "summary": "Jefe humanoide centrado en la prioridad de objetivos: invoca tótems elementales de dos en dos que hay que destruir en el orden correcto. Se considera una de las peleas más exigentes de la primera mitad.",
+      "abilities": [
+        {
+          "name": "Chain Lightning",
+          "nameEs": null,
+          "what": "Rayo sobre jugadores al azar que salta a objetivos a menos de 5 yardas. Mantener la banda dispersa."
+        },
+        {
+          "name": "Fire Totem",
+          "nameEs": null,
+          "what": "Emite Fire Nova cada pocos segundos y cada pulso pega más que el anterior. Es la primera prioridad."
+        },
+        {
+          "name": "Air Totem",
+          "nameEs": null,
+          "what": "Da al jefe un bufo acumulable de velocidad de ataque. Segunda prioridad."
+        },
+        {
+          "name": "Water Totem",
+          "nameEs": null,
+          "what": "Encierra a un jugador en una burbuja que lo incapacita y lo daña cada 1.5 segundos. Romper las burbujas de inmediato."
+        },
+        {
+          "name": "Earth Totem",
+          "nameEs": null,
+          "what": "Invoca Raging Rumblers, esbirros pequeños que aparecen sin amenaza previa y suelen ir hacia los sanadores. Matar el tótem pronto o que un tanque recoja los esbirros."
+        },
+        {
+          "name": "Totemic Resurgence",
+          "nameEs": null,
+          "what": "Al 30 % invoca los cuatro tótems a la vez; los que sigan vivos se curan por completo en lugar de duplicarse. Llegar a ese punto sin tótems de fuego ni de aire en pie."
+        }
+      ],
+      "phases": [
+        {
+          "name": "Fase 1 (100 % – 30 %)",
+          "notes": [
+            "Tótems en parejas, Chain Lightning y control de esbirros.",
+            "Orden de prioridad: fuego, aire, agua y tierra."
+          ]
+        },
+        {
+          "name": "Fase 2 (por debajo del 30 %)",
+          "notes": [
+            "Totemic Resurgence trae los cuatro tótems juntos y las invocaciones normales continúan.",
+            "Mantener la misma prioridad y romper burbujas al instante."
+          ]
+        }
+      ],
+      "tanks": [
+        "Con un tanque alcanza, no hay cambios obligatorios.",
+        "Un segundo tanque ayuda mucho a recoger los Raging Rumblers."
+      ],
+      "healers": [
+        "Dos sanadores: el daño es alto y uno puede quedar atrapado en una burbuja."
+      ],
+      "dps": [
+        "Traer daño explosivo para tirar rápido los tótems de fuego y aire.",
+        "Los tótems son inmunes a perjuicios: las especializaciones de daño en el tiempo rinden menos contra ellos.",
+        "Permanecer separados por Chain Lightning."
+      ],
+      "loot": [
+        {
+          "name": "Corrupted Tangleclaw Shard",
+          "slot": "Objeto de misión",
+          "for": null
+        },
+        {
+          "name": "The Tangleclaw",
+          "slot": "Arma de puño (mano principal)",
+          "for": null
+        },
+        {
+          "name": "Blackmaw Chopper",
+          "slot": "Hacha de dos manos",
+          "for": null
+        },
+        {
+          "name": "Totem of Elders",
+          "slot": "Reliquia (tótem)",
+          "for": null
+        },
+        {
+          "name": "Omenfur Pelt",
+          "slot": "Espalda",
+          "for": null
+        },
+        {
+          "name": "Greatbear Legguards",
+          "slot": "Piernas (cuero)",
+          "for": null
+        },
+        {
+          "name": "Hands of the Ancestors",
+          "slot": "Pies (cuero)",
+          "for": null
+        },
+        {
+          "name": "Skyhowl Spaulder",
+          "slot": "Hombros (malla)",
+          "for": null
+        },
+        {
+          "name": "Warbelt of the Wildlord",
+          "slot": "Cintura (malla)",
+          "for": null
+        },
+        {
+          "name": "Crown of the Blackmaw",
+          "slot": "Cabeza (placas)",
+          "for": null
+        },
+        {
+          "name": "Earthshaker Sabatons",
+          "slot": "Pies (placas)",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/elder-tangleclaw/",
+        "https://www.method.gg/wow-forever/raids/the-barrow-deeps/elder-tangleclaw"
+      ]
+    },
+    {
+      "slug": "khalith-the-dreadspinner",
+      "name": "Khalith the Dreadspinner",
+      "nameEs": null,
+      "order": 3,
+      "summary": "Encuentro doble contra dos arañas: Khalith the Dreadspinner y Broodweaver Arrax. Deben morir casi al mismo tiempo, porque la que sobrevive entra en furia cuando cae su compañera.",
+      "abilities": [
+        {
+          "name": "Coiled Gallows",
+          "nameEs": null,
+          "what": "Khalith persigue a un jugador fijado; si lo alcanza, lo encierra en un capullo que lo incapacita. El capullo se puede y se debe romper."
+        },
+        {
+          "name": "Dreadful Pierce",
+          "nameEs": null,
+          "what": "Arrax golpea ocasionalmente al tanque con daño masivo. Usar defensivos y curarlo de inmediato."
+        },
+        {
+          "name": "Ruinous Blight",
+          "nameEs": null,
+          "what": "Daño de naturaleza instantáneo y alto a toda la banda más un veneno leve. Es la mecánica más peligrosa: primero curar a todos, luego disipar."
+        },
+        {
+          "name": "Telarañas del borde",
+          "nameEs": null,
+          "what": "Las telarañas del anillo exterior de la sala ralentizan el movimiento. (Efecto del entorno, sin nombre de habilidad confirmado.)"
+        }
+      ],
+      "phases": [],
+      "tanks": [
+        "Un tanque, sin cambios: mantener a Arrax en el centro de la sala.",
+        "Khalith no se puede tanquear; se la lleva de paseo con ralentizaciones."
+      ],
+      "healers": [
+        "Dos sanadores; la curación en área vale mucho aquí.",
+        "Tras cada Ruinous Blight, levantar la vida de todos antes de disipar el veneno.",
+        "Poison Cleansing Totem ayuda pero solo afecta a su grupo."
+      ],
+      "dps": [
+        "Dañar a ambas arañas a la vez con golpes en área mientras Arrax está en el centro.",
+        "Mantener a Khalith ralentizada el 100 % del tiempo; las ralentizaciones a distancia son las más valiosas.",
+        "El jugador fijado debe pasear a Khalith por encima de Arrax.",
+        "Quien no sea sanador y pueda disipar veneno, que ayude."
+      ],
+      "loot": [
+        {
+          "name": "Corrupted Dreadspinner Shard",
+          "slot": "Objeto de misión",
+          "for": null
+        },
+        {
+          "name": "Gallowsbough",
+          "slot": "Bastón",
+          "for": null
+        },
+        {
+          "name": "The Hanging Thread",
+          "slot": "Abalorio",
+          "for": null
+        },
+        {
+          "name": "Dreadspun Legwraps",
+          "slot": "Piernas (tela)",
+          "for": null
+        },
+        {
+          "name": "Webwoven Sash",
+          "slot": "Cintura (tela)",
+          "for": null
+        },
+        {
+          "name": "Scarletfang Vest",
+          "slot": "Pecho (cuero)",
+          "for": null
+        },
+        {
+          "name": "Mask of the Dreadmother",
+          "slot": "Cabeza (cuero)",
+          "for": null
+        },
+        {
+          "name": "Twin Fang Mantle",
+          "slot": "Hombros (cuero)",
+          "for": null
+        },
+        {
+          "name": "Gravesilk Mantle",
+          "slot": "Hombros (malla)",
+          "for": null
+        },
+        {
+          "name": "Broodweaver's Sabatons",
+          "slot": "Pies (placas)",
+          "for": null
+        },
+        {
+          "name": "Venomclasp Gauntlets",
+          "slot": "Manos (placas)",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/khalith-the-dreadspinner/",
+        "https://www.method.gg/wow-forever/raids/the-barrow-deeps/khalith-the-dreadspinner"
+      ]
+    },
+    {
+      "slug": "well-of-sorrow",
+      "name": "Well of Sorrow",
+      "nameEs": null,
+      "order": 4,
+      "summary": "Elemental que otorga a la banda un efecto de poder acumulable con un costo creciente de daño, al estilo de una pelea de quemar recursos contra el reloj. Las guías lo señalan como el más duro de los cinco primeros jefes.",
+      "abilities": [
+        {
+          "name": "Power Overwhelming",
+          "nameEs": null,
+          "what": "Se aplica periódicamente a tres jugadores: hechizos sin costo y celeridad acumulable, pero también daño acumulable y daño a quien esté a 8 yardas. Se quita parándose en un charco de Corrupted Tears. (Las guías describen el efecto acumulable y este nombre de forma algo ambigua.)"
+        },
+        {
+          "name": "Corrupted Tears",
+          "nameEs": null,
+          "what": "Esbirros que aparecen en grupos de tres. Al morir dejan un charco que sirve para limpiar el perjuicio."
+        },
+        {
+          "name": "Merciless Flood",
+          "nameEs": null,
+          "what": "Daño de escarcha a toda la banda."
+        },
+        {
+          "name": "Hydraulic Press",
+          "nameEs": null,
+          "what": "Golpe fuerte de escarcha sobre el tanque."
+        }
+      ],
+      "phases": [],
+      "tanks": [
+        "Solo hace falta un tanque; el segundo puede ir en especialización de daño.",
+        "La resistencia a la escarcha reduce Hydraulic Press."
+      ],
+      "healers": [
+        "Dos sanadores: el daño es constante.",
+        "Si un sanador recibe Power Overwhelming puede encadenar sus curaciones más caras sin gastar maná."
+      ],
+      "dps": [
+        "Aprovechar Power Overwhelming para ganarle al enfurecimiento y limpiarlo en un charco antes de que el daño sea insostenible.",
+        "Matar a los Corrupted Tears para generar charcos.",
+        "Permanecer separados; hay espacio para que cada uno esté solo y el cuerpo a cuerpo puede rodear al jefe."
+      ],
+      "loot": [
+        {
+          "name": "Corrupted Sorrowful Shard",
+          "slot": "Objeto de misión",
+          "for": null
+        },
+        {
+          "name": "Hexcalibur",
+          "slot": "Espada de dos manos",
+          "for": null
+        },
+        {
+          "name": "Sorrow's Reflection",
+          "slot": "Varita",
+          "for": null
+        },
+        {
+          "name": "Purified Loop",
+          "slot": "Dedo",
+          "for": null
+        },
+        {
+          "name": "Riptide Pendant",
+          "slot": "Cuello",
+          "for": null
+        },
+        {
+          "name": "Manaflow Bracers",
+          "slot": "Muñecas (tela)",
+          "for": null
+        },
+        {
+          "name": "Leggings of Overwhelming Power",
+          "slot": "Piernas (tela)",
+          "for": null
+        },
+        {
+          "name": "Moonmist Mask",
+          "slot": "Cabeza (cuero)",
+          "for": null
+        },
+        {
+          "name": "Stillwater Striders",
+          "slot": "Pies (cuero)",
+          "for": null
+        },
+        {
+          "name": "Breastplate of the Drowned Moon",
+          "slot": "Pecho (malla)",
+          "for": null
+        },
+        {
+          "name": "Undertow Legplates",
+          "slot": "Piernas (placas)",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/well-of-sorrow/",
+        "https://www.method.gg/wow-forever/raids/the-barrow-deeps/well-of-sorrow"
+      ]
+    },
+    {
+      "slug": "amethrax",
+      "name": "Amethrax",
+      "nameEs": null,
+      "order": 5,
+      "summary": "Gigante de cristal sin esbirros y una de las peleas más caóticas de la banda. Los cristales que deja persisten, de modo que la sala se achica cuanto más dure el combate.",
+      "abilities": [
+        {
+          "name": "Geode Pulse",
+          "nameEs": null,
+          "what": "Dos lanzamientos seguidos de daño arcano a toda la banda. No se puede evitar por distancia: hay que curarlo."
+        },
+        {
+          "name": "Amethyst Attunement",
+          "nameEs": null,
+          "what": "Atrae todos los cristales pequeños, dañando a quien esté en su camino, y genera un Unstable Amethyst que hace mucho daño a quien esté cerca."
+        },
+        {
+          "name": "Crystal Breaker",
+          "nameEs": null,
+          "what": "Tres lanzamientos seguidos de daño frontal fuerte que aplican Jagged Wounds, perjuicio que aumenta el daño recibido de esta habilidad. Tres acumulaciones pueden matar a un tanque."
+        },
+        {
+          "name": "Amethyst Expulsion",
+          "nameEs": null,
+          "what": "Dispara cristales pequeños por la sala y genera otro Unstable Amethyst."
+        }
+      ],
+      "phases": [],
+      "tanks": [
+        "Dos tanques obligatorios: uno delante y otro detrás del jefe, con el tanque activo de espaldas a una pared.",
+        "Nunca deben recibir Crystal Breaker los dos a la vez.",
+        "Dejar caer Jagged Wounds antes de cada cambio.",
+        "Tras Amethyst Attunement o Expulsion, mover al jefe y a la banda lejos del Unstable Amethyst."
+      ],
+      "healers": [
+        "Dos sanadores; hay mucho daño general y Geode Pulse se cura sí o sí."
+      ],
+      "dps": [
+        "Cualquier composición sirve, pero la pelea debe ser corta porque los cristales reducen el espacio.",
+        "Seguir el movimiento del tanque y no acercarse al Unstable Amethyst.",
+        "Limpiar la sala entera antes de empezar."
+      ],
+      "loot": [
+        {
+          "name": "Corrupted Amethrax Shard",
+          "slot": "Objeto de misión",
+          "for": null
+        },
+        {
+          "name": "Strataspike",
+          "slot": "Arma de asta",
+          "for": null
+        },
+        {
+          "name": "Crystalline Rampart",
+          "slot": "Escudo",
+          "for": null
+        },
+        {
+          "name": "Ring of Violet Diamonds",
+          "slot": "Dedo",
+          "for": null
+        },
+        {
+          "name": "Garb of Endless Gleam",
+          "slot": "Pecho (tela)",
+          "for": null
+        },
+        {
+          "name": "Cabochon-Stitched Leggings",
+          "slot": "Piernas (cuero)",
+          "for": null
+        },
+        {
+          "name": "Gemcutter's Grips",
+          "slot": "Manos (malla)",
+          "for": null
+        },
+        {
+          "name": "Pulsewalker Boots",
+          "slot": "Pies (malla)",
+          "for": null
+        },
+        {
+          "name": "Crystalheart Skullcap",
+          "slot": "Cabeza (malla)",
+          "for": null
+        },
+        {
+          "name": "Vambraces of Echoing Stone",
+          "slot": "Muñecas (malla)",
+          "for": null
+        },
+        {
+          "name": "Talusguard Legplates",
+          "slot": "Piernas (placas)",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.warcrafttavern.com/forever/guides/amethrax/",
+        "https://www.method.gg/wow-forever/raids/the-barrow-deeps/amethrax"
+      ]
+    },
+    {
+      "slug": "dellynar-songwood",
+      "name": "Del'lynar Songwood",
+      "nameEs": null,
+      "order": 6,
+      "summary": "Primer jefe tras la puerta del broche: una pelea de un solo objetivo basada en coreografía, considerada sencilla (2/5). La banda se parte en dos grupos que se turnan para absorber orbes arcanos.",
+      "abilities": [
+        {
+          "name": "Arcane Orb",
+          "nameEs": null,
+          "what": "Orbe lanzado hacia el tanque actual que al llegar hace daño fuerte a toda la banda; ese daño se reduce si hasta 3 jugadores lo interceptan en el camino. Los que lo absorben reciben Arcane Vulnerability (+500 % de daño del orbe por 30 segundos), así que nadie debe absorber dos seguidos."
+        },
+        {
+          "name": "Arcane Cascade",
+          "nameEs": null,
+          "what": "Al iniciar invoca 4 Arcane Images que canalizan daño en área pulsante durante 24 segundos; luego cada una se lanza hacia un jugador al azar y vuelve a canalizar. Mantenerse lejos de las imágenes."
+        },
+        {
+          "name": "Inexorable Advance",
+          "nameEs": null,
+          "what": "Tras cada segundo Arcane Orb, el jefe y las imágenes se teletransportan a un lado y recorren unas tres cuartas partes de la sala dejando charcos. Correr al lado opuesto y esperar allí."
+        },
+        {
+          "name": "Runic Tempest",
+          "nameEs": null,
+          "what": "Daño en el tiempo alto durante 12 segundos sobre un jugador al azar y quienes estén a 5 yardas. El afectado se aleja y usa defensivos."
+        },
+        {
+          "name": "Time Stop",
+          "nameEs": null,
+          "what": "Al 10 % aturde a todos 12 segundos y luego el jefe abre un portal y se va: ahí termina la pelea."
+        }
+      ],
+      "phases": [
+        {
+          "name": "Fase única",
+          "notes": [
+            "No hay fases formales; el único umbral es el 10 % de vida, donde el encuentro termina con Time Stop."
+          ]
+        }
+      ],
+      "tanks": [
+        "Cada tanque lidera un grupo (1 tanque, 1 sanador, 3 DPS).",
+        "Cambiar con taunt después de cada Arcane Orb para que el siguiente vaya al otro grupo.",
+        "Recolocar al jefe más o menos cada 24 segundos para alejar a las imágenes de los grupos."
+      ],
+      "healers": [
+        "Curar con prioridad al objetivo de Runic Tempest; considerar cooldowns en él.",
+        "Prepararse para el daño general de cada Arcane Orb."
+      ],
+      "dps": [
+        "Absorber un orbe sí y otro no junto con el grupo asignado.",
+        "No pararse cerca de las Arcane Images mientras canalizan.",
+        "En Inexorable Advance, ir al lado opuesto y volver al centro cuando las imágenes se lancen."
+      ],
+      "loot": [
+        {
+          "name": "Circlet of Preserved Moments",
+          "slot": "Cabeza",
+          "for": null
+        },
+        {
+          "name": "Songwood Grasps",
+          "slot": "Manos (cuero)",
+          "for": null
+        },
+        {
+          "name": "Gloves of Distant Self",
+          "slot": "Manos",
+          "for": null
+        },
+        {
+          "name": "Paradox Band",
+          "slot": "Dedo",
+          "for": null
+        },
+        {
+          "name": "The Uncertain Circle",
+          "slot": "Dedo",
+          "for": null
+        },
+        {
+          "name": "Parallax",
+          "slot": "Arma de dos manos",
+          "for": null
+        },
+        {
+          "name": "Riftbite",
+          "slot": "Arma de una mano",
+          "for": null
+        },
+        {
+          "name": "Flickerstep Treads",
+          "slot": "Pies (malla)",
+          "for": null
+        },
+        {
+          "name": "Inverted Stopwatch",
+          "slot": "Sin confirmar",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/raids/the-barrow-deeps/dellynar-songwood"
+      ]
+    },
+    {
+      "slug": "ravus-and-darlissa",
+      "name": "Ravus and Darlissa",
+      "nameEs": null,
+      "order": 7,
+      "summary": "Pareja de jefes con habilidades idénticas y vida compartida, en una pelea corta de una sola fase (2-3 minutos, dificultad 3/5). El reto es mantenerlos separados y liberar rápido a los jugadores controlados mientras la sala se llena de charcos.",
+      "abilities": [
+        {
+          "name": "Love Crazed",
+          "nameEs": null,
+          "what": "Si los jefes están cerca entre sí, ambos ganan 50 % de velocidad de ataque y 300 de daño físico. Mantenerlos en extremos opuestos de la sala."
+        },
+        {
+          "name": "Ravish",
+          "nameEs": null,
+          "what": "Ambos lo lanzan sobre sus tanques con daño físico masivo. Usar defensivos en cada lanzamiento."
+        },
+        {
+          "name": "Passion Nova",
+          "nameEs": null,
+          "what": "Daño de sombras moderado a todos los que estén a 30 yardas. Evitar estar dentro del alcance de los dos jefes a la vez."
+        },
+        {
+          "name": "Out With a Bang",
+          "nameEs": null,
+          "what": "Sobre 2 jugadores al azar: a los 6 segundos daña a 15 yardas y deja un charco grande de Wicked Discharge. Llevarlo a los bordes de la sala, junto a charcos anteriores."
+        },
+        {
+          "name": "Wicked Discharge",
+          "nameEs": null,
+          "what": "Charco persistente con daño en el tiempo fuerte; va reduciendo el espacio disponible."
+        },
+        {
+          "name": "Primal Attraction",
+          "nameEs": null,
+          "what": "Cada 40 segundos aproximadamente, cada jefe controla al jugador no tanque más lejano, que camina hacia él; si llega, muere y el jefe gana Love Crazed. Se libera bajándole la vida al 50 % y se lo puede aturdir o ralentizar."
+        }
+      ],
+      "phases": [
+        {
+          "name": "Fase única",
+          "notes": [
+            "Sin umbrales de vida; la sala se achica a medida que se acumulan los charcos de Wicked Discharge."
+          ]
+        }
+      ],
+      "tanks": [
+        "Un tanque por jefe, en extremos opuestos.",
+        "Defensivos para cada Ravish.",
+        "Dejar libre el centro de la sala."
+      ],
+      "healers": [
+        "Curación puntual a los tanques durante Ravish, con cooldowns si no tienen defensivos.",
+        "Subir la vida de la banda antes de que termine el lanzamiento de Passion Nova.",
+        "Colocarse cerca del centro para alcanzar ambos lados."
+      ],
+      "dps": [
+        "Un cuerpo a cuerpo en el lado lejano de cada jefe para atraer Primal Attraction y alargar la caminata.",
+        "Cuando alguien es controlado, todos cambian a liberarlo y a frenarlo; después quitarle ralentizaciones y daños en el tiempo.",
+        "Los jugadores a distancia se quedan cerca del centro y de un punto seguro para soltar Out With a Bang."
+      ],
+      "loot": [
+        {
+          "name": "Corrupted Gloves of the Harbinger",
+          "slot": "Manos (ficha de tier)",
+          "for": "Guerrero, Chamán, Brujo (según una sola fuente, sin confirmar oficialmente)"
+        },
+        {
+          "name": "Corrupted Gloves of the Sentinel",
+          "slot": "Manos (ficha de tier)",
+          "for": "Paladín, Pícaro, Sacerdote (según una sola fuente, sin confirmar oficialmente)"
+        },
+        {
+          "name": "Corrupted Gloves of the Warden",
+          "slot": "Manos (ficha de tier)",
+          "for": "Cazador, Mago, Druida (según una sola fuente, sin confirmar oficialmente)"
+        },
+        {
+          "name": "Locket of Forbidden Love",
+          "slot": "Cuello",
+          "for": null
+        },
+        {
+          "name": "Mantle of Desire",
+          "slot": "Hombros (placas)",
+          "for": null
+        },
+        {
+          "name": "Lover's Guile",
+          "slot": "Cintura (cuero)",
+          "for": null
+        },
+        {
+          "name": "Kilt of Eternal Devotion",
+          "slot": "Piernas (malla)",
+          "for": null
+        },
+        {
+          "name": "Footpads of Secret Trysts",
+          "slot": "Pies (cuero)",
+          "for": null
+        },
+        {
+          "name": "Sayaadstep Sandals",
+          "slot": "Pies",
+          "for": null
+        },
+        {
+          "name": "Edge of Obsession",
+          "slot": "Arma de una mano",
+          "for": null
+        },
+        {
+          "name": "Darlissa's Embrace",
+          "slot": "Tela (ranura sin confirmar)",
+          "for": null
+        },
+        {
+          "name": "Idol of Primal Attraction",
+          "slot": "Reliquia (ídolo)",
+          "for": "Druida"
+        },
+        {
+          "name": "Waistguard of Hidden Splendor",
+          "slot": "Cintura (placas)",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/raids/the-barrow-deeps/ravus-and-darlissa"
+      ]
+    },
+    {
+      "slug": "sonya-darkhallow",
+      "name": "Sonya Darkhallow",
+      "nameEs": null,
+      "order": 8,
+      "summary": "Octavo jefe y último del conteo oficial: un salto claro de dificultad (4/5) con cuatro fases separadas por intermedios de 22 segundos. Los charcos de sombra no desaparecen, así que cada fase se juega en una zona nueva de la sala.",
+      "abilities": [
+        {
+          "name": "Forceful Kick",
+          "nameEs": null,
+          "what": "Patea al tanque hacia atrás y enseguida lanza Shadow Strike. Tanquear cerca de una pared para acortar el empujón."
+        },
+        {
+          "name": "Shadow Strike",
+          "nameEs": null,
+          "what": "Daga de sombras sobre el tanque: daño en el tiempo, -25 % de velocidad y -95 % de armadura por 14 segundos. Exige cambio inmediato con taunt."
+        },
+        {
+          "name": "Fan of Knives",
+          "nameEs": null,
+          "what": "Se teletransporta junto a un jugador al azar (prefiere a los que están fuera del cuerpo a cuerpo), hace daño alto en área y deja un sangrado. Mantenerse dispersos."
+        },
+        {
+          "name": "Enveloping Shadows",
+          "nameEs": null,
+          "what": "Abre cada intermedio: daño leve en el tiempo a todos y visibilidad reducida."
+        },
+        {
+          "name": "Trap of Night",
+          "nameEs": null,
+          "what": "Trampas marcadas con runas brillantes durante los intermedios; pisarlas inmoviliza 6 segundos al jugador y a los cercanos."
+        },
+        {
+          "name": "Shadow Barrage",
+          "nameEs": null,
+          "what": "Tres veces por intermedio se teletransporta a un jugador y lanza un área de daño muy alto con empujón; cada una deja un Shadow Pool."
+        },
+        {
+          "name": "Shadow Pool",
+          "nameEs": null,
+          "what": "Charco permanente de daño moderado."
+        },
+        {
+          "name": "Mark of the Raven",
+          "nameEs": null,
+          "what": "Un Guardian Effigy apunta un rayo que sigue a un jugador y daña a quien lo toque. El marcado lo pasea lejos de los demás."
+        },
+        {
+          "name": "Avatar of Vengeance",
+          "nameEs": null,
+          "what": "Al inicio de la fase 4 invoca un Avatar; mientras viva, Sonya recibe 99 % menos de daño. Matarlo es la prioridad."
+        },
+        {
+          "name": "Shadow Sphere",
+          "nameEs": null,
+          "what": "Los Spirits of Vengeance (no se pueden matar) aparecen mientras viva el Avatar y lanzan daño moderado a un objetivo. La selección de objetivo no está bien documentada."
+        }
+      ],
+      "phases": [
+        {
+          "name": "Fase 1 (100 % – 75 %)",
+          "notes": [
+            "Forceful Kick, Shadow Strike y Fan of Knives."
+          ]
+        },
+        {
+          "name": "Intermedios (75 %, 50 % y 25 %)",
+          "notes": [
+            "Duran 22 segundos: Enveloping Shadows, Trap of Night y tres Shadow Barrage.",
+            "Agruparse en marcas del borde de la sala y girar en sentido antihorario para salir de cada área."
+          ]
+        },
+        {
+          "name": "Fase 2 (75 % – 50 %)",
+          "notes": [
+            "Se suma Mark of the Raven con un Guardian Effigy."
+          ]
+        },
+        {
+          "name": "Fase 3 (50 % – 25 %)",
+          "notes": [
+            "Dos Guardian Effigies lanzan Mark of the Raven."
+          ]
+        },
+        {
+          "name": "Fase 4 (25 % – 0 %)",
+          "notes": [
+            "Avatar of Vengeance, Spirits of Vengeance y Shadow Sphere.",
+            "Guardar cooldowns ofensivos para el Avatar."
+          ]
+        }
+      ],
+      "tanks": [
+        "Colocarse a poca distancia de una pared, de espaldas a ella.",
+        "Cambiar con taunt apenas cae Shadow Strike: con -95 % de armadura el tanque afectado no sobrevive con la amenaza.",
+        "En la fase 4, uno toma a Sonya y otro al Avatar, juntos para facilitar los cambios."
+      ],
+      "healers": [
+        "Curación puntual a quien reciba Fan of Knives por el sangrado.",
+        "En la fase 4, atender a los objetivos de Shadow Sphere."
+      ],
+      "dps": [
+        "Dispersos para Fan of Knives.",
+        "Con Mark of the Raven, pasear el rayo sin cruzarlo por otros jugadores.",
+        "En la fase 4, matar al Avatar lo antes posible.",
+        "Evitar las runas de Trap of Night en los intermedios."
+      ],
+      "loot": [
+        {
+          "name": "Corrupted Leggings of the Harbinger",
+          "slot": "Piernas (ficha de tier)",
+          "for": "Guerrero, Chamán, Brujo (según una sola fuente, sin confirmar oficialmente)"
+        },
+        {
+          "name": "Corrupted Leggings of the Sentinel",
+          "slot": "Piernas (ficha de tier)",
+          "for": "Paladín, Pícaro, Sacerdote (según una sola fuente, sin confirmar oficialmente)"
+        },
+        {
+          "name": "Corrupted Leggings of the Warden",
+          "slot": "Piernas (ficha de tier)",
+          "for": "Cazador, Mago, Druida (según una sola fuente, sin confirmar oficialmente)"
+        },
+        {
+          "name": "Hunter's Trophy",
+          "slot": "Cuello",
+          "for": null
+        },
+        {
+          "name": "Warden's Resolve",
+          "slot": "Pecho",
+          "for": null
+        },
+        {
+          "name": "Bracers of Elsewhere",
+          "slot": "Muñecas (malla)",
+          "for": null
+        },
+        {
+          "name": "Bracers of Unending Watch",
+          "slot": "Muñecas",
+          "for": null
+        },
+        {
+          "name": "Talons of the Iron Raven",
+          "slot": "Manos",
+          "for": null
+        },
+        {
+          "name": "Waistguard of the Inexorable",
+          "slot": "Cintura",
+          "for": null
+        },
+        {
+          "name": "Footpads of Final Judgment",
+          "slot": "Pies",
+          "for": null
+        },
+        {
+          "name": "Signet of Darkhallow",
+          "slot": "Dedo",
+          "for": null
+        },
+        {
+          "name": "Quel'Shalla, the Perfect Darkness",
+          "slot": "Arma de una mano",
+          "for": null
+        },
+        {
+          "name": "Sonya's Darkened Glaive",
+          "slot": "Arma de una mano",
+          "for": null
+        },
+        {
+          "name": "Nightwarden Bindings",
+          "slot": "Cuero (ranura sin confirmar)",
+          "for": null
+        }
+      ],
+      "sources": [
+        "https://www.method.gg/wow-forever/raids/the-barrow-deeps/sonya-darkhallow"
+      ]
+    },
+    {
+      "slug": "umbrinoth",
+      "name": "Umbrinoth",
+      "nameEs": null,
+      "order": 9,
+      "summary": "Jefe oculto y opcional, fuera del conteo oficial de ocho. Blizzard solo ha confirmado que existe y que es un desafío opcional que no será ajustado; casi todo lo demás proviene de datos del cliente y de reportes de terceros, por lo que debe tomarse como provisional.",
+      "abilities": [
+        {
+          "name": "Nether Tear",
+          "nameEs": null,
+          "what": "Abre un portal que envía Fel Imps durante unos 15 segundos. (Datos del cliente, sin verificar en una guía completa.)"
+        },
+        {
+          "name": "Mark of Doom",
+          "nameEs": null,
+          "what": "Marca a un jugador: si no se disipa, a los 10 segundos lo mata y explota sobre aliados a 3 yardas. El marcado se aparta y se le disipa. (Sin verificar.)"
+        },
+        {
+          "name": "Mark of Chaos",
+          "nameEs": null,
+          "what": "El jugador marcado deja llamas y al terminar aparece un Infernal, que conviene llevar lejos del grupo. Las fuentes no coinciden en el nombre exacto. (Sin verificar.)"
+        },
+        {
+          "name": "Infernal Slash",
+          "nameEs": null,
+          "what": "Daño de fuego frontal que se reparte entre los jugadores situados delante del jefe; las primeras bandas se apilan en una marca para compartirlo. (Sin verificar.)"
+        },
+        {
+          "name": "Rain of Chaos",
+          "nameEs": null,
+          "what": "Lluvia de daño sobre un área. (Mencionado por una sola fuente.)"
+        }
+      ],
+      "phases": [
+        {
+          "name": "Sin fases confirmadas",
+          "notes": [
+            "Se accede tras matar a Sonya Darkhallow; según reportes, al resucitarla ella habla de un siervo de la Legión y se abre un pasaje.",
+            "Reportes de terceros mencionan Felhunters y un Felguard enfurecido al final de la pelea, unos 2.25 millones de vida y un enfurecimiento cercano a los 8 minutos y medio; nada de esto está confirmado oficialmente."
+          ]
+        }
+      ],
+      "tanks": [
+        "Reportes iniciales: mantener al jefe fijo en un punto. Sin estrategia completa publicada."
+      ],
+      "healers": [
+        "Tener al menos una persona asignada a disipar Mark of Doom. Sin estrategia completa publicada."
+      ],
+      "dps": [
+        "Casi todo el daño fuerte sería de fuego: se sugieren pociones de protección contra el fuego. Sin estrategia completa publicada."
+      ],
+      "loot": [],
+      "sources": [
+        "https://kami-labs.fr/en/wow-forever/umbrinoth-boss-cache-wow-forever/",
+        "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-barrow-deeps-hidden-boss-umbrinoth/",
+        "https://www.icy-veins.com/wow-forever/umbrinoth-boss-guide",
+        "https://www.warcrafttavern.com/forever/guides/barrow-deeps/"
+      ]
+    }
+  ],
+  "sources": [
+    "https://worldofwarcraft.blizzard.com/en-us/news/24303009/world-of-warcraft-forever-raid-overview-locations-raid-sizes-and-attunement",
+    "https://news.blizzard.com/es-mx/article/24303009/",
+    "https://news.blizzard.com/en-us/article/24320506",
+    "https://www.warcrafttavern.com/forever/guides/barrow-deeps/",
+    "https://www.warcrafttavern.com/forever/guides/raids/",
+    "https://www.method.gg/wow-forever/raids",
+    "https://www.warcrafttavern.com/forever/news/wow-forevers-first-raids-are-now-live/",
+    "https://rankedboost.com/world-of-warcraft/forever/raids/raid-prep/"
+  ]
+}

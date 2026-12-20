@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+import { raids, game, fecha } from '../../lib/data.js';
+---
+<Base title="Raids" description="Guías de las tres raids actuales de WoW Forever, jefe por jefe y con video.">
+  <div class="page">
+    <header>
+      <h1>Raids</h1>
+      <p class="lead">Las tres raids abiertas en WoW Forever{game.raidsOpen ? ` desde el ${fecha(game.raidsOpen)}` : ''}. Elige una para ver sus jefes.</p>
+    </header>
+    {raids.map((r) => (
+      <section class="block" id={r.slug}>
+        <div class="head">
+          <h3><a href={`/raids/${r.slug}/`}>{r.name}</a></h3>
+          <p class="lead">{r.nameEs}</p>
+          <p>{[r.size && `${r.size} jugadores`, r.location, r.lockout].filter(Boolean).join(' · ')}</p>
+        </div>
+        <div class="body">
+          <p>{r.summary}</p>
+          <ol class="steps cols2">
+            {r.bosses.map((b) => (
+              <li><a href={`/raids/${r.slug}/#${b.slug}`}>{b.name}</a>{b.video && <span class="tag on" style="margin-inline-start:.5em">video</span>}</li>
+            ))}
+          </ol>
+          <p><a class="btn" href={`/raids/${r.slug}/`}>Abrir la guía de {r.name}</a></p>
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>

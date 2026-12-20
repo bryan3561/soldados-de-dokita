@@ -1,0 +1,38 @@
+---
+import Base from '../../layouts/Base.astro';
+import { classes, ROLE_LABEL, RAID_LABEL } from '../../lib/data.js';
+---
+<Base title="Clases" description="Las nueve clases de WoW Forever con sus specs de raid, talentos, consumibles e historial de cambios.">
+  <div class="page">
+    <header>
+      <h1>Clases</h1>
+      <p class="lead">Las nueve clases de WoW Forever. En cada una: specs de raid, talentos, consumibles, equipo y su historial de cambios.</p>
+    </header>
+    {classes.map((c) => (
+      <section class="block" style={`--c:${c.color}`}>
+        <div class="head">
+          <h3><a class="cname" href={`/clases/${c.slug}/`}>{c.name}</a></h3>
+          <p class="lead">{c.roles.map((r) => ROLE_LABEL[r] ?? r).join(' · ')}</p>
+        </div>
+        <div class="body">
+          <p>{c.summary}</p>
+          <div class="scroll">
+            <table>
+              <thead><tr><th>Spec</th><th>Rol</th><th>En raid</th></tr></thead>
+              <tbody>
+                {c.specs.map((s) => (
+                  <tr>
+                    <td><a href={`/clases/${c.slug}/#${s.slug}`}>{s.name}</a></td>
+                    <td>{ROLE_LABEL[s.role] ?? s.role}</td>
+                    <td><span class={`tag ${s.raid === 'meta' ? 'on' : ''}`}>{RAID_LABEL[s.raid] ?? 'Sin datos'}</span></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="src">{c.changes.length} {c.changes.length === 1 ? 'entrada' : 'entradas'} en el historial de cambios</p>
+        </div>
+      </section>
+    ))}
+  </div>
+</Base>

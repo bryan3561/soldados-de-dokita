@@ -1,0 +1,75 @@
+---
+import '@fontsource-variable/oxanium';
+import '../styles/global.css';
+import '../styles/menu.css';
+const { title, description, home = false } = Astro.props;
+const path = Astro.url.pathname;
+const links = [
+  ['/raids/', 'Raids'],
+  ['/clases/', 'Clases'],
+  ['/cambios/', 'Cambios'],
+  ['/consumibles/', 'Consumibles'],
+  ['/roster/', 'Roster'],
+  ['/addons/', 'Addons'],
+  ['/videos/', 'Videos'],
+];
+const full = title ? `${title} · Los Soldados de Dokita` : 'Los Soldados de Dokita · Manual de raid de WoW Forever';
+const desc = description ?? 'Manual de raid del core 2 para WoW Forever: clases, talentos, consumibles y tácticas de cada jefe con video.';
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{full}</title>
+    <meta name="description" content={desc} />
+    <meta property="og:title" content={full} />
+    <meta property="og:description" content={desc} />
+    <meta name="theme-color" content="#0c0e11" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/font.css" />
+    <script defer src="/menu.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    {!home && (
+      <header class="top">
+        <nav class="menu" data-ts-menu="Menú" aria-label="Principal">
+          <a href="/" rel="home">Soldados de Dokita</a>
+          {links.map(([href, label]) => (
+            <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a>
+          ))}
+        </nav>
+      </header>
+    )}
+    <main id="contenido">
+      <slot />
+    </main>
+    <footer class="foot">
+      <p>
+        Los Soldados de Dokita, core 2. Horda, WoW Forever.
+      </p>
+      <p>
+        Sitio hecho por fans. World of Warcraft es una marca de Blizzard Entertainment. Los videos son del canal
+        <a href="https://www.youtube.com/@guiaswowforever" rel="noopener">WoW Forever | Guías en español</a>
+        y los cambios de clase se resumen a partir de <a href="https://www.wowhead.com/" rel="noopener">Wowhead</a>.
+      </p>
+    </footer>
+    <script is:inline>
+      // Carga el video de YouTube solo cuando se pulsa la miniatura.
+      document.addEventListener('click', (e) => {
+        const b = e.target.closest('button[data-yt]');
+        if (!b) return;
+        const f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?autoplay=1&rel=0';
+        f.title = b.dataset.title || 'Video';
+        f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        f.allowFullscreen = true;
+        f.referrerPolicy = 'strict-origin-when-cross-origin';
+        b.replaceWith(f);
+        f.focus();
+      });
+    </script>
+  </body>
+</html>
