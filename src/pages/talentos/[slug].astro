@@ -8,6 +8,7 @@ export function getStaticPaths() {
 }
 const { c } = Astro.props;
 const data = { points: talents.points, trees: talents.classes[c.slug] };
+const presets = c.specs.flatMap((s) => (s.talents.builds ?? []).map((b) => ({ ...b, spec: s.name })));
 ---
 <Base title={`Talentos de ${c.name}`} description={`Calculadora de talentos de ${c.name} en WoW Forever: ${data.trees.map((t) => t.name).join(', ')}.`}>
   <div class="page" style={`--c:${c.color}`}>
@@ -19,6 +20,12 @@ const data = { points: talents.points, trees: talents.classes[c.slug] };
       </nav>
     </header>
 
+    {presets.length > 0 && (
+      <nav class="presets" aria-label="Builds de raid">
+        <span>Builds de raid</span>
+        {presets.map((b) => <a href={`#${b.hash}`}>{b.spec}{b.name !== 'Build estándar' && ` · ${b.name}`} <small>{b.split}</small></a>)}
+      </nav>
+    )}
     <div class="calc" id="calc">
       <div class="calc-bar">
         <p class="calc-sum"><strong id="calc-split">0 / 0 / 0</strong> <span id="calc-left"></span> <span id="calc-level"></span></p>

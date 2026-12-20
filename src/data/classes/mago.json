@@ -3,7 +3,9 @@
   "name": "Mago",
   "nameEn": "Mage",
   "summary": "En Forever el mago sigue siendo un lanzador de daño a distancia puro, pero sus tres árboles fueron rediseñados: Arcane gira en torno a acumular Arcane Blast y descargar con el nuevo Arcane Wrath, Fire gana Heating Up para lanzar Pyroblast dentro de la rotación y Frost suma Ice Lance y Fingers of Frost. A diferencia de Classic, Ignite ahora es personal (cada mago tiene su propio efecto), Frost Blast y Piercing Ice fueron eliminados y el golpe con hechizos se concentra en el talento Precision.",
-  "roles": ["ranged"],
+  "roles": [
+    "ranged"
+  ],
   "specs": [
     {
       "slug": "arcano",
@@ -15,19 +17,293 @@
       "talents": {
         "notes": "Method describe dos variantes de nivel 60 sin publicar el reparto exacto de puntos por árbol. La variante Arcane/Pyroblast baja a Fire por Ignite 5/5, Improved Fire Blast 2/2, Incineration 5/5 y Accelerant 2/5 para generar Heating Up y lanzar Pyroblast. La variante Arcane puro lleva Accelerant 5/5 para acortar Arcane Wrath e Incineration 5/5 para el crítico de Arcane Blast. Ambas comparten Missile Barrage 2/2, Arcane Concentration 5/5, Arcane Meditation 3/3, Arcane Mind 5/5, Arcane Impact 3/3, Arcane Instability 3/3 y Precision 3/3 (árbol de Frost). Los puntos libres van a Wand Specialization, Improved Counterspell o Arcane Geometry. El enlace es la calculadora general, no una build precargada.",
         "key": [
-          { "name": "Arcane Blast", "nameEs": "Explosión Arcana", "why": "Hechizo principal de acumulación: cada carga aumenta el daño con hechizos y hay que mantener el beneficio activo." },
-          { "name": "Arcane Wrath", "nameEs": null, "why": "Golpe fuerte nuevo de Forever que escala con el maná máximo; se lanza con 4 cargas de Arcane Blast." },
-          { "name": "Arcane Power", "nameEs": "Poder Arcano", "why": "Enfriamiento ofensivo que define la ventana de ráfaga." },
-          { "name": "Presence of Mind", "nameEs": "Presencia mental", "why": "Vuelve instantáneo el siguiente Arcane Wrath o Pyroblast." },
-          { "name": "Missile Barrage", "nameEs": null, "why": "Otorga Arcane Missiles rápidos y sin costo de maná." },
-          { "name": "Arcane Concentration", "nameEs": "Concentración Arcana", "why": "Lanzamientos gratuitos que alivian el gasto de maná." },
-          { "name": "Arcane Meditation", "nameEs": "Meditación Arcana", "why": "Regeneración de maná mientras lanzas." },
-          { "name": "Accelerant", "nameEs": null, "why": "Antes Improved Fireball; reduce el tiempo de lanzamiento de Arcane Wrath (5/5 en Arcane puro, 2/5 en la variante con Pyroblast)." },
-          { "name": "Incineration", "nameEs": null, "why": "Probabilidad de crítico extra para Arcane Blast, Fire Blast, Scorch e Ice Lance." },
-          { "name": "Precision", "nameEs": null, "why": "Hasta 6 % de golpe con todos los hechizos; ayuda a llegar al tope de 17 %." }
+          {
+            "name": "Arcane Blast",
+            "nameEs": "Explosión Arcana",
+            "why": "Hechizo principal de acumulación: cada carga aumenta el daño con hechizos y hay que mantener el beneficio activo."
+          },
+          {
+            "name": "Arcane Wrath",
+            "nameEs": null,
+            "why": "Golpe fuerte nuevo de Forever que escala con el maná máximo; se lanza con 4 cargas de Arcane Blast."
+          },
+          {
+            "name": "Arcane Power",
+            "nameEs": "Poder Arcano",
+            "why": "Enfriamiento ofensivo que define la ventana de ráfaga."
+          },
+          {
+            "name": "Presence of Mind",
+            "nameEs": "Presencia mental",
+            "why": "Vuelve instantáneo el siguiente Arcane Wrath o Pyroblast."
+          },
+          {
+            "name": "Missile Barrage",
+            "nameEs": null,
+            "why": "Otorga Arcane Missiles rápidos y sin costo de maná."
+          },
+          {
+            "name": "Arcane Concentration",
+            "nameEs": "Concentración Arcana",
+            "why": "Lanzamientos gratuitos que alivian el gasto de maná."
+          },
+          {
+            "name": "Arcane Meditation",
+            "nameEs": "Meditación Arcana",
+            "why": "Regeneración de maná mientras lanzas."
+          },
+          {
+            "name": "Accelerant",
+            "nameEs": null,
+            "why": "Antes Improved Fireball; reduce el tiempo de lanzamiento de Arcane Wrath (5/5 en Arcane puro, 2/5 en la variante con Pyroblast)."
+          },
+          {
+            "name": "Incineration",
+            "nameEs": null,
+            "why": "Probabilidad de crítico extra para Arcane Blast, Fire Blast, Scorch e Ice Lance."
+          },
+          {
+            "name": "Precision",
+            "nameEs": null,
+            "why": "Hasta 6 % de golpe con todos los hechizos; ayuda a llegar al tope de 17 %."
+          }
         ],
         "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
-        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/arcane-mage/talents"
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/arcane-mage/talents",
+        "builds": [
+          {
+            "name": "Arcane Fire",
+            "split": "32/16/3",
+            "hash": "050205203100311531-525000012001-003",
+            "trees": [
+              {
+                "tree": "Arcane",
+                "points": 32,
+                "talents": [
+                  {
+                    "name": "Improved Channeling",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Arcane Subtlety",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Arcane Concentration",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Missile Barrage",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Arcane Impact",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Arcane Blast",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Arcane Meditation",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Arcane Wrath",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Presence of Mind",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Arcane Mind",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Arcane Instability",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Arcane Power",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Fire",
+                "points": 16,
+                "talents": [
+                  {
+                    "name": "Incineration",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Accelerant",
+                    "rank": 2,
+                    "max": 5
+                  },
+                  {
+                    "name": "Ignite",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Pyroblast",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Improved Fire Blast",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Heating Up",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Frost",
+                "points": 3,
+                "talents": [
+                  {
+                    "name": "Precision",
+                    "rank": 3,
+                    "max": 3
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/arcane-mage/"
+          },
+          {
+            "name": "Arcane",
+            "split": "32/16/3",
+            "hash": "050205203100311531-554000002-003",
+            "trees": [
+              {
+                "tree": "Arcane",
+                "points": 32,
+                "talents": [
+                  {
+                    "name": "Improved Channeling",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Arcane Subtlety",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Arcane Concentration",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Missile Barrage",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Arcane Impact",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Arcane Blast",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Arcane Meditation",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Arcane Wrath",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Presence of Mind",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Arcane Mind",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Arcane Instability",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Arcane Power",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Fire",
+                "points": 16,
+                "talents": [
+                  {
+                    "name": "Incineration",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Accelerant",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Ignite",
+                    "rank": 4,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Fire Blast",
+                    "rank": 2,
+                    "max": 2
+                  }
+                ]
+              },
+              {
+                "tree": "Frost",
+                "points": 3,
+                "talents": [
+                  {
+                    "name": "Precision",
+                    "rank": 3,
+                    "max": 3
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/arcane-mage/"
+          }
+        ]
       },
       "rotation": [
         "Arcane Power cuando tengas maná suficiente y tus hechizos fuertes estén listos.",
@@ -50,21 +326,96 @@
         "Aguante"
       ],
       "consumables": [
-        { "name": "Flask of Supreme Power", "nameEs": "Frasco de poder supremo", "type": "frasco", "note": "Frasco recomendado por Method para Arcane." },
-        { "name": "Greater Arcane Elixir", "nameEs": "Elixir Arcano superior", "type": "elixir", "note": "Los elixires se acumulan entre sí según la guía." },
-        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "Regeneración de maná." },
-        { "name": "Elixir of Sages", "nameEs": null, "type": "elixir", "note": "Elixir adicional listado por la guía." },
-        { "name": "Elixir of Greater Fortitude", "nameEs": null, "type": "elixir", "note": "Opción defensiva." },
-        { "name": "Elixir of Fire Power", "nameEs": null, "type": "elixir", "note": "Solo si juegas la variante con Fire." },
-        { "name": "Baked Salmon", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
-        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción de daño." },
-        { "name": "Major Mana Potion", "nameEs": "Poción de maná sublime", "type": "pocion", "note": "Poción de maná." },
-        { "name": "Major Healing Potion", "nameEs": "Poción de sanación sublime", "type": "pocion", "note": "Poción de vida." },
-        { "name": "Brilliant Wizard Oil", "nameEs": null, "type": "arma", "note": "Aceite para el arma." },
-        { "name": "Mana Ruby", "nameEs": "Rubí de maná", "type": "otro", "note": "Gema de maná conjurada." },
-        { "name": "Scroll of Cat Familiar", "nameEs": null, "type": "otro", "note": "Pergamino listado por la guía." },
-        { "name": "Scroll of Protection IV", "nameEs": null, "type": "otro", "note": "Pergamino listado por la guía." },
-        { "name": "Scroll of Imbue Precision", "nameEs": null, "type": "otro", "note": "Pergamino de imbuir sugerido para Arcane." }
+        {
+          "name": "Flask of Supreme Power",
+          "nameEs": "Frasco de poder supremo",
+          "type": "frasco",
+          "note": "Frasco recomendado por Method para Arcane."
+        },
+        {
+          "name": "Greater Arcane Elixir",
+          "nameEs": "Elixir Arcano superior",
+          "type": "elixir",
+          "note": "Los elixires se acumulan entre sí según la guía."
+        },
+        {
+          "name": "Greater Mageblood Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Regeneración de maná."
+        },
+        {
+          "name": "Elixir of Sages",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Elixir adicional listado por la guía."
+        },
+        {
+          "name": "Elixir of Greater Fortitude",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Opción defensiva."
+        },
+        {
+          "name": "Elixir of Fire Power",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Solo si juegas la variante con Fire."
+        },
+        {
+          "name": "Baked Salmon",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Comida recomendada."
+        },
+        {
+          "name": "Major Spellblasting Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción de daño."
+        },
+        {
+          "name": "Major Mana Potion",
+          "nameEs": "Poción de maná sublime",
+          "type": "pocion",
+          "note": "Poción de maná."
+        },
+        {
+          "name": "Major Healing Potion",
+          "nameEs": "Poción de sanación sublime",
+          "type": "pocion",
+          "note": "Poción de vida."
+        },
+        {
+          "name": "Brilliant Wizard Oil",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Aceite para el arma."
+        },
+        {
+          "name": "Mana Ruby",
+          "nameEs": "Rubí de maná",
+          "type": "otro",
+          "note": "Gema de maná conjurada."
+        },
+        {
+          "name": "Scroll of Cat Familiar",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Pergamino listado por la guía."
+        },
+        {
+          "name": "Scroll of Protection IV",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Pergamino listado por la guía."
+        },
+        {
+          "name": "Scroll of Imbue Precision",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Pergamino de imbuir sugerido para Arcane."
+        }
       ],
       "sources": [
         "https://www.method.gg/wow-forever/class-guides/arcane-mage/talents",
@@ -85,20 +436,302 @@
       "talents": {
         "notes": "Method presenta dos builds de nivel máximo sin reparto exacto por árbol. Fireball/Arcane: Fire profundo con Critical Mass 3/3, Combustion, Master of Elements 3/3, Improved Scorch 3/3 y Fire Power 3/3, más una bajada a Arcane para usar Arcane Blast como beneficio de daño. Frostfire + Shatter: usa Frostfire Bolt con Ice Shards 5/5, Fingers of Frost 2/2, Frostbite 2/3, Shatter 3/3 e Ice Lance, conservando Improved Scorch 3/3 y Master of Elements 1/3. Ambas comparten Incineration, Accelerant, Ignite, Heating Up, Improved Fire Blast 2/2 y Precision. El enlace es la calculadora general, no una build precargada.",
         "key": [
-          { "name": "Heating Up", "nameEs": null, "why": "Nuevo en Forever: cada crítico no periódico reduce 25 % el lanzamiento del siguiente Pyroblast, hasta 3 cargas." },
-          { "name": "Ignite", "nameEs": "Ignición", "why": "Daño en el tiempo tras cada crítico de Fuego; ahora es personal para cada mago." },
-          { "name": "Combustion", "nameEs": "Combustión", "why": "Garantiza críticos durante la ventana de ráfaga; requiere 3 puntos en Critical Mass." },
-          { "name": "Critical Mass", "nameEs": "Masa crítica", "why": "Principal fuente de crítico del árbol (3 puntos, 6 %)." },
-          { "name": "Improved Scorch", "nameEs": "Agostar mejorado", "why": "Acumula hasta 5 cargas de vulnerabilidad al Fuego en el objetivo." },
-          { "name": "Fire Power", "nameEs": null, "why": "Más daño de Fuego por cada efecto de Fuego en el objetivo, hasta 12 %." },
-          { "name": "Master of Elements", "nameEs": "Maestro de los elementos", "why": "Devuelve 30 % del maná en críticos de Fuego y Escarcha." },
-          { "name": "Accelerant", "nameEs": null, "why": "Reduce hasta 0,5 s el lanzamiento de Fireball y Frostfire Bolt." },
-          { "name": "Incineration", "nameEs": null, "why": "Crítico extra para Fire Blast, Scorch, Arcane Blast e Ice Lance (5 puntos, 10 %)." },
-          { "name": "Arcane Blast", "nameEs": "Explosión Arcana", "why": "En la build Fireball/Arcane se mantiene al menos una carga para potenciar el daño, sobre todo de Pyroblast." },
-          { "name": "Precision", "nameEs": null, "why": "Golpe con hechizos para llegar al tope." }
+          {
+            "name": "Heating Up",
+            "nameEs": null,
+            "why": "Nuevo en Forever: cada crítico no periódico reduce 25 % el lanzamiento del siguiente Pyroblast, hasta 3 cargas."
+          },
+          {
+            "name": "Ignite",
+            "nameEs": "Ignición",
+            "why": "Daño en el tiempo tras cada crítico de Fuego; ahora es personal para cada mago."
+          },
+          {
+            "name": "Combustion",
+            "nameEs": "Combustión",
+            "why": "Garantiza críticos durante la ventana de ráfaga; requiere 3 puntos en Critical Mass."
+          },
+          {
+            "name": "Critical Mass",
+            "nameEs": "Masa crítica",
+            "why": "Principal fuente de crítico del árbol (3 puntos, 6 %)."
+          },
+          {
+            "name": "Improved Scorch",
+            "nameEs": "Agostar mejorado",
+            "why": "Acumula hasta 5 cargas de vulnerabilidad al Fuego en el objetivo."
+          },
+          {
+            "name": "Fire Power",
+            "nameEs": null,
+            "why": "Más daño de Fuego por cada efecto de Fuego en el objetivo, hasta 12 %."
+          },
+          {
+            "name": "Master of Elements",
+            "nameEs": "Maestro de los elementos",
+            "why": "Devuelve 30 % del maná en críticos de Fuego y Escarcha."
+          },
+          {
+            "name": "Accelerant",
+            "nameEs": null,
+            "why": "Reduce hasta 0,5 s el lanzamiento de Fireball y Frostfire Bolt."
+          },
+          {
+            "name": "Incineration",
+            "nameEs": null,
+            "why": "Crítico extra para Fire Blast, Scorch, Arcane Blast e Ice Lance (5 puntos, 10 %)."
+          },
+          {
+            "name": "Arcane Blast",
+            "nameEs": "Explosión Arcana",
+            "why": "En la build Fireball/Arcane se mantiene al menos una carga para potenciar el daño, sobre todo de Pyroblast."
+          },
+          {
+            "name": "Precision",
+            "nameEs": null,
+            "why": "Golpe con hechizos para llegar al tope."
+          }
         ],
         "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
-        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/fire-mage/talents"
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/fire-mage/talents",
+        "builds": [
+          {
+            "name": "Fireball",
+            "split": "17/31/3",
+            "hash": "0502052001002-55500001230123031-003",
+            "trees": [
+              {
+                "tree": "Arcane",
+                "points": 17,
+                "talents": [
+                  {
+                    "name": "Improved Channeling",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Arcane Subtlety",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Arcane Concentration",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Missile Barrage",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Arcane Blast",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Arcane Meditation",
+                    "rank": 2,
+                    "max": 3
+                  }
+                ]
+              },
+              {
+                "tree": "Fire",
+                "points": 31,
+                "talents": [
+                  {
+                    "name": "Incineration",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Accelerant",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Ignite",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Pyroblast",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Improved Fire Blast",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Improved Scorch",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Heating Up",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Master of Elements",
+                    "rank": 2,
+                    "max": 3
+                  },
+                  {
+                    "name": "Critical Mass",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Fire Power",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Combustion",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Frost",
+                "points": 3,
+                "talents": [
+                  {
+                    "name": "Precision",
+                    "rank": 3,
+                    "max": 3
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/fire-mage/"
+          },
+          {
+            "name": "Frostfire Bolt",
+            "split": "0/28/23",
+            "hash": "-5550000123010303-2035010311013012",
+            "trees": [
+              {
+                "tree": "Fire",
+                "points": 28,
+                "talents": [
+                  {
+                    "name": "Incineration",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Accelerant",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Ignite",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Pyroblast",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Improved Fire Blast",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Improved Scorch",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Heating Up",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Critical Mass",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Fire Power",
+                    "rank": 3,
+                    "max": 3
+                  }
+                ]
+              },
+              {
+                "tree": "Frost",
+                "points": 23,
+                "talents": [
+                  {
+                    "name": "Frost Warding",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Precision",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Ice Shards",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Frost Nova",
+                    "rank": 1,
+                    "max": 2
+                  },
+                  {
+                    "name": "Frost Channeling",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Improved Blizzard",
+                    "rank": 1,
+                    "max": 3
+                  },
+                  {
+                    "name": "Ice Lance",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Ice Block",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Shatter",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Cold Snap",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Fingers of Frost",
+                    "rank": 2,
+                    "max": 2
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/fire-mage/"
+          }
+        ]
       },
       "rotation": [
         "Scorch hasta tener 5 cargas de vulnerabilidad al Fuego en el jefe y renovarlas antes de que caigan.",
@@ -120,21 +753,96 @@
         "Aguante"
       ],
       "consumables": [
-        { "name": "Flask of Supreme Power", "nameEs": "Frasco de poder supremo", "type": "frasco", "note": "Frasco recomendado." },
-        { "name": "Elixir of Fire Power", "nameEs": null, "type": "elixir", "note": "Elixir de daño de Fuego; los elixires se acumulan según la guía." },
-        { "name": "Greater Arcane Elixir", "nameEs": "Elixir Arcano superior", "type": "elixir", "note": "Daño con hechizos." },
-        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "Regeneración de maná." },
-        { "name": "Elixir of Sages", "nameEs": null, "type": "elixir", "note": "Elixir adicional listado por la guía." },
-        { "name": "Elixir of Greater Fortitude", "nameEs": null, "type": "elixir", "note": "Opción defensiva." },
-        { "name": "Baked Salmon", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
-        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción de daño; úsala con Combustion." },
-        { "name": "Major Mana Potion", "nameEs": "Poción de maná sublime", "type": "pocion", "note": "Poción de maná." },
-        { "name": "Major Healing Potion", "nameEs": "Poción de sanación sublime", "type": "pocion", "note": "Poción de vida." },
-        { "name": "Brilliant Wizard Oil", "nameEs": null, "type": "arma", "note": "Aceite para el arma." },
-        { "name": "Mana Ruby", "nameEs": "Rubí de maná", "type": "otro", "note": "Úsalo bajo 80 % de maná." },
-        { "name": "Scroll of Cat Familiar", "nameEs": null, "type": "otro", "note": "Pergamino listado por la guía." },
-        { "name": "Scroll of Protection IV", "nameEs": null, "type": "otro", "note": "Pergamino listado por la guía." },
-        { "name": "Scroll of Imbue Greater Flame", "nameEs": null, "type": "otro", "note": "Pergamino de imbuir sugerido para Fire." }
+        {
+          "name": "Flask of Supreme Power",
+          "nameEs": "Frasco de poder supremo",
+          "type": "frasco",
+          "note": "Frasco recomendado."
+        },
+        {
+          "name": "Elixir of Fire Power",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Elixir de daño de Fuego; los elixires se acumulan según la guía."
+        },
+        {
+          "name": "Greater Arcane Elixir",
+          "nameEs": "Elixir Arcano superior",
+          "type": "elixir",
+          "note": "Daño con hechizos."
+        },
+        {
+          "name": "Greater Mageblood Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Regeneración de maná."
+        },
+        {
+          "name": "Elixir of Sages",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Elixir adicional listado por la guía."
+        },
+        {
+          "name": "Elixir of Greater Fortitude",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Opción defensiva."
+        },
+        {
+          "name": "Baked Salmon",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Comida recomendada."
+        },
+        {
+          "name": "Major Spellblasting Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción de daño; úsala con Combustion."
+        },
+        {
+          "name": "Major Mana Potion",
+          "nameEs": "Poción de maná sublime",
+          "type": "pocion",
+          "note": "Poción de maná."
+        },
+        {
+          "name": "Major Healing Potion",
+          "nameEs": "Poción de sanación sublime",
+          "type": "pocion",
+          "note": "Poción de vida."
+        },
+        {
+          "name": "Brilliant Wizard Oil",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Aceite para el arma."
+        },
+        {
+          "name": "Mana Ruby",
+          "nameEs": "Rubí de maná",
+          "type": "otro",
+          "note": "Úsalo bajo 80 % de maná."
+        },
+        {
+          "name": "Scroll of Cat Familiar",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Pergamino listado por la guía."
+        },
+        {
+          "name": "Scroll of Protection IV",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Pergamino listado por la guía."
+        },
+        {
+          "name": "Scroll of Imbue Greater Flame",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Pergamino de imbuir sugerido para Fire."
+        }
       ],
       "sources": [
         "https://www.method.gg/wow-forever/class-guides/fire-mage",
@@ -156,18 +864,176 @@
       "talents": {
         "notes": "Method lista tres variantes de nivel 60 sin reparto exacto por árbol. La de banda (CoC + Meditation) lleva Arcane Meditation 3/3 para el maná en peleas largas e Improved Cone of Cold 3/3, porque Cone of Cold entra en la rotación de un solo objetivo. La variante Incineration Pure ST lleva Missile Barrage 2/2 e Incineration 5/5 y es la de mayor daño contra objetivos que pueden congelarse. Todas comparten Ice Lance, Fingers of Frost, Winter's Chill 5/5, Shatter 3/3, Arcane Concentration 5/5, Precision 3/3 e Ice Barrier. El enlace es la calculadora general, no una build precargada.",
         "key": [
-          { "name": "Fingers of Frost", "nameEs": "Dedos de Escarcha", "why": "Núcleo de la especialización junto con Ice Lance; permite tratar al objetivo como congelado." },
-          { "name": "Ice Lance", "nameEs": "Lanza de hielo", "why": "Hace 300 % de daño a objetivos congelados; comparte un enfriamiento de 8 s con Fire Blast." },
-          { "name": "Winter's Chill", "nameEs": null, "why": "Se acumula con Frostbolt e Ice Lance potenciado y aumenta el siguiente Cone of Cold." },
-          { "name": "Shatter", "nameEs": "Hacer añicos", "why": "Gran bonificación de crítico contra objetivos congelados." },
-          { "name": "Improved Cone of Cold", "nameEs": null, "why": "Más daño para Cone of Cold en la variante de banda." },
-          { "name": "Arcane Meditation", "nameEs": "Meditación Arcana", "why": "Sostiene el maná en peleas largas de banda." },
-          { "name": "Ice Barrier", "nameEs": "Barrera de hielo", "why": "Además de absorber daño, aumenta el daño de Escarcha al activarse; hay que mantenerla." },
-          { "name": "Arcane Concentration", "nameEs": "Concentración Arcana", "why": "Ahorro pasivo de maná." },
-          { "name": "Precision", "nameEs": null, "why": "Golpe con todos los hechizos." }
+          {
+            "name": "Fingers of Frost",
+            "nameEs": "Dedos de Escarcha",
+            "why": "Núcleo de la especialización junto con Ice Lance; permite tratar al objetivo como congelado."
+          },
+          {
+            "name": "Ice Lance",
+            "nameEs": "Lanza de hielo",
+            "why": "Hace 300 % de daño a objetivos congelados; comparte un enfriamiento de 8 s con Fire Blast."
+          },
+          {
+            "name": "Winter's Chill",
+            "nameEs": null,
+            "why": "Se acumula con Frostbolt e Ice Lance potenciado y aumenta el siguiente Cone of Cold."
+          },
+          {
+            "name": "Shatter",
+            "nameEs": "Hacer añicos",
+            "why": "Gran bonificación de crítico contra objetivos congelados."
+          },
+          {
+            "name": "Improved Cone of Cold",
+            "nameEs": null,
+            "why": "Más daño para Cone of Cold en la variante de banda."
+          },
+          {
+            "name": "Arcane Meditation",
+            "nameEs": "Meditación Arcana",
+            "why": "Sostiene el maná en peleas largas de banda."
+          },
+          {
+            "name": "Ice Barrier",
+            "nameEs": "Barrera de hielo",
+            "why": "Además de absorber daño, aumenta el daño de Escarcha al activarse; hay que mantenerla."
+          },
+          {
+            "name": "Arcane Concentration",
+            "nameEs": "Concentración Arcana",
+            "why": "Ahorro pasivo de maná."
+          },
+          {
+            "name": "Precision",
+            "nameEs": null,
+            "why": "Golpe con todos los hechizos."
+          }
         ],
         "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
-        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/frost-mage/talents"
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/frost-mage/talents",
+        "builds": [
+          {
+            "name": "Build estándar",
+            "split": "18/0/33",
+            "hash": "2032250100003--053500001121331251",
+            "trees": [
+              {
+                "tree": "Arcane",
+                "points": 18,
+                "talents": [
+                  {
+                    "name": "Wand Specialization",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Arcane Resilience",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Arcane Subtlety",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Magic Absorption",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Arcane Concentration",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Arcane Geometry",
+                    "rank": 1,
+                    "max": 2
+                  },
+                  {
+                    "name": "Arcane Meditation",
+                    "rank": 3,
+                    "max": 3
+                  }
+                ]
+              },
+              {
+                "tree": "Frost",
+                "points": 33,
+                "talents": [
+                  {
+                    "name": "Improved Frostbolt",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Precision",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Ice Shards",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Blizzard",
+                    "rank": 1,
+                    "max": 3
+                  },
+                  {
+                    "name": "Ice Lance",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Arctic Reach",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Ice Block",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Shatter",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Improved Cone of Cold",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Cold Snap",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Fingers of Frost",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Winter's Chill",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Ice Barrier",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/frost-mage/"
+          }
+        ]
       },
       "rotation": [
         "Mantén Ice Barrier activa si a la pelea le quedan más de 25 s.",
@@ -189,20 +1055,90 @@
         "Aguante"
       ],
       "consumables": [
-        { "name": "Flask of Supreme Power", "nameEs": "Frasco de poder supremo", "type": "frasco", "note": "Frasco recomendado." },
-        { "name": "Greater Arcane Elixir", "nameEs": "Elixir Arcano superior", "type": "elixir", "note": "Daño con hechizos; los elixires se acumulan según la guía." },
-        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "Regeneración de maná." },
-        { "name": "Elixir of Sages", "nameEs": null, "type": "elixir", "note": "Elixir adicional listado por la guía." },
-        { "name": "Elixir of Greater Fortitude", "nameEs": null, "type": "elixir", "note": "Opción defensiva." },
-        { "name": "Baked Salmon", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
-        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción de daño." },
-        { "name": "Major Mana Potion", "nameEs": "Poción de maná sublime", "type": "pocion", "note": "Poción de maná." },
-        { "name": "Major Healing Potion", "nameEs": "Poción de sanación sublime", "type": "pocion", "note": "Poción de vida." },
-        { "name": "Brilliant Wizard Oil", "nameEs": null, "type": "arma", "note": "Aceite para el arma." },
-        { "name": "Mana Ruby", "nameEs": "Rubí de maná", "type": "otro", "note": "Úsalo bajo 80 % de maná." },
-        { "name": "Scroll of Cat Familiar", "nameEs": null, "type": "otro", "note": "Pergamino listado por la guía." },
-        { "name": "Scroll of Protection IV", "nameEs": null, "type": "otro", "note": "Pergamino listado por la guía." },
-        { "name": "Scroll of Imbue Greater Frost", "nameEs": null, "type": "otro", "note": "Pergamino de imbuir sugerido para Frost." }
+        {
+          "name": "Flask of Supreme Power",
+          "nameEs": "Frasco de poder supremo",
+          "type": "frasco",
+          "note": "Frasco recomendado."
+        },
+        {
+          "name": "Greater Arcane Elixir",
+          "nameEs": "Elixir Arcano superior",
+          "type": "elixir",
+          "note": "Daño con hechizos; los elixires se acumulan según la guía."
+        },
+        {
+          "name": "Greater Mageblood Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Regeneración de maná."
+        },
+        {
+          "name": "Elixir of Sages",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Elixir adicional listado por la guía."
+        },
+        {
+          "name": "Elixir of Greater Fortitude",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Opción defensiva."
+        },
+        {
+          "name": "Baked Salmon",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Comida recomendada."
+        },
+        {
+          "name": "Major Spellblasting Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción de daño."
+        },
+        {
+          "name": "Major Mana Potion",
+          "nameEs": "Poción de maná sublime",
+          "type": "pocion",
+          "note": "Poción de maná."
+        },
+        {
+          "name": "Major Healing Potion",
+          "nameEs": "Poción de sanación sublime",
+          "type": "pocion",
+          "note": "Poción de vida."
+        },
+        {
+          "name": "Brilliant Wizard Oil",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Aceite para el arma."
+        },
+        {
+          "name": "Mana Ruby",
+          "nameEs": "Rubí de maná",
+          "type": "otro",
+          "note": "Úsalo bajo 80 % de maná."
+        },
+        {
+          "name": "Scroll of Cat Familiar",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Pergamino listado por la guía."
+        },
+        {
+          "name": "Scroll of Protection IV",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Pergamino listado por la guía."
+        },
+        {
+          "name": "Scroll of Imbue Greater Frost",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Pergamino de imbuir sugerido para Frost."
+        }
       ],
       "sources": [
         "https://www.method.gg/wow-forever/class-guides/frost-mage/talents",

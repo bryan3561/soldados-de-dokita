@@ -388,3 +388,22 @@ tbody tr:hover { background: rgb(255 255 255 / .03); }
 }
 .talent.open img { filter: brightness(.8); }
 @media (max-width: 1100px) { .calc-bar { position: static; } }
+
+/* ---------- Builds por spec ---------- */
+.builds { display: grid; gap: var(--gap); }
+.builds h4 { font-size: 1.1rem; color: var(--soft); }
+.build { background: var(--paper); border-inline-start: 3px solid var(--c, var(--teal)); padding: 1rem 1.2rem; display: grid; gap: 1rem; min-inline-size: 0; }
+.build > header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1rem; }
+.build h5 { font-family: var(--display); font-size: 1.25rem; text-transform: uppercase; letter-spacing: .03em; }
+.build h5 span { color: var(--teal); margin-inline-start: .5em; font-variant-numeric: tabular-nums; }
+.build-trees { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1rem 1.5rem; }
+.build-trees .bt { font-family: var(--display); text-transform: uppercase; letter-spacing: .05em; color: var(--soft); border-block-end: 1px solid var(--line); padding-block-end: .3rem; margin-block-end: .4rem; display: flex; justify-content: space-between; }
+.build-trees .bt strong { color: var(--ink); }
+.build-trees ul { list-style: none; padding: 0; margin: 0; }
+.build-trees li { display: flex; justify-content: space-between; gap: 1rem; font-size: .95rem; padding-block: .12rem; }
+.build-trees li span { color: var(--soft); font-variant-numeric: tabular-nums; }
+.presets { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-block-end: var(--gap); }
+.presets > span { font-family: var(--display); text-transform: uppercase; letter-spacing: .06em; color: var(--soft); margin-inline-end: .4rem; }
+.presets a { font-family: var(--display); font-size: .85rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; text-decoration: none; padding: .45em .8em; background: var(--panel); color: var(--ink); border-inline-start: 2px solid var(--c); }
+.presets a:hover { color: var(--c); }
+.presets small { color: var(--teal); margin-inline-start: .3em; font-variant-numeric: tabular-nums; }

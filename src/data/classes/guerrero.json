@@ -3,7 +3,10 @@
   "name": "Guerrero",
   "nameEn": "Warrior",
   "summary": "El Guerrero de Forever sigue siendo la clase de placas que tanquea con escudo o pega cuerpo a cuerpo con Arms y Fury, pero su recurso cambió de fondo: la ira ahora está normalizada según la velocidad del arma y ya no crece con el daño del equipo, así que se genera bastante menos que en Classic y hay que administrarla con cuidado. Además recibió habilidades nuevas (Victory Rush, Spearing Strike, Reckless Swings, Tactical Mastery de base), Rend y Deep Wounds ahora pueden ser críticos, y la reducción de armadura sobre el enemigo se acumula menos que antes.",
-  "roles": ["tank", "melee"],
+  "roles": [
+    "tank",
+    "melee"
+  ],
   "specs": [
     {
       "slug": "armas",
@@ -15,18 +18,182 @@
       "talents": {
         "notes": "Build de banda 32/18/1 (Arms/Fury/Protection). Se llena casi todo Arms hasta Mortal Strike y se baja en Fury lo suficiente para Enrage, Improved Execute y Reckless Swings; no alcanza para Death Wish sin perder Mortal Strike. Hay dos puntos flexibles: Unbridled Wrath puede cambiarse por Lingering Rage, y Reckless Swings por un punto extra en Improved Bloodrage si todavía no dominas la rotación.",
         "key": [
-          { "name": "Mortal Strike", "nameEs": "Golpe mortal", "why": "Golpe principal de la especialización; desde el 15 de diciembre hace 150% del daño del arma." },
-          { "name": "Bloodthrill", "nameEs": null, "why": "Talento nuevo: Rend tiene probabilidad de habilitar Overpower durante 6 segundos." },
-          { "name": "Improved Overpower", "nameEs": "Abrumar mejorado", "why": "Convierte a Overpower en un botón central de la rotación." },
-          { "name": "Improved Slam", "nameEs": "Embate mejorado", "why": "Reduce el lanzamiento de Slam y evita que reinicie el golpe automático." },
-          { "name": "Spearing Strike", "nameEs": "Lanzazo", "why": "Ataque nuevo de Arms; tras el parche del 15 de diciembre genera ira en vez de costarla y subió mucho en la prioridad." },
-          { "name": "Impale", "nameEs": "Clavar", "why": "Aumenta el daño de los golpes críticos de las habilidades." },
-          { "name": "Sweeping Strikes", "nameEs": "Golpes de barrido", "why": "Base del daño en área a ráfagas: se guarda ira para gastarla mientras está activo." },
-          { "name": "Enrage", "nameEs": "Enfurecer", "why": "Bonificación de daño físico al recibir golpes; se toma bajando por Fury." },
-          { "name": "Reckless Swings", "nameEs": "Golpes temerarios", "why": "Ira extra con reutilización corta; punto flexible porque complica la rotación." }
+          {
+            "name": "Mortal Strike",
+            "nameEs": "Golpe mortal",
+            "why": "Golpe principal de la especialización; desde el 15 de diciembre hace 150% del daño del arma."
+          },
+          {
+            "name": "Bloodthrill",
+            "nameEs": null,
+            "why": "Talento nuevo: Rend tiene probabilidad de habilitar Overpower durante 6 segundos."
+          },
+          {
+            "name": "Improved Overpower",
+            "nameEs": "Abrumar mejorado",
+            "why": "Convierte a Overpower en un botón central de la rotación."
+          },
+          {
+            "name": "Improved Slam",
+            "nameEs": "Embate mejorado",
+            "why": "Reduce el lanzamiento de Slam y evita que reinicie el golpe automático."
+          },
+          {
+            "name": "Spearing Strike",
+            "nameEs": "Lanzazo",
+            "why": "Ataque nuevo de Arms; tras el parche del 15 de diciembre genera ira en vez de costarla y subió mucho en la prioridad."
+          },
+          {
+            "name": "Impale",
+            "nameEs": "Clavar",
+            "why": "Aumenta el daño de los golpes críticos de las habilidades."
+          },
+          {
+            "name": "Sweeping Strikes",
+            "nameEs": "Golpes de barrido",
+            "why": "Base del daño en área a ráfagas: se guarda ira para gastarla mientras está activo."
+          },
+          {
+            "name": "Enrage",
+            "nameEs": "Enfurecer",
+            "why": "Bonificación de daño físico al recibir golpes; se toma bajando por Fury."
+          },
+          {
+            "name": "Reckless Swings",
+            "nameEs": "Golpes temerarios",
+            "why": "Ira extra con reutilización corta; punto flexible porque complica la rotación."
+          }
         ],
         "calculatorUrl": "https://www.wowhead.com/forever/talent-calc/warrior/vgakgd30303213132215201-05050005012-1_t0/0ACFEHgMKpNQRt2a1B0j1DHkM",
-        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/warrior/arms/talent-builds-pve-dps"
+        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/warrior/arms/talent-builds-pve-dps",
+        "builds": [
+          {
+            "name": "Build estándar",
+            "split": "32/18/1",
+            "hash": "30303213132215201-05050005012-1",
+            "trees": [
+              {
+                "tree": "Arms",
+                "points": 32,
+                "talents": [
+                  {
+                    "name": "Improved Heroic Strike",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Improved Rend",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Improved Tactical Mastery",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Improved Overpower",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Anger Management",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Deep Wounds",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Spearing Strike",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Two-Handed Weapon Specialization",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Impale",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Bloodthrill",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Sweeping Strikes",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Weaponmaster",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Slam",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Mortal Strike",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Fury",
+                "points": 18,
+                "talents": [
+                  {
+                    "name": "Cruelty",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Unbridled Wrath",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Enrage",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Reckless Swings",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Improved Execute",
+                    "rank": 2,
+                    "max": 2
+                  }
+                ]
+              },
+              {
+                "tree": "Protection",
+                "points": 1,
+                "talents": [
+                  {
+                    "name": "Improved Bloodrage",
+                    "rank": 1,
+                    "max": 2
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/arms-warrior/"
+          }
+        ]
       },
       "rotation": [
         "Mantén Battle Shout (lánzalo antes del combate).",
@@ -52,16 +219,66 @@
         "Golpe por encima de 8%"
       ],
       "consumables": [
-        { "name": "Flask of the Titans", "nameEs": "Frasco de los Titanes", "type": "frasco", "note": "Es el único frasco que lista la guía de Wowhead para Arms (vida)." },
-        { "name": "Juju Power", "nameEs": "Poder juju", "type": "elixir", "note": "Fuerza. Sobrescribe a Elixir of Greater Strength, no se acumulan." },
-        { "name": "Elixir of the Mongoose", "nameEs": "Elixir de la mangosta", "type": "elixir", "note": "Agilidad y crítico. El crítico no se acumula con Elixir of the Grizzly." },
-        { "name": "Juju Might", "nameEs": "Poderío juju", "type": "elixir", "note": "Poder de ataque. Alternativa: Winterfall Firewater." },
-        { "name": "Elixir of Minor Force", "nameEs": "Elixir de fuerza menor", "type": "elixir", "note": "Bonificación de daño físico." },
-        { "name": "Elixir of the Phalanx", "nameEs": "Elixir de la falange", "type": "elixir", "note": "Vida y armadura; optimización menor." },
-        { "name": "R.O.I.D.S.", "nameEs": "R.O.I.D.S.", "type": "otro", "note": "Consumible de las Tierras Devastadas (solo uno a la vez). Alternativa: Ground Scorpok Assay." },
-        { "name": "Smoked Desert Dumplings", "nameEs": "Bolas de masa del desierto ahumadas", "type": "comida", "note": "Comida de fuerza. Alternativas: Bear Bruscitti o Steaming Stag Steak." },
-        { "name": "Dragonbreath Chili", "nameEs": "Ají aliento de dragón", "type": "comida", "note": "Efecto adicional de daño de fuego que escala con poder con hechizos." },
-        { "name": "Dense Weightstone", "nameEs": "Piedrafuerte densa", "type": "arma", "note": "Para mazas; con armas de filo usa Dense Sharpening Stone." }
+        {
+          "name": "Flask of the Titans",
+          "nameEs": "Frasco de los Titanes",
+          "type": "frasco",
+          "note": "Es el único frasco que lista la guía de Wowhead para Arms (vida)."
+        },
+        {
+          "name": "Juju Power",
+          "nameEs": "Poder juju",
+          "type": "elixir",
+          "note": "Fuerza. Sobrescribe a Elixir of Greater Strength, no se acumulan."
+        },
+        {
+          "name": "Elixir of the Mongoose",
+          "nameEs": "Elixir de la mangosta",
+          "type": "elixir",
+          "note": "Agilidad y crítico. El crítico no se acumula con Elixir of the Grizzly."
+        },
+        {
+          "name": "Juju Might",
+          "nameEs": "Poderío juju",
+          "type": "elixir",
+          "note": "Poder de ataque. Alternativa: Winterfall Firewater."
+        },
+        {
+          "name": "Elixir of Minor Force",
+          "nameEs": "Elixir de fuerza menor",
+          "type": "elixir",
+          "note": "Bonificación de daño físico."
+        },
+        {
+          "name": "Elixir of the Phalanx",
+          "nameEs": "Elixir de la falange",
+          "type": "elixir",
+          "note": "Vida y armadura; optimización menor."
+        },
+        {
+          "name": "R.O.I.D.S.",
+          "nameEs": "R.O.I.D.S.",
+          "type": "otro",
+          "note": "Consumible de las Tierras Devastadas (solo uno a la vez). Alternativa: Ground Scorpok Assay."
+        },
+        {
+          "name": "Smoked Desert Dumplings",
+          "nameEs": "Bolas de masa del desierto ahumadas",
+          "type": "comida",
+          "note": "Comida de fuerza. Alternativas: Bear Bruscitti o Steaming Stag Steak."
+        },
+        {
+          "name": "Dragonbreath Chili",
+          "nameEs": "Ají aliento de dragón",
+          "type": "comida",
+          "note": "Efecto adicional de daño de fuego que escala con poder con hechizos."
+        },
+        {
+          "name": "Dense Weightstone",
+          "nameEs": "Piedrafuerte densa",
+          "type": "arma",
+          "note": "Para mazas; con armas de filo usa Dense Sharpening Stone."
+        }
       ],
       "sources": [
         "https://www.wowhead.com/forever/guide/classes/warrior/arms/overview-pve-dps",
@@ -82,18 +299,171 @@
       "talents": {
         "notes": "Build de banda 17/34/0. En Fury se toman los tres pilares (Death Wish, Bloodthirst y Flurry) y Enrage a 4/5; los 17 puntos de Arms van a Improved Tactical Mastery, Improved Overpower e Impale. Existe una variante 20/31/0 para Fury con arma a dos manos, que según la guía solo compite si tienes el arma Destiny. El equipo que logró el primer clear mundial usó 17/34/0.",
         "key": [
-          { "name": "Bloodthirst", "nameEs": "Sed de sangre", "why": "Ataque instantáneo principal; en Forever suma daño fijo por rango." },
-          { "name": "Death Wish", "nameEs": "Deseo de la Muerte", "why": "Reutilización de 3 minutos: +20% de daño durante 30 segundos." },
-          { "name": "Flurry", "nameEs": "Aluvión", "why": "Velocidad de ataque tras un crítico; más golpes y más ira." },
-          { "name": "Impale", "nameEs": "Clavar", "why": "Sube el daño de los críticos de habilidades." },
-          { "name": "Improved Overpower", "nameEs": "Abrumar mejorado", "why": "Hace rentable Overpower cuando falta ira." },
-          { "name": "Improved Tactical Mastery", "nameEs": "Maestría táctica mejorada", "why": "Conserva más ira al cambiar de actitud." },
-          { "name": "Enrage", "nameEs": "Enfurecer", "why": "Ahora se activa con cualquier golpe recibido (y con más fuerza si es crítico); rehecho el 15 de diciembre." },
-          { "name": "Furious Precision", "nameEs": null, "why": "Talento nuevo: índice de golpe extra para la mano secundaria." },
-          { "name": "Reckless Swings", "nameEs": "Golpes temerarios", "why": "Talento nuevo que da ira extra con reutilización corta." }
+          {
+            "name": "Bloodthirst",
+            "nameEs": "Sed de sangre",
+            "why": "Ataque instantáneo principal; en Forever suma daño fijo por rango."
+          },
+          {
+            "name": "Death Wish",
+            "nameEs": "Deseo de la Muerte",
+            "why": "Reutilización de 3 minutos: +20% de daño durante 30 segundos."
+          },
+          {
+            "name": "Flurry",
+            "nameEs": "Aluvión",
+            "why": "Velocidad de ataque tras un crítico; más golpes y más ira."
+          },
+          {
+            "name": "Impale",
+            "nameEs": "Clavar",
+            "why": "Sube el daño de los críticos de habilidades."
+          },
+          {
+            "name": "Improved Overpower",
+            "nameEs": "Abrumar mejorado",
+            "why": "Hace rentable Overpower cuando falta ira."
+          },
+          {
+            "name": "Improved Tactical Mastery",
+            "nameEs": "Maestría táctica mejorada",
+            "why": "Conserva más ira al cambiar de actitud."
+          },
+          {
+            "name": "Enrage",
+            "nameEs": "Enfurecer",
+            "why": "Ahora se activa con cualquier golpe recibido (y con más fuerza si es crítico); rehecho el 15 de diciembre."
+          },
+          {
+            "name": "Furious Precision",
+            "nameEs": null,
+            "why": "Talento nuevo: índice de golpe extra para la mano secundaria."
+          },
+          {
+            "name": "Reckless Swings",
+            "nameEs": "Golpes temerarios",
+            "why": "Talento nuevo que da ira extra con reutilización corta."
+          }
         ],
         "calculatorUrl": "https://www.wowhead.com/forever/talent-calc/warrior/vgakgd30303213002-050530045122100231_t0/0CaaEafHgfM1BDEhhJkMpNSTvhh",
-        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/warrior/fury/talent-builds-pve-dps"
+        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/warrior/fury/talent-builds-pve-dps",
+        "builds": [
+          {
+            "name": "Build estándar",
+            "split": "18/33/0",
+            "hash": "30303213102-050530055120100231",
+            "trees": [
+              {
+                "tree": "Arms",
+                "points": 18,
+                "talents": [
+                  {
+                    "name": "Improved Heroic Strike",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Improved Rend",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Improved Tactical Mastery",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Improved Overpower",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Anger Management",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Deep Wounds",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Spearing Strike",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Impale",
+                    "rank": 2,
+                    "max": 2
+                  }
+                ]
+              },
+              {
+                "tree": "Fury",
+                "points": 33,
+                "talents": [
+                  {
+                    "name": "Cruelty",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Unbridled Wrath",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Furious Precision",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Enrage",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Dual Wield Specialization",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Reckless Swings",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Improved Execute",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Death Wish",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Improved Whirlwind",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Flurry",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Bloodthirst",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/fury-warrior/"
+          }
+        ]
       },
       "rotation": [
         "Mantén Battle Shout.",
@@ -116,19 +486,84 @@
         "Aguante"
       ],
       "consumables": [
-        { "name": "Flask of Natural Aggression", "nameEs": "Frasco de agresividad natural", "type": "frasco", "note": "Frasco recomendado para Fury." },
-        { "name": "Juju Power", "nameEs": "Poder juju", "type": "elixir", "note": "Fuerza." },
-        { "name": "Elixir of the Mongoose", "nameEs": "Elixir de la mangosta", "type": "elixir", "note": "Agilidad y crítico." },
-        { "name": "Juju Might", "nameEs": "Poderío juju", "type": "elixir", "note": "Poder de ataque." },
-        { "name": "Elixir of Minor Force", "nameEs": "Elixir de fuerza menor", "type": "elixir", "note": "Daño físico." },
-        { "name": "Elixir of the Phalanx", "nameEs": "Elixir de la falange", "type": "elixir", "note": "Vida y armadura." },
-        { "name": "R.O.I.D.S.", "nameEs": "R.O.I.D.S.", "type": "otro", "note": "Consumible único de las Tierras Devastadas." },
-        { "name": "Mighty Rage Potion", "nameEs": "Poción de ira poderosa", "type": "pocion", "note": "Poción de combate." },
-        { "name": "Dense Sharpening Stone", "nameEs": "Piedra de afilar densa", "type": "arma", "note": "Para armas de filo; con mazas usa Dense Weightstone." },
-        { "name": "Smoked Desert Dumplings", "nameEs": "Bolas de masa del desierto ahumadas", "type": "comida", "note": "Alternativas: Steaming Stag Steak o Bear Bruscitti." },
-        { "name": "Dragonbreath Chili", "nameEs": "Ají aliento de dragón", "type": "comida", "note": "Efecto de comida adicional." },
-        { "name": "Goblin Sapper Charge", "nameEs": "Carga de zapador goblin", "type": "otro", "note": "Ingeniería, junto con Dense Dynamite, para daño en área." },
-        { "name": "Whipper Root Tuber", "nameEs": "Tubérculo de blancoria", "type": "otro", "note": "Recuperación de vida de emergencia." }
+        {
+          "name": "Flask of Natural Aggression",
+          "nameEs": "Frasco de agresividad natural",
+          "type": "frasco",
+          "note": "Frasco recomendado para Fury."
+        },
+        {
+          "name": "Juju Power",
+          "nameEs": "Poder juju",
+          "type": "elixir",
+          "note": "Fuerza."
+        },
+        {
+          "name": "Elixir of the Mongoose",
+          "nameEs": "Elixir de la mangosta",
+          "type": "elixir",
+          "note": "Agilidad y crítico."
+        },
+        {
+          "name": "Juju Might",
+          "nameEs": "Poderío juju",
+          "type": "elixir",
+          "note": "Poder de ataque."
+        },
+        {
+          "name": "Elixir of Minor Force",
+          "nameEs": "Elixir de fuerza menor",
+          "type": "elixir",
+          "note": "Daño físico."
+        },
+        {
+          "name": "Elixir of the Phalanx",
+          "nameEs": "Elixir de la falange",
+          "type": "elixir",
+          "note": "Vida y armadura."
+        },
+        {
+          "name": "R.O.I.D.S.",
+          "nameEs": "R.O.I.D.S.",
+          "type": "otro",
+          "note": "Consumible único de las Tierras Devastadas."
+        },
+        {
+          "name": "Mighty Rage Potion",
+          "nameEs": "Poción de ira poderosa",
+          "type": "pocion",
+          "note": "Poción de combate."
+        },
+        {
+          "name": "Dense Sharpening Stone",
+          "nameEs": "Piedra de afilar densa",
+          "type": "arma",
+          "note": "Para armas de filo; con mazas usa Dense Weightstone."
+        },
+        {
+          "name": "Smoked Desert Dumplings",
+          "nameEs": "Bolas de masa del desierto ahumadas",
+          "type": "comida",
+          "note": "Alternativas: Steaming Stag Steak o Bear Bruscitti."
+        },
+        {
+          "name": "Dragonbreath Chili",
+          "nameEs": "Ají aliento de dragón",
+          "type": "comida",
+          "note": "Efecto de comida adicional."
+        },
+        {
+          "name": "Goblin Sapper Charge",
+          "nameEs": "Carga de zapador goblin",
+          "type": "otro",
+          "note": "Ingeniería, junto con Dense Dynamite, para daño en área."
+        },
+        {
+          "name": "Whipper Root Tuber",
+          "nameEs": "Tubérculo de blancoria",
+          "type": "otro",
+          "note": "Recuperación de vida de emergencia."
+        }
       ],
       "sources": [
         "https://www.wowhead.com/forever/guide/classes/warrior/fury/overview-pve-dps",
@@ -149,17 +584,157 @@
       "talents": {
         "notes": "Build estándar 4/15/32: Protection casi completa con Shield Slam, Last Stand, Anticipation y Focused Rage, 15 puntos en Fury para Enrage a 5/5 y 4 puntos en Arms para Deflection. Se saltan los talentos de reducción de coste de ira (Improved Thunder Clap, Improved Bloodrage, Improved Sunder Armor) porque con la ira que entra en banda aportan poco. Alternativas de la misma guía: build Impale 17/2/32 (escala mejor con Impale y Deep Wounds) y Fury-Prot 3/31/17. En el primer clear mundial se usó 3/16/32, con 4/15/32 como variante.",
         "key": [
-          { "name": "Shield Slam", "nameEs": null, "why": "Golpe de amenaza de alta prioridad." },
-          { "name": "Last Stand", "nameEs": null, "why": "Reutilización defensiva de emergencia." },
-          { "name": "Focused Rage", "nameEs": null, "why": "La única reducción de coste que la guía considera muy valiosa para daño y amenaza." },
-          { "name": "Anticipation", "nameEs": null, "why": "Defensa; se usa completo, aunque depende del equipo y del ajuste del contenido." },
-          { "name": "Enrage", "nameEs": "Enfurecer", "why": "Alrededor de 67% de actividad contra un objetivo y casi permanente contra dos o más." },
-          { "name": "Deflection", "nameEs": "Desvío", "why": "La guía lo considera de los puntos más efectivos; compite con Improved Heroic Strike según preferencia." },
-          { "name": "Impale", "nameEs": "Clavar", "why": "Solo en la variante 17/2/32, junto con Deep Wounds, para escalar mejor con los beneficios de banda." },
-          { "name": "Reckless Swings", "nameEs": "Golpes temerarios", "why": "Punto opcional para generar ira cuando no estás tanqueando; cuesta vida." }
+          {
+            "name": "Shield Slam",
+            "nameEs": null,
+            "why": "Golpe de amenaza de alta prioridad."
+          },
+          {
+            "name": "Last Stand",
+            "nameEs": null,
+            "why": "Reutilización defensiva de emergencia."
+          },
+          {
+            "name": "Focused Rage",
+            "nameEs": null,
+            "why": "La única reducción de coste que la guía considera muy valiosa para daño y amenaza."
+          },
+          {
+            "name": "Anticipation",
+            "nameEs": null,
+            "why": "Defensa; se usa completo, aunque depende del equipo y del ajuste del contenido."
+          },
+          {
+            "name": "Enrage",
+            "nameEs": "Enfurecer",
+            "why": "Alrededor de 67% de actividad contra un objetivo y casi permanente contra dos o más."
+          },
+          {
+            "name": "Deflection",
+            "nameEs": "Desvío",
+            "why": "La guía lo considera de los puntos más efectivos; compite con Improved Heroic Strike según preferencia."
+          },
+          {
+            "name": "Impale",
+            "nameEs": "Clavar",
+            "why": "Solo en la variante 17/2/32, junto con Deep Wounds, para escalar mejor con los beneficios de banda."
+          },
+          {
+            "name": "Reckless Swings",
+            "nameEs": "Golpes temerarios",
+            "why": "Punto opcional para generar ira cuando no estás tanqueando; cuesta vida."
+          }
         ],
         "calculatorUrl": "https://www.wowhead.com/forever/talent-calc/warrior/vgakgd04-05050005-050530120301021351_t0/2BEddHgKndddQrssTv1BDH0bbbb2s",
-        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/warrior/protection/talent-builds-pve-tank"
+        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/warrior/protection/talent-builds-pve-tank",
+        "builds": [
+          {
+            "name": "Build estándar",
+            "split": "4/15/32",
+            "hash": "04-05050005-050530120301021351",
+            "trees": [
+              {
+                "tree": "Arms",
+                "points": 4,
+                "talents": [
+                  {
+                    "name": "Deflection",
+                    "rank": 4,
+                    "max": 5
+                  }
+                ]
+              },
+              {
+                "tree": "Fury",
+                "points": 15,
+                "talents": [
+                  {
+                    "name": "Cruelty",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Unbridled Wrath",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Enrage",
+                    "rank": 5,
+                    "max": 5
+                  }
+                ]
+              },
+              {
+                "tree": "Protection",
+                "points": 32,
+                "talents": [
+                  {
+                    "name": "Shield Specialization",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Anticipation",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Revenge",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Last Stand",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Master of Defense",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Defiance",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Vanguard",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Improved Shield Wall",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Concussion Blow",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Focused Rage",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Bastion",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Shield Slam",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/protection-warrior/"
+          }
+        ]
       },
       "rotation": [
         "Shield Block (no usa el tiempo de reutilización global).",
@@ -189,20 +764,90 @@
         "Defensa hasta 440"
       ],
       "consumables": [
-        { "name": "Flask of the Titans", "nameEs": "Frasco de los Titanes", "type": "frasco", "note": "Opción de vida." },
-        { "name": "Flask of Natural Precision", "nameEs": null, "type": "frasco", "note": "Aguante y pericia; muy fuerte antes de alcanzar el tope blando de pericia (6.5%)." },
-        { "name": "Flask of Chromatic Resistance", "nameEs": null, "type": "frasco", "note": "Para peleas con mucho daño mágico." },
-        { "name": "Elixir of the Phalanx", "nameEs": "Elixir de la falange", "type": "elixir", "note": "Vida y armadura." },
-        { "name": "Elixir of the Mongoose", "nameEs": "Elixir de la mangosta", "type": "elixir", "note": "Agilidad y crítico." },
-        { "name": "Juju Power", "nameEs": "Poder juju", "type": "elixir", "note": "Fuerza." },
-        { "name": "Juju Might", "nameEs": "Poderío juju", "type": "elixir", "note": "Poder de ataque." },
-        { "name": "Gift of Arthas", "nameEs": null, "type": "elixir", "note": "Aumenta el daño que recibe el enemigo que te golpea." },
-        { "name": "Elixir of Minor Force", "nameEs": "Elixir de fuerza menor", "type": "elixir", "note": "Daño físico." },
-        { "name": "Troll's Blood Elixir", "nameEs": null, "type": "elixir", "note": "Regeneración de vida." },
-        { "name": "Clam Linguine", "nameEs": null, "type": "comida", "note": "Comida de aguante. Alternativa: Savory Turtle Stew." },
-        { "name": "Bear Bruscitti", "nameEs": "Bruscitti de oso", "type": "comida", "note": "Comida de fuerza si priorizas amenaza. Alternativa: Steaming Stag Steak." },
-        { "name": "Dragonbreath Chili", "nameEs": "Ají aliento de dragón", "type": "comida", "note": "Efecto adicional de daño de fuego." },
-        { "name": "Elemental Sharpening Stone", "nameEs": null, "type": "arma", "note": "Mejora de arma para daño y amenaza. Alternativa: Dense Sharpening Stone o Dense Weightstone." }
+        {
+          "name": "Flask of the Titans",
+          "nameEs": "Frasco de los Titanes",
+          "type": "frasco",
+          "note": "Opción de vida."
+        },
+        {
+          "name": "Flask of Natural Precision",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Aguante y pericia; muy fuerte antes de alcanzar el tope blando de pericia (6.5%)."
+        },
+        {
+          "name": "Flask of Chromatic Resistance",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Para peleas con mucho daño mágico."
+        },
+        {
+          "name": "Elixir of the Phalanx",
+          "nameEs": "Elixir de la falange",
+          "type": "elixir",
+          "note": "Vida y armadura."
+        },
+        {
+          "name": "Elixir of the Mongoose",
+          "nameEs": "Elixir de la mangosta",
+          "type": "elixir",
+          "note": "Agilidad y crítico."
+        },
+        {
+          "name": "Juju Power",
+          "nameEs": "Poder juju",
+          "type": "elixir",
+          "note": "Fuerza."
+        },
+        {
+          "name": "Juju Might",
+          "nameEs": "Poderío juju",
+          "type": "elixir",
+          "note": "Poder de ataque."
+        },
+        {
+          "name": "Gift of Arthas",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Aumenta el daño que recibe el enemigo que te golpea."
+        },
+        {
+          "name": "Elixir of Minor Force",
+          "nameEs": "Elixir de fuerza menor",
+          "type": "elixir",
+          "note": "Daño físico."
+        },
+        {
+          "name": "Troll's Blood Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Regeneración de vida."
+        },
+        {
+          "name": "Clam Linguine",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Comida de aguante. Alternativa: Savory Turtle Stew."
+        },
+        {
+          "name": "Bear Bruscitti",
+          "nameEs": "Bruscitti de oso",
+          "type": "comida",
+          "note": "Comida de fuerza si priorizas amenaza. Alternativa: Steaming Stag Steak."
+        },
+        {
+          "name": "Dragonbreath Chili",
+          "nameEs": "Ají aliento de dragón",
+          "type": "comida",
+          "note": "Efecto adicional de daño de fuego."
+        },
+        {
+          "name": "Elemental Sharpening Stone",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Mejora de arma para daño y amenaza. Alternativa: Dense Sharpening Stone o Dense Weightstone."
+        }
       ],
       "sources": [
         "https://www.wowhead.com/forever/guide/classes/warrior/protection/talent-builds-pve-tank",

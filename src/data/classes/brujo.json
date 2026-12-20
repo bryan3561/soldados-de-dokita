@@ -3,7 +3,9 @@
   "name": "Brujo",
   "nameEn": "Warlock",
   "summary": "En Forever el brujo conserva su identidad de lanzador con maldiciones, efectos de daño en el tiempo y demonios, pero con herramientas nuevas: Affliction canaliza Wrack para acelerar sus efectos periódicos, Demonology juega con Decimation y Soul Fire, y Destruction suma Incinerate, Conflagrate que no consume Immolate y Bane of Havoc para dañar a dos objetivos. Frente a Classic, las mascotas escalan distinto con el Aguante del brujo, las Spellstone solo aumentan el daño de Sombras y hay una categoría de hechizos Bane (Agony, Doom, Havoc).",
-  "roles": ["ranged"],
+  "roles": [
+    "ranged"
+  ],
   "specs": [
     {
       "slug": "afliccion",
@@ -15,19 +17,172 @@
       "talents": {
         "notes": "Method describe dos builds de nivel 60 sin publicar el reparto exacto de puntos. La build de Wrack (con bajada a Demonology) potencia Wrack con Soul Siphon, Shadow Mastery y Malevolence, y sacrifica al Imp para ganar 15 % de daño de Sombras; la guía la considera la mejor para un solo objetivo y algo más resistente. La build Shadow Mastery/Ruin baja a Destruction (Bane, Improved Shadow Bolt, Cataclysm, Ruin, Agonizing Flames) para convertir Shadow Bolt en una parte grande del daño. En ambas, Improved Corruption 5/5 vuelve instantánea Corruption y Suppression se conserva por la reducción de amenaza. El enlace es la calculadora general, no una build precargada.",
         "key": [
-          { "name": "Wrack", "nameEs": null, "why": "Canalización nueva de Forever: daño de Sombras cada segundo durante 6 s y, mientras se canaliza, Siphon Life, Corruption y Bane of Agony hacen su daño periódico 100 % más rápido." },
-          { "name": "Soul Siphon", "nameEs": null, "why": "Aumenta Drain Life, Drain Soul y Wrack 4/8/12 % por cada Corruption, Siphon Life o Bane of Agony activo en el objetivo (máximo 36 %)." },
-          { "name": "Shadow Mastery", "nameEs": "Maestría de las Sombras", "why": "Aumento directo del daño de Sombras." },
-          { "name": "Malevolence", "nameEs": null, "why": "Potencia Wrack y Shadow Bolt en ambas builds." },
-          { "name": "Improved Corruption", "nameEs": "Corrupción mejorada", "why": "Con 5/5 Corruption es instantánea, clave en peleas con varios objetivos." },
-          { "name": "Nightfall", "nameEs": "Ocaso", "why": "Otorga Shadow Bolt instantáneos que tienen prioridad en la rotación." },
-          { "name": "Improved Shadow Bolt", "nameEs": null, "why": "Aumenta el daño cuando Shadow Bolt hace crítico, incluidos los de Nightfall." },
-          { "name": "Suppression", "nameEs": "Supresión", "why": "Reduce la amenaza; la guía recomienda mantenerlo incluso con el tope de golpe." },
-          { "name": "Demonic Sacrifice", "nameEs": "Sacrificio demoníaco", "why": "En la build de Wrack se sacrifica al Imp para obtener 15 % de daño de Sombras." },
-          { "name": "Ruin", "nameEs": "Ruina", "why": "Mayor daño crítico en la build Shadow Mastery/Ruin." }
+          {
+            "name": "Wrack",
+            "nameEs": null,
+            "why": "Canalización nueva de Forever: daño de Sombras cada segundo durante 6 s y, mientras se canaliza, Siphon Life, Corruption y Bane of Agony hacen su daño periódico 100 % más rápido."
+          },
+          {
+            "name": "Soul Siphon",
+            "nameEs": null,
+            "why": "Aumenta Drain Life, Drain Soul y Wrack 4/8/12 % por cada Corruption, Siphon Life o Bane of Agony activo en el objetivo (máximo 36 %)."
+          },
+          {
+            "name": "Shadow Mastery",
+            "nameEs": "Maestría de las Sombras",
+            "why": "Aumento directo del daño de Sombras."
+          },
+          {
+            "name": "Malevolence",
+            "nameEs": null,
+            "why": "Potencia Wrack y Shadow Bolt en ambas builds."
+          },
+          {
+            "name": "Improved Corruption",
+            "nameEs": "Corrupción mejorada",
+            "why": "Con 5/5 Corruption es instantánea, clave en peleas con varios objetivos."
+          },
+          {
+            "name": "Nightfall",
+            "nameEs": "Ocaso",
+            "why": "Otorga Shadow Bolt instantáneos que tienen prioridad en la rotación."
+          },
+          {
+            "name": "Improved Shadow Bolt",
+            "nameEs": null,
+            "why": "Aumenta el daño cuando Shadow Bolt hace crítico, incluidos los de Nightfall."
+          },
+          {
+            "name": "Suppression",
+            "nameEs": "Supresión",
+            "why": "Reduce la amenaza; la guía recomienda mantenerlo incluso con el tope de golpe."
+          },
+          {
+            "name": "Demonic Sacrifice",
+            "nameEs": "Sacrificio demoníaco",
+            "why": "En la build de Wrack se sacrifica al Imp para obtener 15 % de daño de Sombras."
+          },
+          {
+            "name": "Ruin",
+            "nameEs": "Ruina",
+            "why": "Mayor daño crítico en la build Shadow Mastery/Ruin."
+          }
         ],
         "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
-        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/affliction-warlock/talents"
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/affliction-warlock/talents",
+        "builds": [
+          {
+            "name": "Build estándar",
+            "split": "35/11/5",
+            "hash": "25500020135201351-0050203001-05",
+            "trees": [
+              {
+                "tree": "Affliction",
+                "points": 35,
+                "talents": [
+                  {
+                    "name": "Improved Life Tap",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Suppression",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Corruption",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Bane of Agony",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Amplify Curse",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Pandemic",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Malevolence",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Nightfall",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Siphon Life",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Soul Siphon",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Shadow Mastery",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Wrack",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Demonology",
+                "points": 11,
+                "talents": [
+                  {
+                    "name": "Demonic Embrace",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Demonic Aegis",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Fel Vitality",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Demonic Sacrifice",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Destruction",
+                "points": 5,
+                "talents": [
+                  {
+                    "name": "Improved Shadow Bolt",
+                    "rank": 5,
+                    "max": 5
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/affliction-warlock/"
+          }
+        ]
       },
       "rotation": [
         "Envía a la mascota a atacar y aplica la maldición que te asignó la banda.",
@@ -52,18 +207,78 @@
         "Espíritu"
       ],
       "consumables": [
-        { "name": "Flask of Natural Aggression", "nameEs": null, "type": "frasco", "note": "El mejor frasco para Hyjal Summit y Barrow Deeps según Method." },
-        { "name": "Flask of Supreme Power", "nameEs": "Frasco de poder supremo", "type": "frasco", "note": "Para el resto de bandas y contenido." },
-        { "name": "Elixir of Shadow Power", "nameEs": "Elixir de poder de las Sombras", "type": "elixir", "note": "Daño de Sombras." },
-        { "name": "Greater Arcane Elixir", "nameEs": "Elixir Arcano superior", "type": "elixir", "note": "Daño con hechizos." },
-        { "name": "Baked Salmon", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
-        { "name": "Lobster Stew", "nameEs": null, "type": "comida", "note": "Alternativa de comida." },
-        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción de daño." },
-        { "name": "Living Action Potion", "nameEs": null, "type": "pocion", "note": "Poción de supervivencia." },
-        { "name": "Major Rejuvenation Potion", "nameEs": null, "type": "pocion", "note": "Poción de supervivencia." },
-        { "name": "Greater Spellstone", "nameEs": null, "type": "arma", "note": "Se aplica al arma antes del combate; en Forever solo aumenta el daño de Sombras." },
-        { "name": "Demonic Rune", "nameEs": "Runa demoníaca", "type": "otro", "note": "Recuperación de maná." },
-        { "name": "Healthstone", "nameEs": "Piedra de salud", "type": "otro", "note": "Prepárala antes del combate; deja también una Soulstone en un sanador." }
+        {
+          "name": "Flask of Natural Aggression",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "El mejor frasco para Hyjal Summit y Barrow Deeps según Method."
+        },
+        {
+          "name": "Flask of Supreme Power",
+          "nameEs": "Frasco de poder supremo",
+          "type": "frasco",
+          "note": "Para el resto de bandas y contenido."
+        },
+        {
+          "name": "Elixir of Shadow Power",
+          "nameEs": "Elixir de poder de las Sombras",
+          "type": "elixir",
+          "note": "Daño de Sombras."
+        },
+        {
+          "name": "Greater Arcane Elixir",
+          "nameEs": "Elixir Arcano superior",
+          "type": "elixir",
+          "note": "Daño con hechizos."
+        },
+        {
+          "name": "Baked Salmon",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Comida recomendada."
+        },
+        {
+          "name": "Lobster Stew",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Alternativa de comida."
+        },
+        {
+          "name": "Major Spellblasting Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción de daño."
+        },
+        {
+          "name": "Living Action Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción de supervivencia."
+        },
+        {
+          "name": "Major Rejuvenation Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción de supervivencia."
+        },
+        {
+          "name": "Greater Spellstone",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Se aplica al arma antes del combate; en Forever solo aumenta el daño de Sombras."
+        },
+        {
+          "name": "Demonic Rune",
+          "nameEs": "Runa demoníaca",
+          "type": "otro",
+          "note": "Recuperación de maná."
+        },
+        {
+          "name": "Healthstone",
+          "nameEs": "Piedra de salud",
+          "type": "otro",
+          "note": "Prepárala antes del combate; deja también una Soulstone en un sanador."
+        }
       ],
       "sources": [
         "https://www.method.gg/wow-forever/class-guides/affliction-warlock/talents",
@@ -84,16 +299,278 @@
       "talents": {
         "notes": "Method presenta tres variantes sin reparto exacto por árbol. Fire Brand usa al Imp, Searing Pain como relleno y Soul Fire con Decimation; la guía la considera algo mejor con equipo inicial. Shadow Brand usa a la Succubus y Shadow Bolt en lugar de Searing Pain, y hoy rinde menos. Execute juega como Shadow Brand hasta 35 % de vida del jefe, momento en que sacrifica a la Succubus e invoca al Imp para obtener Decimation; se espera que mejore con mejor equipo. Suppression (Affliction) es opcional si falta golpe e Improved Sayaad puede cambiarse por Demonic Embrace. El enlace es la calculadora general, no una build precargada.",
         "key": [
-          { "name": "Decimation", "nameEs": null, "why": "Permite lanzar Soul Fire sin gastar fragmentos de alma durante la fase de ejecución." },
-          { "name": "Demonic Brand", "nameEs": null, "why": "Marca que debe mantenerse en el objetivo; en la variante Shadow Brand se renueva con Searing Pain." },
-          { "name": "Demonic Sacrifice", "nameEs": "Sacrificio demoníaco", "why": "Se sacrifica un demonio antes del combate y, en la variante Execute, a la Succubus al llegar a 35 %." },
-          { "name": "Fel Domination", "nameEs": "Dominación vil", "why": "Permite invocar rápido al Imp tras el sacrificio en la variante Execute." },
-          { "name": "Demonic Embrace", "nameEs": "Abrazo demoníaco", "why": "Alternativa defensiva a Improved Sayaad con una pérdida pequeña de daño." },
-          { "name": "Improved Sayaad", "nameEs": null, "why": "La guía lo considera débil porque solo mejora Lash of Pain." },
-          { "name": "Suppression", "nameEs": "Supresión", "why": "Opcional si te cuesta llegar al tope de golpe." }
+          {
+            "name": "Decimation",
+            "nameEs": null,
+            "why": "Permite lanzar Soul Fire sin gastar fragmentos de alma durante la fase de ejecución."
+          },
+          {
+            "name": "Demonic Brand",
+            "nameEs": null,
+            "why": "Marca que debe mantenerse en el objetivo; en la variante Shadow Brand se renueva con Searing Pain."
+          },
+          {
+            "name": "Demonic Sacrifice",
+            "nameEs": "Sacrificio demoníaco",
+            "why": "Se sacrifica un demonio antes del combate y, en la variante Execute, a la Succubus al llegar a 35 %."
+          },
+          {
+            "name": "Fel Domination",
+            "nameEs": "Dominación vil",
+            "why": "Permite invocar rápido al Imp tras el sacrificio en la variante Execute."
+          },
+          {
+            "name": "Demonic Embrace",
+            "nameEs": "Abrazo demoníaco",
+            "why": "Alternativa defensiva a Improved Sayaad con una pérdida pequeña de daño."
+          },
+          {
+            "name": "Improved Sayaad",
+            "nameEs": null,
+            "why": "La guía lo considera débil porque solo mejora Lash of Pain."
+          },
+          {
+            "name": "Suppression",
+            "nameEs": "Supresión",
+            "why": "Opcional si te cuesta llegar al tope de golpe."
+          }
         ],
         "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
-        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/demonology-warlock/talents"
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/demonology-warlock/talents",
+        "builds": [
+          {
+            "name": "Fire Imp",
+            "split": "2/31/18",
+            "hash": "011-0305003201220301351-0050055003",
+            "trees": [
+              {
+                "tree": "Affliction",
+                "points": 2,
+                "talents": [
+                  {
+                    "name": "Suppression",
+                    "rank": 1,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Corruption",
+                    "rank": 1,
+                    "max": 5
+                  }
+                ]
+              },
+              {
+                "tree": "Demonology",
+                "points": 31,
+                "talents": [
+                  {
+                    "name": "Improved Imp",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Unholy Power",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Fel Vitality",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Demonic Energies",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Demonic Sacrifice",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Master Summoner",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Decimation",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Demonic Brand",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Soul Link",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Demonic Knowledge",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Master Demonologist",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Demonic Pact",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Destruction",
+                "points": 18,
+                "talents": [
+                  {
+                    "name": "Bane",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Aftermath",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Ruin",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Agonizing Flames",
+                    "rank": 3,
+                    "max": 3
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/demonology-warlock/"
+          },
+          {
+            "name": "Shadow Succubus",
+            "split": "2/31/18",
+            "hash": "011-0005003231220301351-0550005003",
+            "trees": [
+              {
+                "tree": "Affliction",
+                "points": 2,
+                "talents": [
+                  {
+                    "name": "Suppression",
+                    "rank": 1,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Corruption",
+                    "rank": 1,
+                    "max": 5
+                  }
+                ]
+              },
+              {
+                "tree": "Demonology",
+                "points": 31,
+                "talents": [
+                  {
+                    "name": "Unholy Power",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Fel Vitality",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Demonic Energies",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Improved Sayaad",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Demonic Sacrifice",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Master Summoner",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Decimation",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Demonic Brand",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Soul Link",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Demonic Knowledge",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Master Demonologist",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Demonic Pact",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Destruction",
+                "points": 18,
+                "talents": [
+                  {
+                    "name": "Improved Shadow Bolt",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Bane",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Ruin",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Agonizing Flames",
+                    "rank": 3,
+                    "max": 3
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/demonology-warlock/"
+          }
+        ]
       },
       "rotation": [
         "Bane of Doom si va a durar completo.",
@@ -116,16 +593,66 @@
         "Espíritu"
       ],
       "consumables": [
-        { "name": "Flask of Natural Aggression", "nameEs": null, "type": "frasco", "note": "Recomendado para Hyjal Summit y Barrow Deeps." },
-        { "name": "Flask of Supreme Power", "nameEs": "Frasco de poder supremo", "type": "frasco", "note": "Para el resto de bandas y contenido." },
-        { "name": "Elixir of Shadow Power", "nameEs": "Elixir de poder de las Sombras", "type": "elixir", "note": "Daño de Sombras." },
-        { "name": "Greater Arcane Elixir", "nameEs": "Elixir Arcano superior", "type": "elixir", "note": "Daño con hechizos." },
-        { "name": "Baked Salmon", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
-        { "name": "Lobster Stew", "nameEs": null, "type": "comida", "note": "Alternativa de comida." },
-        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción de daño." },
-        { "name": "Living Action Potion", "nameEs": null, "type": "pocion", "note": "Poción de supervivencia." },
-        { "name": "Major Rejuvenation Potion", "nameEs": null, "type": "pocion", "note": "Poción de supervivencia." },
-        { "name": "Demonic Rune", "nameEs": "Runa demoníaca", "type": "otro", "note": "Recuperación de maná." }
+        {
+          "name": "Flask of Natural Aggression",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Recomendado para Hyjal Summit y Barrow Deeps."
+        },
+        {
+          "name": "Flask of Supreme Power",
+          "nameEs": "Frasco de poder supremo",
+          "type": "frasco",
+          "note": "Para el resto de bandas y contenido."
+        },
+        {
+          "name": "Elixir of Shadow Power",
+          "nameEs": "Elixir de poder de las Sombras",
+          "type": "elixir",
+          "note": "Daño de Sombras."
+        },
+        {
+          "name": "Greater Arcane Elixir",
+          "nameEs": "Elixir Arcano superior",
+          "type": "elixir",
+          "note": "Daño con hechizos."
+        },
+        {
+          "name": "Baked Salmon",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Comida recomendada."
+        },
+        {
+          "name": "Lobster Stew",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Alternativa de comida."
+        },
+        {
+          "name": "Major Spellblasting Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción de daño."
+        },
+        {
+          "name": "Living Action Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción de supervivencia."
+        },
+        {
+          "name": "Major Rejuvenation Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción de supervivencia."
+        },
+        {
+          "name": "Demonic Rune",
+          "nameEs": "Runa demoníaca",
+          "type": "otro",
+          "note": "Recuperación de maná."
+        }
       ],
       "sources": [
         "https://www.method.gg/wow-forever/class-guides/demonology-warlock/talents",
@@ -146,17 +673,156 @@
       "talents": {
         "notes": "Method propone una única build general de PvE para mazmorras y bandas, sin publicar el reparto exacto de puntos. Se apoya en Fire and Brimstone y Ruin para el crítico, Shadow and Flame para que Conflagrate no consuma Immolate, Bane of Havoc para el daño a dos objetivos y Suppression para necesitar menos golpe en el equipo. La guía reconoce que queda algo por detrás de Demonology y Affliction en un solo objetivo. El enlace es la calculadora general, no una build precargada.",
         "key": [
-          { "name": "Fire and Brimstone", "nameEs": null, "why": "Aporta probabilidad de crítico gratuita, una de las bases de la build." },
-          { "name": "Ruin", "nameEs": "Ruina", "why": "Mucho daño adicional porque los hechizos de Destruction hacen crítico con frecuencia." },
-          { "name": "Shadow and Flame", "nameEs": null, "why": "Hace que Conflagrate no consuma Immolate; su bonificación de daño de Fuego o Sombras es 4/8/12/16/20 %." },
-          { "name": "Bane of Havoc", "nameEs": null, "why": "Daño repartido a un segundo objetivo; en área se aplica al objetivo principal con más vida." },
-          { "name": "Conflagrate", "nameEs": "Conflagrar", "why": "Golpe instantáneo que requiere Immolate activo." },
-          { "name": "Incinerate", "nameEs": "Incinerar", "why": "Relleno principal, exclusivo de Destruction." },
-          { "name": "Shadowburn", "nameEs": null, "why": "Golpe instantáneo de la rotación; en mazmorras puede sincronizarse con la muerte del enemigo para no perder el fragmento de alma." },
-          { "name": "Suppression", "nameEs": "Supresión", "why": "Reduce la cantidad de golpe necesaria en el equipo." }
+          {
+            "name": "Fire and Brimstone",
+            "nameEs": null,
+            "why": "Aporta probabilidad de crítico gratuita, una de las bases de la build."
+          },
+          {
+            "name": "Ruin",
+            "nameEs": "Ruina",
+            "why": "Mucho daño adicional porque los hechizos de Destruction hacen crítico con frecuencia."
+          },
+          {
+            "name": "Shadow and Flame",
+            "nameEs": null,
+            "why": "Hace que Conflagrate no consuma Immolate; su bonificación de daño de Fuego o Sombras es 4/8/12/16/20 %."
+          },
+          {
+            "name": "Bane of Havoc",
+            "nameEs": null,
+            "why": "Daño repartido a un segundo objetivo; en área se aplica al objetivo principal con más vida."
+          },
+          {
+            "name": "Conflagrate",
+            "nameEs": "Conflagrar",
+            "why": "Golpe instantáneo que requiere Immolate activo."
+          },
+          {
+            "name": "Incinerate",
+            "nameEs": "Incinerar",
+            "why": "Relleno principal, exclusivo de Destruction."
+          },
+          {
+            "name": "Shadowburn",
+            "nameEs": null,
+            "why": "Golpe instantáneo de la rotación; en mazmorras puede sincronizarse con la muerte del enemigo para no perder el fragmento de alma."
+          },
+          {
+            "name": "Suppression",
+            "nameEs": "Supresión",
+            "why": "Reduce la cantidad de golpe necesaria en el equipo."
+          }
         ],
         "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
-        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/destruction-warlock/talents"
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/destruction-warlock/talents",
+        "builds": [
+          {
+            "name": "Build estándar",
+            "split": "18/0/33",
+            "hash": "2550002013--0050355103101351",
+            "trees": [
+              {
+                "tree": "Affliction",
+                "points": 18,
+                "talents": [
+                  {
+                    "name": "Improved Life Tap",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Suppression",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Corruption",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Bane of Agony",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Amplify Curse",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Pandemic",
+                    "rank": 3,
+                    "max": 3
+                  }
+                ]
+              },
+              {
+                "tree": "Destruction",
+                "points": 33,
+                "talents": [
+                  {
+                    "name": "Bane",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Cataclysm",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Aftermath",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Ruin",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Shadowburn",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Agonizing Flames",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Conflagrate",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Bane of Havoc",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Fire and Brimstone",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Shadow and Flame",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Incinerate",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/destruction-warlock/"
+          }
+        ]
       },
       "rotation": [
         "Antes del pull: Incinerate desde lejos, ataque de la mascota e Immolate justo antes de que el tanque entre.",
@@ -182,16 +848,66 @@
         "Espíritu"
       ],
       "consumables": [
-        { "name": "Flask of Natural Aggression", "nameEs": null, "type": "frasco", "note": "Recomendado para Hyjal Summit y Barrow Deeps." },
-        { "name": "Flask of Supreme Power", "nameEs": "Frasco de poder supremo", "type": "frasco", "note": "Para el resto de bandas y contenido." },
-        { "name": "Elixir of Shadow Power", "nameEs": "Elixir de poder de las Sombras", "type": "elixir", "note": "Daño de Sombras." },
-        { "name": "Greater Arcane Elixir", "nameEs": "Elixir Arcano superior", "type": "elixir", "note": "Daño con hechizos." },
-        { "name": "Baked Salmon", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
-        { "name": "Lobster Stew", "nameEs": null, "type": "comida", "note": "Alternativa de comida." },
-        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción de daño." },
-        { "name": "Living Action Potion", "nameEs": null, "type": "pocion", "note": "Poción de supervivencia." },
-        { "name": "Major Rejuvenation Potion", "nameEs": null, "type": "pocion", "note": "Poción de supervivencia." },
-        { "name": "Demonic Rune", "nameEs": "Runa demoníaca", "type": "otro", "note": "Recuperación de maná." }
+        {
+          "name": "Flask of Natural Aggression",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Recomendado para Hyjal Summit y Barrow Deeps."
+        },
+        {
+          "name": "Flask of Supreme Power",
+          "nameEs": "Frasco de poder supremo",
+          "type": "frasco",
+          "note": "Para el resto de bandas y contenido."
+        },
+        {
+          "name": "Elixir of Shadow Power",
+          "nameEs": "Elixir de poder de las Sombras",
+          "type": "elixir",
+          "note": "Daño de Sombras."
+        },
+        {
+          "name": "Greater Arcane Elixir",
+          "nameEs": "Elixir Arcano superior",
+          "type": "elixir",
+          "note": "Daño con hechizos."
+        },
+        {
+          "name": "Baked Salmon",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Comida recomendada."
+        },
+        {
+          "name": "Lobster Stew",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Alternativa de comida."
+        },
+        {
+          "name": "Major Spellblasting Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción de daño."
+        },
+        {
+          "name": "Living Action Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción de supervivencia."
+        },
+        {
+          "name": "Major Rejuvenation Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción de supervivencia."
+        },
+        {
+          "name": "Demonic Rune",
+          "nameEs": "Runa demoníaca",
+          "type": "otro",
+          "note": "Recuperación de maná."
+        }
       ],
       "sources": [
         "https://www.method.gg/wow-forever/class-guides/destruction-warlock/talents",

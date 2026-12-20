@@ -3,7 +3,10 @@
   "name": "Sacerdote",
   "nameEn": "Priest",
   "summary": "El sacerdote de Forever conserva Discipline, Holy y Shadow y sigue siendo el sanador más versátil (sanaciones directas, en el tiempo y escudos), con cambios puntuales en lugar de un rediseño total. Frente a Classic, Fear Ward y Devouring Plague son de todas las razas, Divine Spirit y Shadow Word: Death son habilidades base, y aparecen talentos nuevos como Penance, Soul Warding, Prayer of Mending, Improved Mind Flay y Devouring Contagion.",
-  "roles": ["healer", "ranged"],
+  "roles": [
+    "healer",
+    "ranged"
+  ],
   "specs": [
     {
       "slug": "sagrado",
@@ -15,19 +18,166 @@
       "talents": {
         "notes": "Build principal de raid 'Deep Holy' 16/35/0 (Discipline/Holy/Shadow): todo el árbol Holy orientado a sanación, velocidad de lanzamiento, maná y alcance; en Discipline se toman Meditation, Inner Focus, Twin Disciplines, Silent Resolve y el resto en Mental Strength. Se omiten Improved Power Word: Shield y Soul Warding. Ajustes: en peleas con mucho daño de área mover 2 puntos de Mental Strength a Twilight Focus; si no hace falta alcance, pasar 1 punto de Holy Reach a Mental Strength. Alternativa híbrida 21/30/0 con Penance y Soul Warding para mazmorras, Barrow Deeps de 10 y peleas con mucho movimiento. Method no publica enlace de calculadora con la build.",
         "key": [
-          { "name": "Prayer of Mending", "nameEs": null, "why": "Talento dorado de 31 puntos; es el hechizo de mayor rendimiento del kit, se lanza sobre el tanque activo cada ~10 s." },
-          { "name": "Meditation", "nameEs": null, "why": "Regeneración de maná en combate para peleas largas." },
-          { "name": "Inner Focus", "nameEs": null, "why": "Hace gratis (y con más crítico) un Prayer of Healing sin romper la regla de los 5 segundos." },
-          { "name": "Twin Disciplines", "nameEs": null, "why": "Potencia Prayer of Mending y Renew." },
-          { "name": "Silent Resolve", "nameEs": null, "why": "Evita tomar amenaza por sanación cuando aparecen adds." },
-          { "name": "Mental Strength", "nameEs": null, "why": "Más Intelecto y, por lo tanto, más maná." },
-          { "name": "Holy Binding", "nameEs": null, "why": "Te sana por el 50% de cada Flash Heal que lances a un aliado, sin amenaza." },
-          { "name": "Litany of Light", "nameEs": null, "why": "Devuelve maná al alternar sanaciones con Renew o Prayer of Mending." },
-          { "name": "Spiritual Guidance", "nameEs": null, "why": "Convierte Espíritu en poder de sanación." },
-          { "name": "Twilight Focus", "nameEs": "Enfoque crepuscular", "why": "Opcional: resistencia al retroceso de lanzamiento en peleas con daño de área constante." }
+          {
+            "name": "Prayer of Mending",
+            "nameEs": null,
+            "why": "Talento dorado de 31 puntos; es el hechizo de mayor rendimiento del kit, se lanza sobre el tanque activo cada ~10 s."
+          },
+          {
+            "name": "Meditation",
+            "nameEs": null,
+            "why": "Regeneración de maná en combate para peleas largas."
+          },
+          {
+            "name": "Inner Focus",
+            "nameEs": null,
+            "why": "Hace gratis (y con más crítico) un Prayer of Healing sin romper la regla de los 5 segundos."
+          },
+          {
+            "name": "Twin Disciplines",
+            "nameEs": null,
+            "why": "Potencia Prayer of Mending y Renew."
+          },
+          {
+            "name": "Silent Resolve",
+            "nameEs": null,
+            "why": "Evita tomar amenaza por sanación cuando aparecen adds."
+          },
+          {
+            "name": "Mental Strength",
+            "nameEs": null,
+            "why": "Más Intelecto y, por lo tanto, más maná."
+          },
+          {
+            "name": "Holy Binding",
+            "nameEs": null,
+            "why": "Te sana por el 50% de cada Flash Heal que lances a un aliado, sin amenaza."
+          },
+          {
+            "name": "Litany of Light",
+            "nameEs": null,
+            "why": "Devuelve maná al alternar sanaciones con Renew o Prayer of Mending."
+          },
+          {
+            "name": "Spiritual Guidance",
+            "nameEs": null,
+            "why": "Convierte Espíritu en poder de sanación."
+          },
+          {
+            "name": "Twilight Focus",
+            "nameEs": "Enfoque crepuscular",
+            "why": "Opcional: resistencia al retroceso de lanzamiento en peleas con daño de área constante."
+          }
         ],
         "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
-        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/holy-priest/talents"
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/holy-priest/talents",
+        "builds": [
+          {
+            "name": "Build estándar",
+            "split": "17/34/0",
+            "hash": "00500503103-03505003230121531",
+            "trees": [
+              {
+                "tree": "Discipline",
+                "points": 17,
+                "talents": [
+                  {
+                    "name": "Twin Disciplines",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Mental Strength",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Mental Agility",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Inner Focus",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Meditation",
+                    "rank": 3,
+                    "max": 3
+                  }
+                ]
+              },
+              {
+                "tree": "Holy",
+                "points": 34,
+                "talents": [
+                  {
+                    "name": "Improved Renew",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Holy Specialization",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Divine Fury",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Inspiration",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Holy Reach",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Improved Healing",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Holy Binding",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Litany of Light",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Spirit of Redemption",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Spiritual Guidance",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Spiritual Healing",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Prayer of Mending",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/holy-priest/"
+          }
+        ]
       },
       "rotation": [
         "Prayer of Mending sobre el tanque activo aproximadamente cada 10 s.",
@@ -37,23 +187,104 @@
         "Greater Heal o Heal de rango bajo alternados con Renew o Prayer of Mending para mantener Inspiration y activar Litany of Light.",
         "Cancelar sanaciones innecesarias para cuidar la regla de los 5 segundos y la regeneración por Espíritu."
       ],
-      "stats": ["Poder de sanación ≥ Espíritu", "Maná cada 5 s", "Intelecto", "Aguante", "Golpe crítico con hechizos"],
+      "stats": [
+        "Poder de sanación ≥ Espíritu",
+        "Maná cada 5 s",
+        "Intelecto",
+        "Aguante",
+        "Golpe crítico con hechizos"
+      ],
       "consumables": [
-        { "name": "Flask of Distilled Wisdom", "nameEs": null, "type": "frasco", "note": "Frasco estándar de sanador." },
-        { "name": "Flask of Natural Swiftness", "nameEs": null, "type": "frasco", "note": "+30 Aguante y +2% de celeridad en Hyjal Summit y Barrow Deeps." },
-        { "name": "Flask of Chromatic Resistance", "nameEs": null, "type": "frasco", "note": "Para Onyxia y progresión con resistencia al Fuego." },
-        { "name": "Greater Cleric's Elixir", "nameEs": null, "type": "elixir", "note": "+40 de sanación durante 1 hora; se acumula con frascos." },
-        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "20 de maná cada 5 s durante 1 hora." },
-        { "name": "Elixir of Sages", "nameEs": null, "type": "elixir", "note": "Opcional: su Espíritu no se acumula con Divine Spirit." },
-        { "name": "Sage's Tea", "nameEs": null, "type": "comida", "note": "+44 de poder de sanación." },
-        { "name": "Wicked Smoothie", "nameEs": null, "type": "comida", "note": "+20 de Espíritu." },
-        { "name": "Soaring Pamplona", "nameEs": null, "type": "comida", "note": "+20 de Intelecto (alternativa: Bat Hachee)." },
-        { "name": "Major Mana Potion", "nameEs": null, "type": "pocion", "note": "Tomar la primera al faltar ~2200 de maná para arrancar pronto su cooldown de 2 minutos." },
-        { "name": "Greater Nature Protection Potion", "nameEs": null, "type": "pocion", "note": "Dura solo 2 minutos en Forever; para Hyjal Summit y Barrow Deeps." },
-        { "name": "Greater Fire Protection Potion", "nameEs": null, "type": "pocion", "note": "Para Onyxia al inicio de la fase 2." },
-        { "name": "Brilliant Mana Oil", "nameEs": null, "type": "arma", "note": "15 de maná cada 5 s y +30 de sanación." },
-        { "name": "Demonic Rune / Dark Rune", "nameEs": null, "type": "otro", "note": "Maná con cooldown separado de las pociones." },
-        { "name": "Juju Ember", "nameEs": null, "type": "otro", "note": "+15 de resistencia al Fuego por 10 minutos; se acumula con bufos de raid." }
+        {
+          "name": "Flask of Distilled Wisdom",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Frasco estándar de sanador."
+        },
+        {
+          "name": "Flask of Natural Swiftness",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "+30 Aguante y +2% de celeridad en Hyjal Summit y Barrow Deeps."
+        },
+        {
+          "name": "Flask of Chromatic Resistance",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Para Onyxia y progresión con resistencia al Fuego."
+        },
+        {
+          "name": "Greater Cleric's Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "+40 de sanación durante 1 hora; se acumula con frascos."
+        },
+        {
+          "name": "Greater Mageblood Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "20 de maná cada 5 s durante 1 hora."
+        },
+        {
+          "name": "Elixir of Sages",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Opcional: su Espíritu no se acumula con Divine Spirit."
+        },
+        {
+          "name": "Sage's Tea",
+          "nameEs": null,
+          "type": "comida",
+          "note": "+44 de poder de sanación."
+        },
+        {
+          "name": "Wicked Smoothie",
+          "nameEs": null,
+          "type": "comida",
+          "note": "+20 de Espíritu."
+        },
+        {
+          "name": "Soaring Pamplona",
+          "nameEs": null,
+          "type": "comida",
+          "note": "+20 de Intelecto (alternativa: Bat Hachee)."
+        },
+        {
+          "name": "Major Mana Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Tomar la primera al faltar ~2200 de maná para arrancar pronto su cooldown de 2 minutos."
+        },
+        {
+          "name": "Greater Nature Protection Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Dura solo 2 minutos en Forever; para Hyjal Summit y Barrow Deeps."
+        },
+        {
+          "name": "Greater Fire Protection Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Para Onyxia al inicio de la fase 2."
+        },
+        {
+          "name": "Brilliant Mana Oil",
+          "nameEs": null,
+          "type": "arma",
+          "note": "15 de maná cada 5 s y +30 de sanación."
+        },
+        {
+          "name": "Demonic Rune / Dark Rune",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Maná con cooldown separado de las pociones."
+        },
+        {
+          "name": "Juju Ember",
+          "nameEs": null,
+          "type": "otro",
+          "note": "+15 de resistencia al Fuego por 10 minutos; se acumula con bufos de raid."
+        }
       ],
       "sources": [
         "https://www.method.gg/wow-forever/class-guides/holy-priest",
@@ -74,19 +305,282 @@
       "talents": {
         "notes": "Build principal de raid 'Deep Disc' 31/20/0: en Discipline se maximizan Twin Disciplines, Mental Strength y Mental Agility, se toman Improved Power Word: Shield, Soul Warding, Penance, Renewed Hope 5/5, Divine Aegis 3/3 y Power Infusion; en Holy, Holy Specialization, Divine Fury, Inspiration, Improved Healing 3/3, Improved Renew 3/3 y Holy Binding. Cambios opcionales: Mental Agility por Silent Resolve si hay problemas de amenaza, Improved Renew por Twilight Focus si hay mucho retroceso. Alternativas: híbrida 29/22/0 con Litany of Light (sin Power Infusion) para equipo bajo y Barrow Deeps de 10, y 33/18/0 Smite/Penance para farmeo. Method no publica enlace de calculadora con la build.",
         "key": [
-          { "name": "Soul Warding", "nameEs": null, "why": "Quita el cooldown de Power Word: Shield y, desde el 15 dic, reduce su costo de maná 60%." },
-          { "name": "Penance", "nameEs": null, "why": "Sanación canalizada más fuerte a un objetivo; su sanación base se duplicó el 15 dic." },
-          { "name": "Improved Power Word: Shield", "nameEs": null, "why": "+20% de absorción al escudo." },
-          { "name": "Renewed Hope", "nameEs": null, "why": "Mitigación para el tanque; sanar a objetivos con Weakened Soul acorta su duración." },
-          { "name": "Divine Aegis", "nameEs": null, "why": "Las sanaciones críticas generan un escudo de absorción." },
-          { "name": "Power Infusion", "nameEs": "Infusión de poder", "why": "Talento final: +20% de daño y sanación con hechizos durante 15 s; desde el 15 dic se aplica también al sacerdote y potencia Power Word: Shield." },
-          { "name": "Mental Strength", "nameEs": null, "why": "+10% de Intelecto." },
-          { "name": "Improved Healing", "nameEs": null, "why": "Reduce 15% el costo de maná de Penance y Greater Heal." },
-          { "name": "Inspiration", "nameEs": null, "why": "Aumenta la armadura del tanque tras sanaciones críticas." },
-          { "name": "Holy Binding", "nameEs": null, "why": "Te sana cuando lanzas Flash Heal a un aliado." }
+          {
+            "name": "Soul Warding",
+            "nameEs": null,
+            "why": "Quita el cooldown de Power Word: Shield y, desde el 15 dic, reduce su costo de maná 60%."
+          },
+          {
+            "name": "Penance",
+            "nameEs": null,
+            "why": "Sanación canalizada más fuerte a un objetivo; su sanación base se duplicó el 15 dic."
+          },
+          {
+            "name": "Improved Power Word: Shield",
+            "nameEs": null,
+            "why": "+20% de absorción al escudo."
+          },
+          {
+            "name": "Renewed Hope",
+            "nameEs": null,
+            "why": "Mitigación para el tanque; sanar a objetivos con Weakened Soul acorta su duración."
+          },
+          {
+            "name": "Divine Aegis",
+            "nameEs": null,
+            "why": "Las sanaciones críticas generan un escudo de absorción."
+          },
+          {
+            "name": "Power Infusion",
+            "nameEs": "Infusión de poder",
+            "why": "Talento final: +20% de daño y sanación con hechizos durante 15 s; desde el 15 dic se aplica también al sacerdote y potencia Power Word: Shield."
+          },
+          {
+            "name": "Mental Strength",
+            "nameEs": null,
+            "why": "+10% de Intelecto."
+          },
+          {
+            "name": "Improved Healing",
+            "nameEs": null,
+            "why": "Reduce 15% el costo de maná de Penance y Greater Heal."
+          },
+          {
+            "name": "Inspiration",
+            "nameEs": null,
+            "why": "Aumenta la armadura del tanque tras sanaciones críticas."
+          },
+          {
+            "name": "Holy Binding",
+            "nameEs": null,
+            "why": "Te sana cuando lanzas Flash Heal a un aliado."
+          }
         ],
         "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
-        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/discipline-priest/talents"
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/discipline-priest/talents",
+        "builds": [
+          {
+            "name": "Build estándar",
+            "split": "31/20/0",
+            "hash": "005005031330011531-305050030301",
+            "trees": [
+              {
+                "tree": "Discipline",
+                "points": 31,
+                "talents": [
+                  {
+                    "name": "Twin Disciplines",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Mental Strength",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Mental Agility",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Inner Focus",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Improved Power Word: Shield",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Meditation",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Soul Warding",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Penance",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Renewed Hope",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Divine Aegis",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Power Infusion",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Holy",
+                "points": 20,
+                "talents": [
+                  {
+                    "name": "Twilight Focus",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Holy Specialization",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Divine Fury",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Inspiration",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Improved Healing",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Holy Binding",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/discipline-priest/"
+          },
+          {
+            "name": "Smite DPS",
+            "split": "31/17/3",
+            "hash": "515335031030001001-30515100002-3",
+            "trees": [
+              {
+                "tree": "Discipline",
+                "points": 31,
+                "talents": [
+                  {
+                    "name": "Power in Light",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Wand Specialization",
+                    "rank": 1,
+                    "max": 2
+                  },
+                  {
+                    "name": "Twin Disciplines",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Silent Resolve",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Holy Precision",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Mental Strength",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Mental Agility",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Inner Focus",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Meditation",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Penance",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Power Infusion",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Holy",
+                "points": 17,
+                "talents": [
+                  {
+                    "name": "Twilight Focus",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Holy Specialization",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Spell Warding",
+                    "rank": 1,
+                    "max": 5
+                  },
+                  {
+                    "name": "Divine Fury",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Holy Nova",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Searing Light",
+                    "rank": 2,
+                    "max": 2
+                  }
+                ]
+              },
+              {
+                "tree": "Shadow",
+                "points": 3,
+                "talents": [
+                  {
+                    "name": "Shadow Focus",
+                    "rank": 3,
+                    "max": 5
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/discipline-priest/"
+          }
+        ]
       },
       "rotation": [
         "Power Word: Shield sobre jugadores vulnerables antes del daño fuerte, y durante Power Infusion para escudos más grandes.",
@@ -98,23 +592,103 @@
         "Fear Ward en tanques y melee en peleas con miedo; Fade si tomas amenaza.",
         "Cancelar sanaciones si el tanque ya está lleno para respetar la regla de los 5 segundos."
       ],
-      "stats": ["Poder de sanación", "Intelecto ≥ Espíritu ≥ Maná cada 5 s", "Golpe crítico con hechizos", "Aguante"],
+      "stats": [
+        "Poder de sanación",
+        "Intelecto ≥ Espíritu ≥ Maná cada 5 s",
+        "Golpe crítico con hechizos",
+        "Aguante"
+      ],
       "consumables": [
-        { "name": "Flask of Distilled Wisdom", "nameEs": null, "type": "frasco", "note": "Frasco estándar de sanador." },
-        { "name": "Flask of Natural Swiftness", "nameEs": null, "type": "frasco", "note": "+30 Aguante y +2% de celeridad en Hyjal Summit y Barrow Deeps." },
-        { "name": "Flask of Chromatic Resistance", "nameEs": null, "type": "frasco", "note": "Para Onyxia y progresión con resistencia al Fuego." },
-        { "name": "Greater Cleric's Elixir", "nameEs": null, "type": "elixir", "note": "+40 de sanación durante 1 hora." },
-        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "20 de maná cada 5 s durante 1 hora." },
-        { "name": "Elixir of Sages", "nameEs": null, "type": "elixir", "note": "Opcional: el Espíritu no se acumula con Divine Spirit; se usa por el crítico para Divine Aegis." },
-        { "name": "Sage's Tea", "nameEs": null, "type": "comida", "note": "+44 de poder de sanación." },
-        { "name": "Soaring Pamplona", "nameEs": null, "type": "comida", "note": "+20 de Intelecto, escala con Mental Strength (alternativa: Bat Hachee)." },
-        { "name": "Wicked Smoothie", "nameEs": null, "type": "comida", "note": "+20 de Espíritu." },
-        { "name": "Major Mana Potion", "nameEs": null, "type": "pocion", "note": "Tomar la primera al faltar ~2200 de maná." },
-        { "name": "Greater Nature Protection Potion", "nameEs": null, "type": "pocion", "note": "Dura 2 minutos; antes de fases de daño de Naturaleza en Hyjal Summit y Barrow Deeps." },
-        { "name": "Greater Fire Protection Potion", "nameEs": null, "type": "pocion", "note": "Dura 2 minutos; para Onyxia." },
-        { "name": "Brilliant Mana Oil", "nameEs": null, "type": "arma", "note": "15 de maná cada 5 s y +30 de sanación." },
-        { "name": "Demonic Rune / Dark Rune", "nameEs": null, "type": "otro", "note": "Maná con cooldown separado de las pociones; combinar con Holy Binding." },
-        { "name": "Juju Ember", "nameEs": null, "type": "otro", "note": "+15 de resistencia al Fuego por 10 minutos." }
+        {
+          "name": "Flask of Distilled Wisdom",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Frasco estándar de sanador."
+        },
+        {
+          "name": "Flask of Natural Swiftness",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "+30 Aguante y +2% de celeridad en Hyjal Summit y Barrow Deeps."
+        },
+        {
+          "name": "Flask of Chromatic Resistance",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Para Onyxia y progresión con resistencia al Fuego."
+        },
+        {
+          "name": "Greater Cleric's Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "+40 de sanación durante 1 hora."
+        },
+        {
+          "name": "Greater Mageblood Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "20 de maná cada 5 s durante 1 hora."
+        },
+        {
+          "name": "Elixir of Sages",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Opcional: el Espíritu no se acumula con Divine Spirit; se usa por el crítico para Divine Aegis."
+        },
+        {
+          "name": "Sage's Tea",
+          "nameEs": null,
+          "type": "comida",
+          "note": "+44 de poder de sanación."
+        },
+        {
+          "name": "Soaring Pamplona",
+          "nameEs": null,
+          "type": "comida",
+          "note": "+20 de Intelecto, escala con Mental Strength (alternativa: Bat Hachee)."
+        },
+        {
+          "name": "Wicked Smoothie",
+          "nameEs": null,
+          "type": "comida",
+          "note": "+20 de Espíritu."
+        },
+        {
+          "name": "Major Mana Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Tomar la primera al faltar ~2200 de maná."
+        },
+        {
+          "name": "Greater Nature Protection Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Dura 2 minutos; antes de fases de daño de Naturaleza en Hyjal Summit y Barrow Deeps."
+        },
+        {
+          "name": "Greater Fire Protection Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Dura 2 minutos; para Onyxia."
+        },
+        {
+          "name": "Brilliant Mana Oil",
+          "nameEs": null,
+          "type": "arma",
+          "note": "15 de maná cada 5 s y +30 de sanación."
+        },
+        {
+          "name": "Demonic Rune / Dark Rune",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Maná con cooldown separado de las pociones; combinar con Holy Binding."
+        },
+        {
+          "name": "Juju Ember",
+          "nameEs": null,
+          "type": "otro",
+          "note": "+15 de resistencia al Fuego por 10 minutos."
+        }
       ],
       "sources": [
         "https://www.method.gg/wow-forever/class-guides/discipline-priest",
@@ -135,18 +709,166 @@
       "talents": {
         "notes": "Method publica una sola 'General Talent Build' sin reparto exacto de puntos: árbol de Shadow casi completo más Discipline hasta Inner Focus y Meditation pasando por Mental Strength. Silent Resolve y Meditation se pueden soltar si no hace falta reducción de amenaza o sustento de maná. Se recomienda 1 punto en Shadow Reach (un segundo si sobran). Opcionales: Twilight Focus para peleas con daño de área frecuente, Silence para adds interrumpibles.",
         "key": [
-          { "name": "Shadowform", "nameEs": "Forma de las Sombras", "why": "En Forever reduce 50% el costo de maná de los hechizos de Sombra y aumenta 100% su daño crítico." },
-          { "name": "Improved Mind Flay", "nameEs": null, "why": "Nuevo; cada tic sucesivo de Mind Flay pega más (18/25% desde el 7 dic)." },
-          { "name": "Shadow Weaving", "nameEs": null, "why": "Ahora solo beneficia al propio sacerdote: 3% de daño de Sombra por acumulación desde el 7 dic." },
-          { "name": "Dark Inspiration", "nameEs": null, "why": "Nuevo; da Espíritu a ti y a tu grupo con actividad casi permanente." },
-          { "name": "Devouring Contagion", "nameEs": null, "why": "Nuevo; abarata mucho Devouring Plague y permite que se propague hasta a dos objetivos." },
-          { "name": "Vampiric Embrace", "nameEs": "Abrazo vampírico", "why": "Sana al grupo según el daño de Sombra; se aplica después de los DoT." },
-          { "name": "Twin Disciplines", "nameEs": null, "why": "Aumenta el daño de hechizos instantáneos como Shadow Word: Pain, Shadow Word: Death y Devouring Plague." },
-          { "name": "Shadow Focus", "nameEs": null, "why": "Probabilidad de golpe con hechizos de Sombra." },
-          { "name": "Twilight Focus", "nameEs": "Enfoque crepuscular", "why": "Opcional; evita el retroceso de lanzamiento al recibir daño." }
+          {
+            "name": "Shadowform",
+            "nameEs": "Forma de las Sombras",
+            "why": "En Forever reduce 50% el costo de maná de los hechizos de Sombra y aumenta 100% su daño crítico."
+          },
+          {
+            "name": "Improved Mind Flay",
+            "nameEs": null,
+            "why": "Nuevo; cada tic sucesivo de Mind Flay pega más (18/25% desde el 7 dic)."
+          },
+          {
+            "name": "Shadow Weaving",
+            "nameEs": null,
+            "why": "Ahora solo beneficia al propio sacerdote: 3% de daño de Sombra por acumulación desde el 7 dic."
+          },
+          {
+            "name": "Dark Inspiration",
+            "nameEs": null,
+            "why": "Nuevo; da Espíritu a ti y a tu grupo con actividad casi permanente."
+          },
+          {
+            "name": "Devouring Contagion",
+            "nameEs": null,
+            "why": "Nuevo; abarata mucho Devouring Plague y permite que se propague hasta a dos objetivos."
+          },
+          {
+            "name": "Vampiric Embrace",
+            "nameEs": "Abrazo vampírico",
+            "why": "Sana al grupo según el daño de Sombra; se aplica después de los DoT."
+          },
+          {
+            "name": "Twin Disciplines",
+            "nameEs": null,
+            "why": "Aumenta el daño de hechizos instantáneos como Shadow Word: Pain, Shadow Word: Death y Devouring Plague."
+          },
+          {
+            "name": "Shadow Focus",
+            "nameEs": null,
+            "why": "Probabilidad de golpe con hechizos de Sombra."
+          },
+          {
+            "name": "Twilight Focus",
+            "nameEs": "Enfoque crepuscular",
+            "why": "Opcional; evita el retroceso de lanzamiento al recibir daño."
+          }
         ],
         "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
-        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/shadow-priest/talents"
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/shadow-priest/talents",
+        "builds": [
+          {
+            "name": "Build estándar",
+            "split": "14/0/37",
+            "hash": "00500500103--50052201251312251",
+            "trees": [
+              {
+                "tree": "Discipline",
+                "points": 14,
+                "talents": [
+                  {
+                    "name": "Twin Disciplines",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Mental Strength",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Inner Focus",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Meditation",
+                    "rank": 3,
+                    "max": 3
+                  }
+                ]
+              },
+              {
+                "tree": "Shadow",
+                "points": 37,
+                "talents": [
+                  {
+                    "name": "Shadow Focus",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Mind Blast",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Shadow Word: Pain",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Shadow Reach",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Mind Flay",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Improved Mind Flay",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Dark Inspiration",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Vampiric Embrace",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Shadow Weaving",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Silence",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Devouring Contagion",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Early Demise",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Darkness",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Shadowform",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/shadow-priest/"
+          }
+        ]
       },
       "rotation": [
         "Mind Blast precasteado en el pull (omitir si hay problemas de amenaza) y luego en cooldown.",
@@ -158,21 +880,92 @@
         "Con dos objetivos: Shadow Word: Pain en ambos y Devouring Plague en el que vaya a morir antes.",
         "Si el objetivo va a morir pronto, saltarse los DoT y usar solo Mind Blast, Shadow Word: Death y Mind Flay."
       ],
-      "stats": ["Golpe con hechizos hasta el tope", "Daño con hechizos", "Golpe crítico", "Intelecto", "Espíritu"],
+      "stats": [
+        "Golpe con hechizos hasta el tope",
+        "Daño con hechizos",
+        "Golpe crítico",
+        "Intelecto",
+        "Espíritu"
+      ],
       "consumables": [
-        { "name": "Flask of Supreme Power", "nameEs": null, "type": "frasco", "note": "Frasco ofensivo." },
-        { "name": "Cerebral Cortex Compound", "nameEs": null, "type": "otro", "note": "Bufo de las Tierras Devastadas listado por Method." },
-        { "name": "Greater Arcane Elixir", "nameEs": null, "type": "elixir", "note": "Daño con hechizos." },
-        { "name": "Elixir of Shadow Power", "nameEs": null, "type": "elixir", "note": "Daño de Sombra." },
-        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "Maná cada 5 s." },
-        { "name": "Baked Salmon", "nameEs": null, "type": "comida", "note": "Comida listada por Method." },
-        { "name": "Lobster Stew", "nameEs": null, "type": "comida", "note": "Comida alternativa listada por Method." },
-        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción ofensiva que suele priorizarse." },
-        { "name": "Major Mana Potion", "nameEs": null, "type": "pocion", "note": "Para peleas largas." },
-        { "name": "Potion of Elemental Purging", "nameEs": null, "type": "pocion", "note": "Contra elementales." },
-        { "name": "Greater Nature Protection Potion", "nameEs": null, "type": "pocion", "note": "Defensiva; también hay versiones de Fuego, Escarcha, Arcano y Sombra." },
-        { "name": "Limited Invulnerability Potion", "nameEs": null, "type": "pocion", "note": "Defensiva; evita tomar amenaza mientras dura." },
-        { "name": "Wizard Oil", "nameEs": null, "type": "arma", "note": "Aceite de arma listado por Method." }
+        {
+          "name": "Flask of Supreme Power",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Frasco ofensivo."
+        },
+        {
+          "name": "Cerebral Cortex Compound",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Bufo de las Tierras Devastadas listado por Method."
+        },
+        {
+          "name": "Greater Arcane Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Daño con hechizos."
+        },
+        {
+          "name": "Elixir of Shadow Power",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Daño de Sombra."
+        },
+        {
+          "name": "Greater Mageblood Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Maná cada 5 s."
+        },
+        {
+          "name": "Baked Salmon",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Comida listada por Method."
+        },
+        {
+          "name": "Lobster Stew",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Comida alternativa listada por Method."
+        },
+        {
+          "name": "Major Spellblasting Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción ofensiva que suele priorizarse."
+        },
+        {
+          "name": "Major Mana Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Para peleas largas."
+        },
+        {
+          "name": "Potion of Elemental Purging",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Contra elementales."
+        },
+        {
+          "name": "Greater Nature Protection Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Defensiva; también hay versiones de Fuego, Escarcha, Arcano y Sombra."
+        },
+        {
+          "name": "Limited Invulnerability Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Defensiva; evita tomar amenaza mientras dura."
+        },
+        {
+          "name": "Wizard Oil",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Aceite de arma listado por Method."
+        }
       ],
       "sources": [
         "https://www.method.gg/wow-forever/class-guides/shadow-priest",
@@ -199,7 +992,9 @@
     {
       "date": "2026-12-11",
       "title": "Hotfix 11 dic",
-      "items": ["Power Word: Shield: aumentan los puntos base de los rangos 1 a 9 (entre 7% y 30% según el rango); el rango 10 no cambia."],
+      "items": [
+        "Power Word: Shield: aumentan los puntos base de los rangos 1 a 9 (entre 7% y 30% según el rango); el rango 10 no cambia."
+      ],
       "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
     },
     {
@@ -224,7 +1019,9 @@
     {
       "date": "2026-11-25",
       "title": "Hotfix 25 nov",
-      "items": ["La corrección del lanzamiento gratuito de The Quick and the Dead (Este muerto está muy vivo) se aplica a Shadowform del sacerdote."],
+      "items": [
+        "La corrección del lanzamiento gratuito de The Quick and the Dead (Este muerto está muy vivo) se aplica a Shadowform del sacerdote."
+      ],
       "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
     },
     {
@@ -249,7 +1046,9 @@
     {
       "date": "2026-11-13",
       "title": "Hotfix 13 nov",
-      "items": ["The Quick and the Dead ahora reduce correctamente el costo de maná de Divine Spirit (Espíritu divino)."],
+      "items": [
+        "The Quick and the Dead ahora reduce correctamente el costo de maná de Divine Spirit (Espíritu divino)."
+      ],
       "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
     },
     {

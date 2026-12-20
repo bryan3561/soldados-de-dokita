@@ -3,7 +3,11 @@
   "name": "Paladín",
   "nameEn": "Paladin",
   "summary": "El Paladín de Forever está disponible en ambas facciones (la Horda accede con el paladín no-muerto) y dejó atrás los problemas de Classic: Protection y Retribution fueron rehechas para ser especializaciones completas. Las bendiciones duran 1 hora en vez de 5 minutos, Judgement ya no consume el sello activo, Consecration es de base y hay herramientas nuevas como Holy Strike, Seal of Fury para tanquear, Light's Vigil para sanar en área y Unsealed Wrath para Retribution.",
-  "roles": ["healer", "tank", "melee"],
+  "roles": [
+    "healer",
+    "tank",
+    "melee"
+  ],
   "specs": [
     {
       "slug": "sagrado",
@@ -15,16 +19,167 @@
       "talents": {
         "notes": "Build de banda 31/7/13: Holy completo hasta Light's Vigil tomando todos los aumentos de sanación, Divine Intellect en Protection y Conviction en Retribution. Los últimos puntos son de utilidad o defensa; la guía sugiere Pursuit of Justice y Sacred Duty. El sanador paladín del primer clear mundial jugó una variante 32/7/12. Ojo: la página de talentos de Wowhead es del 4 de noviembre, anterior a las mejoras de diciembre.",
         "key": [
-          { "name": "Light's Vigil", "nameEs": null, "why": "Talento final nuevo: marca a un aliado y el siguiente Holy Shock sobre él sana a todo su grupo sin gastar la reutilización." },
-          { "name": "Holy Shock", "nameEs": null, "why": "Sanación instantánea y activador de Light's Vigil; su sanación base se duplicó el 15 de diciembre." },
-          { "name": "Illumination", "nameEs": null, "why": "Devuelve maná con los críticos (70% del coste base desde el 15 de diciembre); pilar del manejo de maná." },
-          { "name": "Infusion of Light", "nameEs": null, "why": "Los críticos de Holy Shock y Flash of Light acortan Holy Light; ahora dura los 15 segundos completos sin cargas." },
-          { "name": "Divine Intellect", "nameEs": null, "why": "El talento que la guía recomienda tomar en el árbol de Protection; el intelecto da maná y crítico con hechizos." },
-          { "name": "Conviction", "nameEs": null, "why": "El talento que la guía recomienda tomar en el árbol de Retribution." },
-          { "name": "Reverence", "nameEs": null, "why": "Permite que 30% de la regeneración de maná continúe mientras lanzas." }
+          {
+            "name": "Light's Vigil",
+            "nameEs": null,
+            "why": "Talento final nuevo: marca a un aliado y el siguiente Holy Shock sobre él sana a todo su grupo sin gastar la reutilización."
+          },
+          {
+            "name": "Holy Shock",
+            "nameEs": null,
+            "why": "Sanación instantánea y activador de Light's Vigil; su sanación base se duplicó el 15 de diciembre."
+          },
+          {
+            "name": "Illumination",
+            "nameEs": null,
+            "why": "Devuelve maná con los críticos (70% del coste base desde el 15 de diciembre); pilar del manejo de maná."
+          },
+          {
+            "name": "Infusion of Light",
+            "nameEs": null,
+            "why": "Los críticos de Holy Shock y Flash of Light acortan Holy Light; ahora dura los 15 segundos completos sin cargas."
+          },
+          {
+            "name": "Divine Intellect",
+            "nameEs": null,
+            "why": "El talento que la guía recomienda tomar en el árbol de Protection; el intelecto da maná y crítico con hechizos."
+          },
+          {
+            "name": "Conviction",
+            "nameEs": null,
+            "why": "El talento que la guía recomienda tomar en el árbol de Retribution."
+          },
+          {
+            "name": "Reverence",
+            "nameEs": null,
+            "why": "Permite que 30% de la regeneración de maná continúe mientras lanzas."
+          }
         ],
         "calculatorUrl": "https://www.wowhead.com/forever/talent-calc/paladin/vgakgd50320115022101251-50002-050330002_t0/0ADCHgMnkqRkfSt1A2BDeeJe1E",
-        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/paladin/holy/talent-builds-pve-healer"
+        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/paladin/holy/talent-builds-pve-healer",
+        "builds": [
+          {
+            "name": "Build estándar",
+            "split": "31/7/13",
+            "hash": "50320115022101251-5002-050330002",
+            "trees": [
+              {
+                "tree": "Holy",
+                "points": 31,
+                "talents": [
+                  {
+                    "name": "Spiritual Focus",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Healing Light",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Reverence",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Purifying Power",
+                    "rank": 1,
+                    "max": 2
+                  },
+                  {
+                    "name": "Divine Favor",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Illumination",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Divine Precision",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Infusion of Light",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Oath of Light",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Holy Shock",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Boundless Light",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Holy Power",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Light's Vigil",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Protection",
+                "points": 7,
+                "talents": [
+                  {
+                    "name": "Divine Intellect",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Guardian's Favor",
+                    "rank": 2,
+                    "max": 2
+                  }
+                ]
+              },
+              {
+                "tree": "Retribution",
+                "points": 13,
+                "talents": [
+                  {
+                    "name": "Benediction",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Conviction",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Sanctified Judgement",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Pursuit of Justice",
+                    "rank": 2,
+                    "max": 2
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/holy-paladin/"
+          }
+        ]
       },
       "rotation": [
         "Antes de la pelea: bendiciones y aura correctas, y Oath of Light sobre tu objetivo principal de sanación.",
@@ -41,14 +196,54 @@
         "Espíritu = MP5"
       ],
       "consumables": [
-        { "name": "Flask of Distilled Wisdom", "nameEs": null, "type": "frasco", "note": "Frasco recomendado (maná)." },
-        { "name": "Greater Cleric's Elixir", "nameEs": null, "type": "elixir", "note": "Listado por Wowhead entre los elixires de Holy." },
-        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "Listado por Wowhead entre los elixires de Holy." },
-        { "name": "Elixir of the Owl", "nameEs": null, "type": "elixir", "note": "Listado por Wowhead entre los elixires de Holy." },
-        { "name": "Lesser Mana Oil", "nameEs": null, "type": "arma", "note": "Aceite de arma para regeneración de maná." },
-        { "name": "Sage's Tea", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
-        { "name": "Major Mana Potion", "nameEs": null, "type": "pocion", "note": "Poción de maná en combate." },
-        { "name": "Dark Rune", "nameEs": null, "type": "otro", "note": "Maná extra; alternativa equivalente: Demonic Rune." }
+        {
+          "name": "Flask of Distilled Wisdom",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Frasco recomendado (maná)."
+        },
+        {
+          "name": "Greater Cleric's Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Listado por Wowhead entre los elixires de Holy."
+        },
+        {
+          "name": "Greater Mageblood Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Listado por Wowhead entre los elixires de Holy."
+        },
+        {
+          "name": "Elixir of the Owl",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Listado por Wowhead entre los elixires de Holy."
+        },
+        {
+          "name": "Lesser Mana Oil",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Aceite de arma para regeneración de maná."
+        },
+        {
+          "name": "Sage's Tea",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Comida recomendada."
+        },
+        {
+          "name": "Major Mana Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción de maná en combate."
+        },
+        {
+          "name": "Dark Rune",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Maná extra; alternativa equivalente: Demonic Rune."
+        }
       ],
       "sources": [
         "https://www.wowhead.com/forever/guide/classes/paladin/holy/overview-pve-healer",
@@ -69,18 +264,281 @@
       "talents": {
         "notes": "Build estándar 0/35/16: toma todos los talentos defensivos fuertes de Protection (Anticipation antes que Toughness hasta llegar al tope de defensa), Shieldsworn, Iron Creed, Holy Shield y Reckoning, y 16 puntos en Retribution que incluyen Sacred Arbiter y Pursuit of Justice. Es la misma distribución que usó el tanque paladín del primer clear mundial. Variante de la guía: ShockProt 23/28/0 con Holy Shock.",
         "key": [
-          { "name": "Holy Shield", "nameEs": null, "why": "Mitigación activa y amenaza; hay que mantenerlo en reutilización." },
-          { "name": "Shieldsworn", "nameEs": null, "why": "Talento nuevo: muy fuerte contra daño mágico y baja la reutilización de Holy Strike en 4 segundos." },
-          { "name": "Iron Creed", "nameEs": null, "why": "Reducción de daño ligada a Holy Strike; con Shieldsworn puede estar activa casi siempre." },
-          { "name": "Improved Righteous Fury", "nameEs": null, "why": "Reducción de daño pasiva mientras Righteous Fury está activa (4/8/12% tras el 7 de diciembre)." },
-          { "name": "Reckoning", "nameEs": null, "why": "Junto con Holy Shield y Shield Specialization, se activa al bloquear y sostiene tu daño y tu maná." },
-          { "name": "Anticipation", "nameEs": null, "why": "Defensa; da la entrada de daño más pareja hasta el tope de defensa." },
-          { "name": "Sacred Arbiter", "nameEs": null, "why": "Holy Strike refresca las sentencias del objetivo; valioso si la banda no lleva Retribution." },
-          { "name": "Templar's Bulwark", "nameEs": null, "why": "Reutilización defensiva nueva, reservada para picos de daño." },
-          { "name": "Pursuit of Justice", "nameEs": null, "why": "Velocidad de movimiento; libera el encantamiento de botas." }
+          {
+            "name": "Holy Shield",
+            "nameEs": null,
+            "why": "Mitigación activa y amenaza; hay que mantenerlo en reutilización."
+          },
+          {
+            "name": "Shieldsworn",
+            "nameEs": null,
+            "why": "Talento nuevo: muy fuerte contra daño mágico y baja la reutilización de Holy Strike en 4 segundos."
+          },
+          {
+            "name": "Iron Creed",
+            "nameEs": null,
+            "why": "Reducción de daño ligada a Holy Strike; con Shieldsworn puede estar activa casi siempre."
+          },
+          {
+            "name": "Improved Righteous Fury",
+            "nameEs": null,
+            "why": "Reducción de daño pasiva mientras Righteous Fury está activa (4/8/12% tras el 7 de diciembre)."
+          },
+          {
+            "name": "Reckoning",
+            "nameEs": null,
+            "why": "Junto con Holy Shield y Shield Specialization, se activa al bloquear y sostiene tu daño y tu maná."
+          },
+          {
+            "name": "Anticipation",
+            "nameEs": null,
+            "why": "Defensa; da la entrada de daño más pareja hasta el tope de defensa."
+          },
+          {
+            "name": "Sacred Arbiter",
+            "nameEs": null,
+            "why": "Holy Strike refresca las sentencias del objetivo; valioso si la banda no lleva Retribution."
+          },
+          {
+            "name": "Templar's Bulwark",
+            "nameEs": null,
+            "why": "Reutilización defensiva nueva, reservada para picos de daño."
+          },
+          {
+            "name": "Pursuit of Justice",
+            "nameEs": null,
+            "why": "Velocidad de movimiento; libera el encantamiento de botas."
+          }
         ],
         "calculatorUrl": "https://www.wowhead.com/forever/talent-calc/paladin/vgakgd-05302102313501531-50233000201_t0/1BCEfHjjkMnqRSnt2ACDEJm1nnnj",
-        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/paladin/protection/talent-builds-pve-tank"
+        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/paladin/protection/talent-builds-pve-tank",
+        "builds": [
+          {
+            "name": "Build estándar",
+            "split": "0/35/16",
+            "hash": "-05302102313501531-50233000201",
+            "trees": [
+              {
+                "tree": "Protection",
+                "points": 35,
+                "talents": [
+                  {
+                    "name": "Redoubt",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Precision",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Sacred Duty",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Templar's Bulwark",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Shield Specialization",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Toughness",
+                    "rank": 3,
+                    "max": 5
+                  },
+                  {
+                    "name": "Swift Judgement",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Improved Righteous Fury",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Anticipation",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Holy Shield",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Reckoning",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Iron Creed",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Shieldsworn",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Retribution",
+                "points": 16,
+                "talents": [
+                  {
+                    "name": "Deflection",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Judgement",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Conviction",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Sanctified Judgement",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Pursuit of Justice",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Sacred Arbiter",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/protection-paladin/"
+          },
+          {
+            "name": "AoE",
+            "split": "0/21/30",
+            "hash": "-55300102013001-5523300120100035",
+            "trees": [
+              {
+                "tree": "Protection",
+                "points": 21,
+                "talents": [
+                  {
+                    "name": "Divine Intellect",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Redoubt",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Precision",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Templar's Bulwark",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Shield Specialization",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Swift Judgement",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Improved Righteous Fury",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Holy Shield",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Retribution",
+                "points": 30,
+                "talents": [
+                  {
+                    "name": "Deflection",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Benediction",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Judgement",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Conviction",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Sanctified Judgement",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Seal of Command",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Pursuit of Justice",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Sacred Arbiter",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Vengeance",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Champion of the Light",
+                    "rank": 5,
+                    "max": 5
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/protection-paladin/"
+          }
+        ]
       },
       "rotation": [
         "Antes de tirar: Righteous Fury y Retribution Aura activos.",
@@ -108,18 +566,78 @@
         "Parada y esquiva"
       ],
       "consumables": [
-        { "name": "Flask of the Titans", "nameEs": "Frasco de los Titanes", "type": "frasco", "note": "Opción de vida. Alternativa: Flask of Natural Precision." },
-        { "name": "Flask of Supreme Power", "nameEs": null, "type": "frasco", "note": "Opción de poder con hechizos para más amenaza." },
-        { "name": "Flask of Chromatic Resistance", "nameEs": null, "type": "frasco", "note": "Para peleas con mucho daño mágico." },
-        { "name": "Greater Arcane Elixir", "nameEs": null, "type": "elixir", "note": "Poder con hechizos." },
-        { "name": "Elixir of Holy Power", "nameEs": null, "type": "elixir", "note": "Daño sagrado." },
-        { "name": "Elixir of the Phalanx", "nameEs": "Elixir de la falange", "type": "elixir", "note": "Vida y armadura." },
-        { "name": "Elixir of the Mongoose", "nameEs": "Elixir de la mangosta", "type": "elixir", "note": "Agilidad y crítico." },
-        { "name": "Juju Power", "nameEs": "Poder juju", "type": "elixir", "note": "Fuerza." },
-        { "name": "Juju Might", "nameEs": "Poderío juju", "type": "elixir", "note": "Poder de ataque." },
-        { "name": "Clam Linguine", "nameEs": null, "type": "comida", "note": "Comida de aguante. Alternativa: Savory Turtle Stew." },
-        { "name": "Lobster Stew", "nameEs": null, "type": "comida", "note": "Comida de poder con hechizos. Alternativa: Baked Salmon." },
-        { "name": "Frost Oil", "nameEs": null, "type": "arma", "note": "Mejora de arma para daño y amenaza. Alternativa: Shadow Oil." }
+        {
+          "name": "Flask of the Titans",
+          "nameEs": "Frasco de los Titanes",
+          "type": "frasco",
+          "note": "Opción de vida. Alternativa: Flask of Natural Precision."
+        },
+        {
+          "name": "Flask of Supreme Power",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Opción de poder con hechizos para más amenaza."
+        },
+        {
+          "name": "Flask of Chromatic Resistance",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Para peleas con mucho daño mágico."
+        },
+        {
+          "name": "Greater Arcane Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Poder con hechizos."
+        },
+        {
+          "name": "Elixir of Holy Power",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Daño sagrado."
+        },
+        {
+          "name": "Elixir of the Phalanx",
+          "nameEs": "Elixir de la falange",
+          "type": "elixir",
+          "note": "Vida y armadura."
+        },
+        {
+          "name": "Elixir of the Mongoose",
+          "nameEs": "Elixir de la mangosta",
+          "type": "elixir",
+          "note": "Agilidad y crítico."
+        },
+        {
+          "name": "Juju Power",
+          "nameEs": "Poder juju",
+          "type": "elixir",
+          "note": "Fuerza."
+        },
+        {
+          "name": "Juju Might",
+          "nameEs": "Poderío juju",
+          "type": "elixir",
+          "note": "Poder de ataque."
+        },
+        {
+          "name": "Clam Linguine",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Comida de aguante. Alternativa: Savory Turtle Stew."
+        },
+        {
+          "name": "Lobster Stew",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Comida de poder con hechizos. Alternativa: Baked Salmon."
+        },
+        {
+          "name": "Frost Oil",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Mejora de arma para daño y amenaza. Alternativa: Shadow Oil."
+        }
       ],
       "sources": [
         "https://www.wowhead.com/forever/guide/classes/paladin/protection/talent-builds-pve-tank",
@@ -139,18 +657,302 @@
       "talents": {
         "notes": "Build de banda 12/8/31: Retribution completa hasta Unsealed Wrath con Seal of Command, Vengeance, Champion of the Light y Sacred Arbiter, más 12 puntos en Holy y 8 en Protection (Precision). Por Champion of the Light, el poder con hechizos y el intelecto escalan muy bien. Flexibles: cambiar 2 puntos de Precision por Reverence si falta maná, y el punto suelto de Unyielding Faith. La misma build sirve para mazmorras. Alternativa Shockadin (23/0/28 en el segundo equipo del mundo): baja a Holy por Holy Shock y Consecrated Ground y renuncia a Unsealed Wrath.",
         "key": [
-          { "name": "Unsealed Wrath", "nameEs": null, "why": "Talento final nuevo: guarda cargas del sello actual con cada golpe y las gasta al cambiar de sello." },
-          { "name": "Seal of Command", "nameEs": null, "why": "Sello principal con armas lentas (2.8 de velocidad o más lentas)." },
-          { "name": "Champion of the Light", "nameEs": null, "why": "Hace que poder con hechizos e intelecto sean de sus mejores estadísticas." },
-          { "name": "Sacred Arbiter", "nameEs": null, "why": "Holy Strike pega 20% más y refresca todas las sentencias del objetivo, incluso las de otros paladines." },
-          { "name": "Vengeance", "nameEs": null, "why": "Uno de los talentos de Retribution que aumentan el daño sagrado." },
-          { "name": "Sanctified Judgement", "nameEs": null, "why": "Devuelve parte del maná del sello al sentenciar." },
-          { "name": "Benediction", "nameEs": null, "why": "Abarata hechizos y habilidades instantáneas." },
-          { "name": "Holy Conduit", "nameEs": null, "why": "Reduce bastante el coste de Consecration y Exorcism." },
-          { "name": "Precision", "nameEs": null, "why": "Índice de golpe desde Protection; sustituible por Reverence." }
+          {
+            "name": "Unsealed Wrath",
+            "nameEs": null,
+            "why": "Talento final nuevo: guarda cargas del sello actual con cada golpe y las gasta al cambiar de sello."
+          },
+          {
+            "name": "Seal of Command",
+            "nameEs": null,
+            "why": "Sello principal con armas lentas (2.8 de velocidad o más lentas)."
+          },
+          {
+            "name": "Champion of the Light",
+            "nameEs": null,
+            "why": "Hace que poder con hechizos e intelecto sean de sus mejores estadísticas."
+          },
+          {
+            "name": "Sacred Arbiter",
+            "nameEs": null,
+            "why": "Holy Strike pega 20% más y refresca todas las sentencias del objetivo, incluso las de otros paladines."
+          },
+          {
+            "name": "Vengeance",
+            "nameEs": null,
+            "why": "Uno de los talentos de Retribution que aumentan el daño sagrado."
+          },
+          {
+            "name": "Sanctified Judgement",
+            "nameEs": null,
+            "why": "Devuelve parte del maná del sello al sentenciar."
+          },
+          {
+            "name": "Benediction",
+            "nameEs": null,
+            "why": "Abarata hechizos y habilidades instantáneas."
+          },
+          {
+            "name": "Holy Conduit",
+            "nameEs": null,
+            "why": "Reduce bastante el coste de Consecration y Exorcism."
+          },
+          {
+            "name": "Precision",
+            "nameEs": null,
+            "why": "Índice de golpe desde Protection; sustituible por Reverence."
+          }
         ],
         "calculatorUrl": "https://www.wowhead.com/forever/talent-calc/paladin/vgakgd050050002-503-05233011201301351_t0/2BCEhJddmNdRqgSt0BEJ1AC",
-        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/talent-builds-pve-dps"
+        "sourceUrl": "https://www.wowhead.com/forever/guide/classes/paladin/retribution/talent-builds-pve-dps",
+        "builds": [
+          {
+            "name": "Unsealed Wrath",
+            "split": "12/8/31",
+            "hash": "050050002-503-05233011201301351",
+            "trees": [
+              {
+                "tree": "Holy",
+                "points": 12,
+                "talents": [
+                  {
+                    "name": "Divine Strength",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Seals",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Holy Conduit",
+                    "rank": 2,
+                    "max": 2
+                  }
+                ]
+              },
+              {
+                "tree": "Protection",
+                "points": 8,
+                "talents": [
+                  {
+                    "name": "Divine Intellect",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Precision",
+                    "rank": 3,
+                    "max": 3
+                  }
+                ]
+              },
+              {
+                "tree": "Retribution",
+                "points": 31,
+                "talents": [
+                  {
+                    "name": "Benediction",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Judgement",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Conviction",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Sanctified Judgement",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Unyielding Faith",
+                    "rank": 1,
+                    "max": 2
+                  },
+                  {
+                    "name": "Seal of Command",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Pursuit of Justice",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Sacred Arbiter",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Two-Handed Weapon Specialization",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Repentance",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Vengeance",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Champion of the Light",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Unsealed Wrath",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/retribution-paladin/"
+          },
+          {
+            "name": "Shockadin",
+            "split": "23/0/28",
+            "hash": "05025210221021--0523301120130133",
+            "trees": [
+              {
+                "tree": "Holy",
+                "points": 23,
+                "talents": [
+                  {
+                    "name": "Divine Strength",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Reverence",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Improved Seals",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Purifying Power",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Divine Favor",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Holy Conduit",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Divine Precision",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Infusion of Light",
+                    "rank": 1,
+                    "max": 2
+                  },
+                  {
+                    "name": "Consecrated Ground",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Holy Shock",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Retribution",
+                "points": 28,
+                "talents": [
+                  {
+                    "name": "Benediction",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Improved Judgement",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Conviction",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Sanctified Judgement",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Unyielding Faith",
+                    "rank": 1,
+                    "max": 2
+                  },
+                  {
+                    "name": "Seal of Command",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Pursuit of Justice",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Sacred Arbiter",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Two-Handed Weapon Specialization",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Repentance",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Vengeance",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Champion of the Light",
+                    "rank": 3,
+                    "max": 5
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/retribution-paladin/"
+          }
+        ]
       },
       "rotation": [
         "Antes de tirar: Seal of the Crusader y Judgement para dejar el perjuicio en jefes; luego cambia a Seal of Command.",
@@ -176,21 +978,96 @@
         "Poder de ataque"
       ],
       "consumables": [
-        { "name": "Flask of Supreme Power", "nameEs": null, "type": "frasco", "note": "Mejor frasco para daño." },
-        { "name": "Elixir of Holy Power", "nameEs": null, "type": "elixir", "note": "Daño sagrado." },
-        { "name": "Greater Arcane Elixir", "nameEs": null, "type": "elixir", "note": "Poder con hechizos." },
-        { "name": "Elixir of the Mongoose", "nameEs": "Elixir de la mangosta", "type": "elixir", "note": "Agilidad y crítico." },
-        { "name": "Elixir of the Phalanx", "nameEs": "Elixir de la falange", "type": "elixir", "note": "Supervivencia extra." },
-        { "name": "Juju Power", "nameEs": "Poder juju", "type": "elixir", "note": "Fuerza." },
-        { "name": "Juju Might", "nameEs": "Poderío juju", "type": "elixir", "note": "Poder de ataque. Alternativa: Winterfall Firewater." },
-        { "name": "R.O.I.D.S.", "nameEs": "R.O.I.D.S.", "type": "otro", "note": "Consumible único de las Tierras Devastadas; al expirar, sigue con Ground Scorpok Assay y luego Cerebral Cortex Compound." },
-        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción de combate nueva de Forever." },
-        { "name": "Major Mana Potion", "nameEs": null, "type": "pocion", "note": "Para cuando falta maná (comparte reutilización con las demás pociones)." },
-        { "name": "Demonic Rune", "nameEs": null, "type": "otro", "note": "Maná extra; equivalente a Dark Rune. Comparte reutilización con las piedras de salud." },
-        { "name": "Shadow Oil", "nameEs": null, "type": "arma", "note": "Mejora de arma para un solo objetivo; Brilliant Wizard Oil para área." },
-        { "name": "Lobster Stew", "nameEs": null, "type": "comida", "note": "Alternativa: Baked Salmon. Come primero y luego Dragonbreath Chili." },
-        { "name": "Dragonbreath Chili", "nameEs": "Ají aliento de dragón", "type": "comida", "note": "Efecto adicional; úsalo después de la comida principal." },
-        { "name": "Rumsey Rum Black Label", "nameEs": null, "type": "otro", "note": "Bebida de aguante. Alternativa: Gordok Green Grog." }
+        {
+          "name": "Flask of Supreme Power",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Mejor frasco para daño."
+        },
+        {
+          "name": "Elixir of Holy Power",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Daño sagrado."
+        },
+        {
+          "name": "Greater Arcane Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Poder con hechizos."
+        },
+        {
+          "name": "Elixir of the Mongoose",
+          "nameEs": "Elixir de la mangosta",
+          "type": "elixir",
+          "note": "Agilidad y crítico."
+        },
+        {
+          "name": "Elixir of the Phalanx",
+          "nameEs": "Elixir de la falange",
+          "type": "elixir",
+          "note": "Supervivencia extra."
+        },
+        {
+          "name": "Juju Power",
+          "nameEs": "Poder juju",
+          "type": "elixir",
+          "note": "Fuerza."
+        },
+        {
+          "name": "Juju Might",
+          "nameEs": "Poderío juju",
+          "type": "elixir",
+          "note": "Poder de ataque. Alternativa: Winterfall Firewater."
+        },
+        {
+          "name": "R.O.I.D.S.",
+          "nameEs": "R.O.I.D.S.",
+          "type": "otro",
+          "note": "Consumible único de las Tierras Devastadas; al expirar, sigue con Ground Scorpok Assay y luego Cerebral Cortex Compound."
+        },
+        {
+          "name": "Major Spellblasting Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción de combate nueva de Forever."
+        },
+        {
+          "name": "Major Mana Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Para cuando falta maná (comparte reutilización con las demás pociones)."
+        },
+        {
+          "name": "Demonic Rune",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Maná extra; equivalente a Dark Rune. Comparte reutilización con las piedras de salud."
+        },
+        {
+          "name": "Shadow Oil",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Mejora de arma para un solo objetivo; Brilliant Wizard Oil para área."
+        },
+        {
+          "name": "Lobster Stew",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Alternativa: Baked Salmon. Come primero y luego Dragonbreath Chili."
+        },
+        {
+          "name": "Dragonbreath Chili",
+          "nameEs": "Ají aliento de dragón",
+          "type": "comida",
+          "note": "Efecto adicional; úsalo después de la comida principal."
+        },
+        {
+          "name": "Rumsey Rum Black Label",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Bebida de aguante. Alternativa: Gordok Green Grog."
+        }
       ],
       "sources": [
         "https://www.wowhead.com/forever/guide/classes/paladin/retribution/talent-builds-pve-dps",

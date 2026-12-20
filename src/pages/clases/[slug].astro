@@ -54,6 +54,28 @@ const parts = (s) => [
                   {s.talents.key.map((t) => (<><dt>{t.name}</dt><dd>{t.why}</dd></>))}
                 </dl>
               )}
+              {(s.talents.builds ?? []).length > 0 && (
+                <div class="builds part">
+                  <h4>{s.talents.builds.length > 1 ? 'Builds de raid según wowtbc.gg' : 'Build de raid según wowtbc.gg'}</h4>
+                  {s.talents.builds.map((b) => (
+                    <article class="build">
+                      <header>
+                        <h5>{b.name} <span>{b.split}</span></h5>
+                        <a class="btn" href={`/talentos/${c.slug}/#${b.hash}`}>Ver en la calculadora</a>
+                      </header>
+                      <div class="build-trees">
+                        {b.trees.map((t) => (
+                          <div>
+                            <p class="bt">{t.tree} <strong>{t.points}</strong></p>
+                            <ul>{t.talents.map((x) => <li>{x.name} <span>{x.rank}/{x.max}</span></li>)}</ul>
+                          </div>
+                        ))}
+                      </div>
+                      <p class="src"><a href={b.sourceUrl} rel="noopener">Guía original en wowtbc.gg</a></p>
+                    </article>
+                  ))}
+                </div>
+              )}
               <p class="part" style="display:flex;flex-wrap:wrap;gap:.6rem">
                 <a class="btn" href={`/talentos/${c.slug}/`}>Abrir la calculadora de talentos</a>
                 {s.talents.calculatorUrl && s.talents.calculatorUrl.includes('wowhead.com') && <a class="btn plain" href={s.talents.calculatorUrl} rel="noopener">Ver esta build en Wowhead</a>}

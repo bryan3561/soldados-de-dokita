@@ -3,7 +3,11 @@
   "name": "Chamán",
   "nameEn": "Shaman",
   "summary": "El chamán de Forever mantiene Elemental, Enhancement y Restoration, pero con tótems mucho más cómodos: enfriamiento global de 1 s, tótems de bufo que duran 5 minutos, barra de tótems con hechizos Call para invocar cuatro a la vez y Totemic Recall para recuperar maná. Frente a Classic, los imbues de arma duran 60 minutos, Windfury y Flametongue Totem son bufos de grupo, Fire Nova es un hechizo y hay talentos nuevos como Lava Burst, Lightning Overload, Maelstrom Weapon, Water Shield y Riptide.",
-  "roles": ["healer", "melee", "ranged"],
+  "roles": [
+    "healer",
+    "melee",
+    "ranged"
+  ],
   "specs": [
     {
       "slug": "restauracion",
@@ -15,18 +19,151 @@
       "talents": {
         "notes": "Method describe una sola build 'Deep Resto' sin reparto exacto de puntos: termina tomando casi todo el árbol de Restoration hasta Riptide, con Ancestral Knowledge para el Intelecto. La regeneración de maná se apoya en Water Shield, Mana Tide Totem y Mindfulness.",
         "key": [
-          { "name": "Riptide", "nameEs": null, "why": "Talento final de 31 puntos: sanación instantánea y periódica que además aumenta 50% el Chain Heal sobre ese objetivo; cooldown de 8 s desde el 15 dic." },
-          { "name": "Water Shield", "nameEs": null, "why": "Escudo nuevo que devuelve maná; junto con Mana Tide es la mayor mejora de comodidad." },
-          { "name": "Mana Tide Totem", "nameEs": null, "why": "Tótem de maná para el grupo; desde el 15 dic otorga 25% más maná." },
-          { "name": "Mindfulness", "nameEs": null, "why": "Regeneración por Espíritu mientras lanzas hechizos." },
-          { "name": "Ancestral Healing", "nameEs": null, "why": "Bufo de armadura para el tanque; se activa lanzándole Healing Wave de rango bajo." },
-          { "name": "Nature's Swiftness", "nameEs": null, "why": "Botón de emergencia con un Healing Wave o Chain Heal de rango máximo." },
-          { "name": "Purification", "nameEs": null, "why": "Más sanación y, desde el 15 dic, hasta 0.5 s menos de lanzamiento en Healing Wave y Chain Heal." },
-          { "name": "Tidal Focus", "nameEs": null, "why": "Reduce el costo de maná de las sanaciones 2/4/6/8/10% desde el 15 dic." },
-          { "name": "Ancestral Knowledge", "nameEs": null, "why": "Más Intelecto." }
+          {
+            "name": "Riptide",
+            "nameEs": null,
+            "why": "Talento final de 31 puntos: sanación instantánea y periódica que además aumenta 50% el Chain Heal sobre ese objetivo; cooldown de 8 s desde el 15 dic."
+          },
+          {
+            "name": "Water Shield",
+            "nameEs": null,
+            "why": "Escudo nuevo que devuelve maná; junto con Mana Tide es la mayor mejora de comodidad."
+          },
+          {
+            "name": "Mana Tide Totem",
+            "nameEs": null,
+            "why": "Tótem de maná para el grupo; desde el 15 dic otorga 25% más maná."
+          },
+          {
+            "name": "Mindfulness",
+            "nameEs": null,
+            "why": "Regeneración por Espíritu mientras lanzas hechizos."
+          },
+          {
+            "name": "Ancestral Healing",
+            "nameEs": null,
+            "why": "Bufo de armadura para el tanque; se activa lanzándole Healing Wave de rango bajo."
+          },
+          {
+            "name": "Nature's Swiftness",
+            "nameEs": null,
+            "why": "Botón de emergencia con un Healing Wave o Chain Heal de rango máximo."
+          },
+          {
+            "name": "Purification",
+            "nameEs": null,
+            "why": "Más sanación y, desde el 15 dic, hasta 0.5 s menos de lanzamiento en Healing Wave y Chain Heal."
+          },
+          {
+            "name": "Tidal Focus",
+            "nameEs": null,
+            "why": "Reduce el costo de maná de las sanaciones 2/4/6/8/10% desde el 15 dic."
+          },
+          {
+            "name": "Ancestral Knowledge",
+            "nameEs": null,
+            "why": "Más Intelecto."
+          }
         ],
         "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
-        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/restoration-shaman/talents"
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/restoration-shaman/talents",
+        "builds": [
+          {
+            "name": "Build estándar",
+            "split": "0/10/41",
+            "hash": "-055-5530003315513151",
+            "trees": [
+              {
+                "tree": "Enhancement",
+                "points": 10,
+                "talents": [
+                  {
+                    "name": "Thundering Strikes",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Ancestral Knowledge",
+                    "rank": 5,
+                    "max": 5
+                  }
+                ]
+              },
+              {
+                "tree": "Restoration",
+                "points": 41,
+                "talents": [
+                  {
+                    "name": "Improved Healing Wave",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Tidal Focus",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Mindfulness",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Ancestral Healing",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Healing Focus",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Water Shield",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Tidal Mastery",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Restorative Totems",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Mana Tide Totem",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Healing Way",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Nature's Swiftness",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Purification",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Riptide",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/restoration-shaman/"
+          }
+        ]
       },
       "rotation": [
         "Mantener los tótems adecuados para la situación (por ejemplo Strength of Earth y Windfury Totem; Fire Resistance Totem si hay mucho daño de Fuego).",
@@ -37,17 +174,68 @@
         "Nature's Swiftness + Healing Wave o Chain Heal de rango máximo en emergencias.",
         "Ajustar siempre el rango del hechizo a la sanación necesaria para cuidar el maná."
       ],
-      "stats": ["Poder de sanación", "Golpe crítico", "Intelecto", "Maná cada 5 s", "Espíritu"],
+      "stats": [
+        "Poder de sanación",
+        "Golpe crítico",
+        "Intelecto",
+        "Maná cada 5 s",
+        "Espíritu"
+      ],
       "consumables": [
-        { "name": "Flask of Distilled Wisdom", "nameEs": null, "type": "frasco", "note": "Frasco estándar de sanador." },
-        { "name": "Greater Cleric's Elixir", "nameEs": null, "type": "elixir", "note": "Poder de sanación." },
-        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "Maná cada 5 s." },
-        { "name": "Elixir of the Owl", "nameEs": null, "type": "elixir", "note": "Listado por Method entre las mejores opciones." },
-        { "name": "Elixir of Sages", "nameEs": null, "type": "elixir", "note": "Listado por Method entre las mejores opciones." },
-        { "name": "Sage's Tea", "nameEs": null, "type": "comida", "note": "Poder de sanación." },
-        { "name": "Major Mender's Potion", "nameEs": null, "type": "pocion", "note": "Poción recomendada." },
-        { "name": "Brilliant Mana Oil", "nameEs": null, "type": "arma", "note": "Aceite de arma para maná y sanación." },
-        { "name": "Brilliant Wizard Oil", "nameEs": null, "type": "arma", "note": "Aceite alternativo." }
+        {
+          "name": "Flask of Distilled Wisdom",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Frasco estándar de sanador."
+        },
+        {
+          "name": "Greater Cleric's Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Poder de sanación."
+        },
+        {
+          "name": "Greater Mageblood Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Maná cada 5 s."
+        },
+        {
+          "name": "Elixir of the Owl",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Listado por Method entre las mejores opciones."
+        },
+        {
+          "name": "Elixir of Sages",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Listado por Method entre las mejores opciones."
+        },
+        {
+          "name": "Sage's Tea",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Poder de sanación."
+        },
+        {
+          "name": "Major Mender's Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción recomendada."
+        },
+        {
+          "name": "Brilliant Mana Oil",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Aceite de arma para maná y sanación."
+        },
+        {
+          "name": "Brilliant Wizard Oil",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Aceite alternativo."
+        }
       ],
       "sources": [
         "https://www.method.gg/wow-forever/class-guides/restoration-shaman",
@@ -68,19 +256,182 @@
       "talents": {
         "notes": "Method muestra dos builds sin reparto exacto de puntos. La 'Recommended' es la opción por defecto si no necesitas regeneración de maná de Restoration. La 'Extra Hit & Mana Regen' toma Tidal Focus y Mindfulness en Restoration (según la guía, 5% de golpe y 50% de regeneración de maná en combate) y sigue en Elemental. Conviene la segunda con poco golpe en el equipo o en peleas largas; con varios objetivos ganan valor Call of Flame y Trial By Fire.",
         "key": [
-          { "name": "Stormstrike", "nameEs": "Golpe de tormenta", "why": "Golpe principal en cooldown; potencia el siguiente Lightning Bolt, Chain Lightning o Earth Shock." },
-          { "name": "Maelstrom Weapon", "nameEs": "Arma vorágine", "why": "Los golpes cuerpo a cuerpo acumulan cargas que aceleran Lightning Bolt; desde el 7 dic también da golpe con hechizos y más daño de Lightning Bolt por carga." },
-          { "name": "Rage of the Farseer", "nameEs": null, "why": "Talento final de 31 puntos: cooldown ofensivo de velocidad de ataque." },
-          { "name": "Mental Dexterity", "nameEs": "Destreza mental", "why": "Convierte Intelecto en poder de ataque." },
-          { "name": "Mental Quickness", "nameEs": null, "why": "Poder con hechizos basado en Intelecto." },
-          { "name": "Thundering Strikes", "nameEs": null, "why": "Golpe crítico para ataques y hechizos." },
-          { "name": "Shamanistic Focus", "nameEs": null, "why": "Gran reducción de maná para choques y Lightning Shield." },
-          { "name": "Tidal Focus", "nameEs": null, "why": "Opcional (Restoration): más valor cuando falta golpe en el equipo." },
-          { "name": "Mindfulness", "nameEs": null, "why": "Opcional (Restoration): regeneración de maná en combate." },
-          { "name": "Call of Flame", "nameEs": null, "why": "Opcional (Elemental): más daño de Flame Shock y Fire Nova en peleas con varios objetivos." }
+          {
+            "name": "Stormstrike",
+            "nameEs": "Golpe de tormenta",
+            "why": "Golpe principal en cooldown; potencia el siguiente Lightning Bolt, Chain Lightning o Earth Shock."
+          },
+          {
+            "name": "Maelstrom Weapon",
+            "nameEs": "Arma vorágine",
+            "why": "Los golpes cuerpo a cuerpo acumulan cargas que aceleran Lightning Bolt; desde el 7 dic también da golpe con hechizos y más daño de Lightning Bolt por carga."
+          },
+          {
+            "name": "Rage of the Farseer",
+            "nameEs": null,
+            "why": "Talento final de 31 puntos: cooldown ofensivo de velocidad de ataque."
+          },
+          {
+            "name": "Mental Dexterity",
+            "nameEs": "Destreza mental",
+            "why": "Convierte Intelecto en poder de ataque."
+          },
+          {
+            "name": "Mental Quickness",
+            "nameEs": null,
+            "why": "Poder con hechizos basado en Intelecto."
+          },
+          {
+            "name": "Thundering Strikes",
+            "nameEs": null,
+            "why": "Golpe crítico para ataques y hechizos."
+          },
+          {
+            "name": "Shamanistic Focus",
+            "nameEs": null,
+            "why": "Gran reducción de maná para choques y Lightning Shield."
+          },
+          {
+            "name": "Tidal Focus",
+            "nameEs": null,
+            "why": "Opcional (Restoration): más valor cuando falta golpe en el equipo."
+          },
+          {
+            "name": "Mindfulness",
+            "nameEs": null,
+            "why": "Opcional (Restoration): regeneración de maná en combate."
+          },
+          {
+            "name": "Call of Flame",
+            "nameEs": null,
+            "why": "Opcional (Elemental): más daño de Flame Shock y Fire Nova en peleas con varios objetivos."
+          }
         ],
         "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
-        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/enhancement-shaman/talents"
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/enhancement-shaman/talents",
+        "builds": [
+          {
+            "name": "Build estándar",
+            "split": "17/33/1",
+            "hash": "053303102-053030310051202251-01",
+            "trees": [
+              {
+                "tree": "Elemental",
+                "points": 17,
+                "talents": [
+                  {
+                    "name": "Concussion",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Elemental Devastation",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Reverberation",
+                    "rank": 3,
+                    "max": 5
+                  },
+                  {
+                    "name": "Call of Flame",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Elemental Focus",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Trial by Fire",
+                    "rank": 2,
+                    "max": 2
+                  }
+                ]
+              },
+              {
+                "tree": "Enhancement",
+                "points": 33,
+                "talents": [
+                  {
+                    "name": "Thundering Strikes",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Ancestral Knowledge",
+                    "rank": 3,
+                    "max": 5
+                  },
+                  {
+                    "name": "Mental Dexterity",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Elemental Weapons",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Shamanistic Focus",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Flurry",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Stormstrike",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Improved Ghost Wolf",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Mental Quickness",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Improved Stormstrike",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Maelstrom Weapon",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Rage of the Farseer",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Restoration",
+                "points": 1,
+                "talents": [
+                  {
+                    "name": "Tidal Focus",
+                    "rank": 1,
+                    "max": 5
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/enhancement-shaman/"
+          }
+        ]
       },
       "rotation": [
         "Colocar Searing Totem (o Magma Totem con varios objetivos) y los tótems de utilidad, normalmente Strength of Earth y Grace of Air.",
@@ -91,16 +442,62 @@
         "Fire Nova (con varios objetivos pasa por delante de Stormstrike y se usa en cooldown).",
         "Rage of the Farseer en las ventanas clave de daño."
       ],
-      "stats": ["Golpe >8% (17% máximo)", "Fuerza", "Intelecto", "Golpe crítico = Agilidad", "Espíritu = Maná cada 5 s"],
+      "stats": [
+        "Golpe >8% (17% máximo)",
+        "Fuerza",
+        "Intelecto",
+        "Golpe crítico = Agilidad",
+        "Espíritu = Maná cada 5 s"
+      ],
       "consumables": [
-        { "name": "Flask of Supreme Power", "nameEs": null, "type": "frasco", "note": "Frasco listado por Method." },
-        { "name": "Elixir of the Mongoose", "nameEs": null, "type": "elixir", "note": "Agilidad y crítico." },
-        { "name": "Elixir of the Grizzly", "nameEs": null, "type": "elixir", "note": "Listado por Method." },
-        { "name": "Elixir of Greater Strength", "nameEs": null, "type": "elixir", "note": "Fuerza." },
-        { "name": "Elixir of Ferocity", "nameEs": null, "type": "elixir", "note": "Listado por Method." },
-        { "name": "Mightfish Steak", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
-        { "name": "Major Frenzy Potion", "nameEs": null, "type": "pocion", "note": "Poción ofensiva física." },
-        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción ofensiva de hechizos." }
+        {
+          "name": "Flask of Supreme Power",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Frasco listado por Method."
+        },
+        {
+          "name": "Elixir of the Mongoose",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Agilidad y crítico."
+        },
+        {
+          "name": "Elixir of the Grizzly",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Listado por Method."
+        },
+        {
+          "name": "Elixir of Greater Strength",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Fuerza."
+        },
+        {
+          "name": "Elixir of Ferocity",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Listado por Method."
+        },
+        {
+          "name": "Mightfish Steak",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Comida recomendada."
+        },
+        {
+          "name": "Major Frenzy Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción ofensiva física."
+        },
+        {
+          "name": "Major Spellblasting Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción ofensiva de hechizos."
+        }
       ],
       "sources": [
         "https://www.method.gg/wow-forever/class-guides/enhancement-shaman",
@@ -121,19 +518,167 @@
       "talents": {
         "notes": "Method presenta dos builds sin reparto exacto de puntos. 'Standard (Single Target)' tiene casi todo fijo. 'Fire Nova' toma el daño extra y la reducción de cooldown de Fire Nova: rinde más con varios objetivos pero gasta más maná. Para el maná se apoya en Elemental Focus, Mindfulness y Water Shield.",
         "key": [
-          { "name": "Lightning Mastery", "nameEs": "Maestría en relámpagos", "why": "Cooldown principal (2 minutos desde el 7 dic); juntarlo con raciales o abalorios." },
-          { "name": "Call of Thunder", "nameEs": null, "why": "Talento dorado de 16 puntos; desde el 7 dic además reduce 50% el costo de maná de Lightning Bolt y Chain Lightning." },
-          { "name": "Lightning Overload", "nameEs": "Sobrecarga eléctrica", "why": "Probabilidad de lanzar una copia gratuita de Lightning Bolt o Chain Lightning a mitad de daño." },
-          { "name": "Elemental Alacrity", "nameEs": null, "why": "Reduce el tiempo de lanzamiento de los hechizos de relámpago." },
-          { "name": "Elemental Fury", "nameEs": null, "why": "Pasivo de daño." },
-          { "name": "Thundering Strikes", "nameEs": null, "why": "Pasivo de golpe crítico (árbol de Enhancement)." },
-          { "name": "Elemental Focus", "nameEs": null, "why": "Ayuda con el alto costo de maná." },
-          { "name": "Mindfulness", "nameEs": null, "why": "Regeneración de maná mientras lanzas (Restoration)." },
-          { "name": "Water Shield", "nameEs": null, "why": "Maná adicional (Restoration)." },
-          { "name": "Eye of the Storm", "nameEs": null, "why": "Opcional: resistencia al retroceso de lanzamiento." }
+          {
+            "name": "Lightning Mastery",
+            "nameEs": "Maestría en relámpagos",
+            "why": "Cooldown principal (2 minutos desde el 7 dic); juntarlo con raciales o abalorios."
+          },
+          {
+            "name": "Call of Thunder",
+            "nameEs": null,
+            "why": "Talento dorado de 16 puntos; desde el 7 dic además reduce 50% el costo de maná de Lightning Bolt y Chain Lightning."
+          },
+          {
+            "name": "Lightning Overload",
+            "nameEs": "Sobrecarga eléctrica",
+            "why": "Probabilidad de lanzar una copia gratuita de Lightning Bolt o Chain Lightning a mitad de daño."
+          },
+          {
+            "name": "Elemental Alacrity",
+            "nameEs": null,
+            "why": "Reduce el tiempo de lanzamiento de los hechizos de relámpago."
+          },
+          {
+            "name": "Elemental Fury",
+            "nameEs": null,
+            "why": "Pasivo de daño."
+          },
+          {
+            "name": "Thundering Strikes",
+            "nameEs": null,
+            "why": "Pasivo de golpe crítico (árbol de Enhancement)."
+          },
+          {
+            "name": "Elemental Focus",
+            "nameEs": null,
+            "why": "Ayuda con el alto costo de maná."
+          },
+          {
+            "name": "Mindfulness",
+            "nameEs": null,
+            "why": "Regeneración de maná mientras lanzas (Restoration)."
+          },
+          {
+            "name": "Water Shield",
+            "nameEs": null,
+            "why": "Maná adicional (Restoration)."
+          },
+          {
+            "name": "Eye of the Storm",
+            "nameEs": null,
+            "why": "Opcional: resistencia al retroceso de lanzamiento."
+          }
         ],
         "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
-        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/elemental-shaman/talents"
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/elemental-shaman/talents",
+        "builds": [
+          {
+            "name": "Build estándar",
+            "split": "32/11/8",
+            "hash": "5500331023001351-05500001-053",
+            "trees": [
+              {
+                "tree": "Elemental",
+                "points": 32,
+                "talents": [
+                  {
+                    "name": "Convection",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Concussion",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Elemental Alacrity",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Call of Flame",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Elemental Focus",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Trial by Fire",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Eye of the Storm",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Call of Thunder",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Lightning Overload",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Elemental Fury",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Lightning Mastery",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Enhancement",
+                "points": 11,
+                "talents": [
+                  {
+                    "name": "Thundering Strikes",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Ancestral Knowledge",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Shamanistic Focus",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Restoration",
+                "points": 8,
+                "talents": [
+                  {
+                    "name": "Tidal Focus",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Mindfulness",
+                    "rank": 3,
+                    "max": 3
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/elemental-shaman/"
+          }
+        ]
       },
       "rotation": [
         "Antes de la pelea: Searing Totem y tótems de utilidad para el grupo.",
@@ -143,16 +688,64 @@
         "Chain Lightning en cooldown solo si el maná lo permite.",
         "En área: Magma Totem, Fire Nova en cooldown, y Chain Lightning repetido durante Lightning Mastery (luego en cooldown)."
       ],
-      "stats": ["Golpe con hechizos (17%)", "Poder con hechizos", "Celeridad", "Golpe crítico", "Intelecto", "Maná cada 5 s", "Espíritu"],
+      "stats": [
+        "Golpe con hechizos (17%)",
+        "Poder con hechizos",
+        "Celeridad",
+        "Golpe crítico",
+        "Intelecto",
+        "Maná cada 5 s",
+        "Espíritu"
+      ],
       "consumables": [
-        { "name": "Flask of Supreme Power", "nameEs": null, "type": "frasco", "note": "Frasco ofensivo." },
-        { "name": "Elixir of Nature Power", "nameEs": null, "type": "elixir", "note": "Daño de Naturaleza." },
-        { "name": "Greater Arcane Elixir", "nameEs": null, "type": "elixir", "note": "Daño con hechizos." },
-        { "name": "Greater Mageblood Elixir", "nameEs": null, "type": "elixir", "note": "Maná cada 5 s." },
-        { "name": "Elixir of the Owl", "nameEs": null, "type": "elixir", "note": "Listado por Method." },
-        { "name": "Nightfin Soup", "nameEs": null, "type": "comida", "note": "En Forever da daño con hechizos en lugar de maná cada 5 s." },
-        { "name": "Major Spellblasting Potion", "nameEs": null, "type": "pocion", "note": "Poción ofensiva." },
-        { "name": "Brilliant Wizard Oil", "nameEs": null, "type": "arma", "note": "Aceite de arma." }
+        {
+          "name": "Flask of Supreme Power",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Frasco ofensivo."
+        },
+        {
+          "name": "Elixir of Nature Power",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Daño de Naturaleza."
+        },
+        {
+          "name": "Greater Arcane Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Daño con hechizos."
+        },
+        {
+          "name": "Greater Mageblood Elixir",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Maná cada 5 s."
+        },
+        {
+          "name": "Elixir of the Owl",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Listado por Method."
+        },
+        {
+          "name": "Nightfin Soup",
+          "nameEs": null,
+          "type": "comida",
+          "note": "En Forever da daño con hechizos en lugar de maná cada 5 s."
+        },
+        {
+          "name": "Major Spellblasting Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción ofensiva."
+        },
+        {
+          "name": "Brilliant Wizard Oil",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Aceite de arma."
+        }
       ],
       "sources": [
         "https://www.method.gg/wow-forever/class-guides/elemental-shaman",
@@ -191,7 +784,9 @@
     {
       "date": "2026-12-01",
       "title": "Hotfix 1 dic",
-      "items": ["Se corrigió que Windfury Totem (Tótem Viento Furioso) no otorgara su aumento de poder de ataque en el ataque extra."],
+      "items": [
+        "Se corrigió que Windfury Totem (Tótem Viento Furioso) no otorgara su aumento de poder de ataque en el ataque extra."
+      ],
       "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
     },
     {
@@ -206,7 +801,9 @@
     {
       "date": "2026-11-17",
       "title": "Hotfix 17 nov",
-      "items": ["Se corrigió que Flurry perdiera acumulaciones cuando conectaban los ataques de Windfury Totem."],
+      "items": [
+        "Se corrigió que Flurry perdiera acumulaciones cuando conectaban los ataques de Windfury Totem."
+      ],
       "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
     },
     {
@@ -223,13 +820,17 @@
     {
       "date": "2026-11-13",
       "title": "Hotfix 13 nov",
-      "items": ["Windfury Totem ahora se activa con todas las habilidades cuerpo a cuerpo, aunque no usen el arma de mano principal; las basadas en mano secundaria como Whirlwind y Mutilate siguen sin activarlo."],
+      "items": [
+        "Windfury Totem ahora se activa con todas las habilidades cuerpo a cuerpo, aunque no usen el arma de mano principal; las basadas en mano secundaria como Whirlwind y Mutilate siguen sin activarlo."
+      ],
       "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
     },
     {
       "date": "2026-11-11",
       "title": "Hotfix 11 nov",
-      "items": ["Se corrigió que Flametongue Totem (Tótem Lengua de Fuego) rango 2 no funcionara."],
+      "items": [
+        "Se corrigió que Flametongue Totem (Tótem Lengua de Fuego) rango 2 no funcionara."
+      ],
       "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
     },
     {

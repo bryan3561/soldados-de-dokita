@@ -3,7 +3,9 @@
   "name": "Pícaro",
   "nameEn": "Rogue",
   "summary": "En Forever el pícaro sigue siendo el especialista en sigilo, control y daño cuerpo a cuerpo con energía y puntos de combo, pero sus tres árboles fueron rehechos: Assassination gira en torno a venenos y Mutilate, Combat a golpes directos con algo de cleave y Subtlety a sangrados. Frente a Classic gana la habilidad Shank, puede equipar hachas de una mano, combina venenos con piedras de afilar y Expose Armor ya no bloquea el Sunder Armor del guerrero.",
-  "roles": ["melee"],
+  "roles": [
+    "melee"
+  ],
   "specs": [
     {
       "slug": "sutileza",
@@ -15,19 +17,197 @@
       "talents": {
         "notes": "Method describe dos builds sin publicar el reparto exacto de puntos. 'Deathmark' prioriza 100% de Garrote, mantiene Slice and Dice con pocos puntos de combo, usa Rupture a 3 puntos y Death Mark a 5. 'Hemo Seal Fate' usa Rupture a 4+ puntos y gasta el excedente en Eviscerate; es la recomendada cuando el encuentro tiene resistencia a sangrados. Ambas toman puntos en Assassination para la economía de energía y algunos en Combat para golpe.",
         "key": [
-          { "name": "Hemorrhage", "nameEs": null, "why": "Generador principal de puntos de combo; aumenta el daño de Rupture y Garrote sobre el objetivo (40% desde el 7 dic)." },
-          { "name": "Death Mark", "nameEs": null, "why": "Cooldown que da nombre a la build Deathmark; se lanza con 5 puntos de combo." },
-          { "name": "Elusiveness", "nameEs": null, "why": "Permite usar Vanish más seguido en combate para reaplicar Garrote o lanzar Ambush." },
-          { "name": "Boot Knife", "nameEs": "Cuchillo de bota", "why": "Junto con Initiative da más remates por encuentro; además abarata 10 de energía el siguiente remate cuando se activa." },
-          { "name": "Initiative", "nameEs": null, "why": "Más puntos de combo y, por lo tanto, más remates a lo largo de la pelea." },
-          { "name": "Premeditation", "nameEs": null, "why": "Se usa antes del pull para abrir con Slice and Dice." },
-          { "name": "Preparation", "nameEs": null, "why": "Reinicia cooldowns (incluido Shank) durante la apertura." },
-          { "name": "Blood Splatter", "nameEs": null, "why": "Talento de Assassination que aumenta mucho el valor de Garrote." },
-          { "name": "Ruthlessness / Vigor / Relentless Strikes", "nameEs": null, "why": "Talentos de Assassination que mejoran de forma notable la economía de energía y puntos de combo." },
-          { "name": "Precision", "nameEs": null, "why": "Talento de Combat que sube la probabilidad de golpe." }
+          {
+            "name": "Hemorrhage",
+            "nameEs": null,
+            "why": "Generador principal de puntos de combo; aumenta el daño de Rupture y Garrote sobre el objetivo (40% desde el 7 dic)."
+          },
+          {
+            "name": "Death Mark",
+            "nameEs": null,
+            "why": "Cooldown que da nombre a la build Deathmark; se lanza con 5 puntos de combo."
+          },
+          {
+            "name": "Elusiveness",
+            "nameEs": null,
+            "why": "Permite usar Vanish más seguido en combate para reaplicar Garrote o lanzar Ambush."
+          },
+          {
+            "name": "Boot Knife",
+            "nameEs": "Cuchillo de bota",
+            "why": "Junto con Initiative da más remates por encuentro; además abarata 10 de energía el siguiente remate cuando se activa."
+          },
+          {
+            "name": "Initiative",
+            "nameEs": null,
+            "why": "Más puntos de combo y, por lo tanto, más remates a lo largo de la pelea."
+          },
+          {
+            "name": "Premeditation",
+            "nameEs": null,
+            "why": "Se usa antes del pull para abrir con Slice and Dice."
+          },
+          {
+            "name": "Preparation",
+            "nameEs": null,
+            "why": "Reinicia cooldowns (incluido Shank) durante la apertura."
+          },
+          {
+            "name": "Blood Splatter",
+            "nameEs": null,
+            "why": "Talento de Assassination que aumenta mucho el valor de Garrote."
+          },
+          {
+            "name": "Ruthlessness / Vigor / Relentless Strikes",
+            "nameEs": null,
+            "why": "Talentos de Assassination que mejoran de forma notable la economía de energía y puntos de combo."
+          },
+          {
+            "name": "Precision",
+            "nameEs": null,
+            "why": "Talento de Combat que sube la probabilidad de golpe."
+          }
         ],
         "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
-        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/subtlety-rogue/talents"
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/subtlety-rogue/talents",
+        "builds": [
+          {
+            "name": "Build estándar",
+            "split": "12/8/31",
+            "hash": "00530301-320003-025210231321101151",
+            "trees": [
+              {
+                "tree": "Assassination",
+                "points": 12,
+                "talents": [
+                  {
+                    "name": "Malice",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Ruthlessness",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Improved Slice and Dice",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Blood Splatter",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Combat",
+                "points": 8,
+                "talents": [
+                  {
+                    "name": "Coup de Grace",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Efficient Strikes",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Precision",
+                    "rank": 3,
+                    "max": 3
+                  }
+                ]
+              },
+              {
+                "tree": "Subtlety",
+                "points": 31,
+                "talents": [
+                  {
+                    "name": "Master of Deception",
+                    "rank": 2,
+                    "max": 3
+                  },
+                  {
+                    "name": "Opportunity",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Dirty Deeds",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Camouflage",
+                    "rank": 1,
+                    "max": 3
+                  },
+                  {
+                    "name": "Dirty Tricks",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Initiative",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Premeditation",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Serrated Blades",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Elusiveness",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Ghostly Strike",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Quick Getaway",
+                    "rank": 1,
+                    "max": 2
+                  },
+                  {
+                    "name": "Preparation",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Hemorrhage",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Boot Knife",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Death Mark",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/subtlety-rogue/"
+          }
+        ]
       },
       "rotation": [
         "Antes del pull: Deadly Poison e Instant Poison en las armas y Premeditation.",
@@ -41,18 +221,75 @@
         "Hemo Seal Fate: gastar puntos sobrantes en Eviscerate (Cold Blood + Eviscerate a 5 puntos en la apertura).",
         "Omitir Expose Armor si hay un guerrero aplicando Sunder Armor."
       ],
-      "stats": ["Daño de arma", "Golpe = Pericia", "Agilidad", "Golpe crítico", "Fuerza", "Aguante"],
+      "stats": [
+        "Daño de arma",
+        "Golpe = Pericia",
+        "Agilidad",
+        "Golpe crítico",
+        "Fuerza",
+        "Aguante"
+      ],
       "consumables": [
-        { "name": "Flask of Natural Accuracy", "nameEs": null, "type": "frasco", "note": "Frasco recomendado por Method para las tres specs de pícaro." },
-        { "name": "Elixir of the Mongoose", "nameEs": null, "type": "elixir", "note": "Elixir ofensivo principal." },
-        { "name": "Grilled Squid", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
-        { "name": "Major Frenzy Potion", "nameEs": null, "type": "pocion", "note": "Poción ofensiva." },
-        { "name": "Major Healing Potion", "nameEs": null, "type": "pocion", "note": "Mejor poción de sanación disponible; combinar con vendas." },
-        { "name": "Deadly Poison", "nameEs": null, "type": "arma", "note": "Veneno para una de las armas." },
-        { "name": "Instant Poison", "nameEs": null, "type": "arma", "note": "Veneno para la otra arma." },
-        { "name": "Elemental Sharpening Stone", "nameEs": null, "type": "arma", "note": "En Forever se puede (y se debe) aplicar además de los venenos." },
-        { "name": "Thistle Tea", "nameEs": null, "type": "otro", "note": "Recupera energía." },
-        { "name": "Heavy Runecloth Bandage", "nameEs": null, "type": "otro", "note": "Consumible defensivo que puede decidir un encuentro." }
+        {
+          "name": "Flask of Natural Accuracy",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Frasco recomendado por Method para las tres specs de pícaro."
+        },
+        {
+          "name": "Elixir of the Mongoose",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Elixir ofensivo principal."
+        },
+        {
+          "name": "Grilled Squid",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Comida recomendada."
+        },
+        {
+          "name": "Major Frenzy Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción ofensiva."
+        },
+        {
+          "name": "Major Healing Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Mejor poción de sanación disponible; combinar con vendas."
+        },
+        {
+          "name": "Deadly Poison",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Veneno para una de las armas."
+        },
+        {
+          "name": "Instant Poison",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Veneno para la otra arma."
+        },
+        {
+          "name": "Elemental Sharpening Stone",
+          "nameEs": null,
+          "type": "arma",
+          "note": "En Forever se puede (y se debe) aplicar además de los venenos."
+        },
+        {
+          "name": "Thistle Tea",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Recupera energía."
+        },
+        {
+          "name": "Heavy Runecloth Bandage",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Consumible defensivo que puede decidir un encuentro."
+        }
       ],
       "sources": [
         "https://www.method.gg/wow-forever/class-guides/subtlety-rogue",
@@ -73,17 +310,187 @@
       "talents": {
         "notes": "Method presenta dos builds sin reparto exacto de puntos. 'Mutilate' maximiza venenos y Mutilate. 'Combat Venom' desplaza daño de los venenos hacia Shank, Venom, Dual Wield Specialization y Flash of Steel, y desbloquea Blade Flurry; se recomienda si preocupan las resistencias a veneno.",
         "key": [
-          { "name": "Mutilate", "nameEs": "Mutilar", "why": "Talento dorado de 21 puntos; generador principal. Desde el 7 dic hace 100% de daño de arma y 50% más a objetivos envenenados." },
-          { "name": "Venom", "nameEs": null, "why": "Talento dorado de 31 puntos que aumenta el daño y la probabilidad de aplicar venenos." },
-          { "name": "Ruthlessness / Vigor / Relentless Strikes", "nameEs": null, "why": "Mejoran la economía de energía y puntos de combo." },
-          { "name": "Blood Splatter", "nameEs": null, "why": "Aumenta mucho el valor de Garrote, que se aplica desde sigilo o con Vanish." },
-          { "name": "Cold Blood", "nameEs": null, "why": "Se combina con Eviscerate a 5 puntos de combo." },
-          { "name": "Improved Expose Armor", "nameEs": null, "why": "Obligatorio solo si te toca aplicar Expose Armor." },
-          { "name": "Flash of Steel", "nameEs": null, "why": "Aumenta el tiempo activo de Venom (build Combat Venom)." },
-          { "name": "Precision / Weapon Expertise", "nameEs": null, "why": "Golpe y pericia: de las mayores ganancias de daño disponibles." }
+          {
+            "name": "Mutilate",
+            "nameEs": "Mutilar",
+            "why": "Talento dorado de 21 puntos; generador principal. Desde el 7 dic hace 100% de daño de arma y 50% más a objetivos envenenados."
+          },
+          {
+            "name": "Venom",
+            "nameEs": null,
+            "why": "Talento dorado de 31 puntos que aumenta el daño y la probabilidad de aplicar venenos."
+          },
+          {
+            "name": "Ruthlessness / Vigor / Relentless Strikes",
+            "nameEs": null,
+            "why": "Mejoran la economía de energía y puntos de combo."
+          },
+          {
+            "name": "Blood Splatter",
+            "nameEs": null,
+            "why": "Aumenta mucho el valor de Garrote, que se aplica desde sigilo o con Vanish."
+          },
+          {
+            "name": "Cold Blood",
+            "nameEs": null,
+            "why": "Se combina con Eviscerate a 5 puntos de combo."
+          },
+          {
+            "name": "Improved Expose Armor",
+            "nameEs": null,
+            "why": "Obligatorio solo si te toca aplicar Expose Armor."
+          },
+          {
+            "name": "Flash of Steel",
+            "nameEs": null,
+            "why": "Aumenta el tiempo activo de Venom (build Combat Venom)."
+          },
+          {
+            "name": "Precision / Weapon Expertise",
+            "nameEs": null,
+            "why": "Golpe y pericia: de las mayores ganancias de daño disponibles."
+          }
         ],
         "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
-        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/assassination-rogue/talents"
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/assassination-rogue/talents",
+        "builds": [
+          {
+            "name": "Build estándar",
+            "split": "31/19/1",
+            "hash": "00530311231251031-32030302020103-001",
+            "trees": [
+              {
+                "tree": "Assassination",
+                "points": 31,
+                "talents": [
+                  {
+                    "name": "Malice",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Ruthlessness",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Improved Slice and Dice",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Vigor",
+                    "rank": 1,
+                    "max": 2
+                  },
+                  {
+                    "name": "Blood Splatter",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Lethality",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Vile Poisons",
+                    "rank": 3,
+                    "max": 5
+                  },
+                  {
+                    "name": "Cold Blood",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Improved Poisons",
+                    "rank": 2,
+                    "max": 5
+                  },
+                  {
+                    "name": "Relentless Strikes",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Venom",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Seal Fate",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Mutilate",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Combat",
+                "points": 19,
+                "talents": [
+                  {
+                    "name": "Coup de Grace",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Efficient Strikes",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Puncturing Wounds",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Precision",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Endurance",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Composure",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Flawless Execution",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Aggression",
+                    "rank": 3,
+                    "max": 3
+                  }
+                ]
+              },
+              {
+                "tree": "Subtlety",
+                "points": 1,
+                "talents": [
+                  {
+                    "name": "Opportunity",
+                    "rank": 1,
+                    "max": 5
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/assassination-rogue/"
+          }
+        ]
       },
       "rotation": [
         "Antes del pull: Deadly Poison e Instant Poison en las armas.",
@@ -95,18 +502,75 @@
         "Eviscerate a 5 puntos de combo.",
         "Omitir Expose Armor si hay un guerrero en el grupo."
       ],
-      "stats": ["Daño de arma", "Golpe = Pericia", "Agilidad", "Golpe crítico", "Fuerza", "Aguante"],
+      "stats": [
+        "Daño de arma",
+        "Golpe = Pericia",
+        "Agilidad",
+        "Golpe crítico",
+        "Fuerza",
+        "Aguante"
+      ],
       "consumables": [
-        { "name": "Flask of Natural Accuracy", "nameEs": null, "type": "frasco", "note": "Frasco recomendado." },
-        { "name": "Elixir of the Mongoose", "nameEs": null, "type": "elixir", "note": "Elixir ofensivo principal." },
-        { "name": "Grilled Squid", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
-        { "name": "Major Frenzy Potion", "nameEs": null, "type": "pocion", "note": "Poción ofensiva." },
-        { "name": "Major Healing Potion", "nameEs": null, "type": "pocion", "note": "Poción de sanación; combinar con vendas." },
-        { "name": "Deadly Poison", "nameEs": null, "type": "arma", "note": "Veneno de arma." },
-        { "name": "Instant Poison", "nameEs": null, "type": "arma", "note": "Veneno de arma." },
-        { "name": "Elemental Sharpening Stone", "nameEs": null, "type": "arma", "note": "Se aplica junto con los venenos." },
-        { "name": "Thistle Tea", "nameEs": null, "type": "otro", "note": "Recupera energía." },
-        { "name": "Heavy Runecloth Bandage", "nameEs": null, "type": "otro", "note": "Consumible defensivo." }
+        {
+          "name": "Flask of Natural Accuracy",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Frasco recomendado."
+        },
+        {
+          "name": "Elixir of the Mongoose",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Elixir ofensivo principal."
+        },
+        {
+          "name": "Grilled Squid",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Comida recomendada."
+        },
+        {
+          "name": "Major Frenzy Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción ofensiva."
+        },
+        {
+          "name": "Major Healing Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción de sanación; combinar con vendas."
+        },
+        {
+          "name": "Deadly Poison",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Veneno de arma."
+        },
+        {
+          "name": "Instant Poison",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Veneno de arma."
+        },
+        {
+          "name": "Elemental Sharpening Stone",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Se aplica junto con los venenos."
+        },
+        {
+          "name": "Thistle Tea",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Recupera energía."
+        },
+        {
+          "name": "Heavy Runecloth Bandage",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Consumible defensivo."
+        }
       ],
       "sources": [
         "https://www.method.gg/wow-forever/class-guides/assassination-rogue",
@@ -127,19 +591,312 @@
       "talents": {
         "notes": "Method ofrece dos variantes sin reparto exacto de puntos: 'Sinister Strike Focused' si no usas dagas y 'Backstab Focused' si las usas. Ambas bajan a Assassination por la economía de recursos. Con Hack and Slash hay combinaciones de armas a evitar: maza + maza, daga + hacha/espada y daga en mano principal con arma de puño.",
         "key": [
-          { "name": "Hack and Slash", "nameEs": null, "why": "Reemplaza las antiguas especializaciones de arma; el bono depende del tipo (mazas: penetración de armadura; hachas y espadas: ataque extra de mano principal; dagas y armas de puño: crítico en su mano)." },
-          { "name": "Aggression", "nameEs": null, "why": "Aumenta 10/20/30% el daño de Eviscerate y Sinister Strike desde el 7 dic." },
-          { "name": "Flawless Execution", "nameEs": null, "why": "Talento dorado de 16 puntos que reduce el costo de energía de Eviscerate." },
-          { "name": "Blade Flurry", "nameEs": null, "why": "Cleave; abre la pelea." },
-          { "name": "Adrenaline Rush", "nameEs": null, "why": "Cooldown de ráfaga de energía." },
-          { "name": "Precision / Weapon Expertise", "nameEs": null, "why": "Golpe y pericia, de las mayores ganancias de daño." },
-          { "name": "Puncturing Wounds", "nameEs": null, "why": "Variante de Backstab: probabilidad de punto de combo extra, por eso se remata a 4 puntos." },
-          { "name": "Deflection", "nameEs": null, "why": "Paso necesario para llegar a Riposte." },
-          { "name": "Ruthlessness / Vigor / Composure", "nameEs": null, "why": "Talentos de Assassination para la economía de recursos." },
-          { "name": "Blood Splatter", "nameEs": null, "why": "Aumenta el valor de Garrote aplicado con Vanish." }
+          {
+            "name": "Hack and Slash",
+            "nameEs": null,
+            "why": "Reemplaza las antiguas especializaciones de arma; el bono depende del tipo (mazas: penetración de armadura; hachas y espadas: ataque extra de mano principal; dagas y armas de puño: crítico en su mano)."
+          },
+          {
+            "name": "Aggression",
+            "nameEs": null,
+            "why": "Aumenta 10/20/30% el daño de Eviscerate y Sinister Strike desde el 7 dic."
+          },
+          {
+            "name": "Flawless Execution",
+            "nameEs": null,
+            "why": "Talento dorado de 16 puntos que reduce el costo de energía de Eviscerate."
+          },
+          {
+            "name": "Blade Flurry",
+            "nameEs": null,
+            "why": "Cleave; abre la pelea."
+          },
+          {
+            "name": "Adrenaline Rush",
+            "nameEs": null,
+            "why": "Cooldown de ráfaga de energía."
+          },
+          {
+            "name": "Precision / Weapon Expertise",
+            "nameEs": null,
+            "why": "Golpe y pericia, de las mayores ganancias de daño."
+          },
+          {
+            "name": "Puncturing Wounds",
+            "nameEs": null,
+            "why": "Variante de Backstab: probabilidad de punto de combo extra, por eso se remata a 4 puntos."
+          },
+          {
+            "name": "Deflection",
+            "nameEs": null,
+            "why": "Paso necesario para llegar a Riposte."
+          },
+          {
+            "name": "Ruthlessness / Vigor / Composure",
+            "nameEs": null,
+            "why": "Talentos de Assassination para la economía de recursos."
+          },
+          {
+            "name": "Blood Splatter",
+            "nameEs": null,
+            "why": "Aumenta el valor de Garrote aplicado con Vanish."
+          }
         ],
         "calculatorUrl": "https://www.method.gg/wow-forever/talent-calculator",
-        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/combat-rogue/talents"
+        "sourceUrl": "https://www.method.gg/wow-forever/class-guides/combat-rogue/talents",
+        "builds": [
+          {
+            "name": "Sinister Strike",
+            "split": "21/30/0",
+            "hash": "00530320241001-320013220201232115",
+            "trees": [
+              {
+                "tree": "Assassination",
+                "points": 21,
+                "talents": [
+                  {
+                    "name": "Malice",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Ruthlessness",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Improved Slice and Dice",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Vigor",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Lethality",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Vile Poisons",
+                    "rank": 4,
+                    "max": 5
+                  },
+                  {
+                    "name": "Cold Blood",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Venom",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Combat",
+                "points": 30,
+                "talents": [
+                  {
+                    "name": "Coup de Grace",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Efficient Strikes",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Deflection",
+                    "rank": 1,
+                    "max": 3
+                  },
+                  {
+                    "name": "Precision",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Improved Sprint",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Endurance",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Composure",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Flawless Execution",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Weapon Expertise",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Aggression",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Dual Wield Specialization",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Blade Flurry",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Hack and Slash",
+                    "rank": 1,
+                    "max": 5
+                  },
+                  {
+                    "name": "Flash of Steel",
+                    "rank": 5,
+                    "max": 5
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/combat-rogue/"
+          },
+          {
+            "name": "Backstab",
+            "split": "13/33/5",
+            "hash": "005303002-3203030202012321351-005",
+            "trees": [
+              {
+                "tree": "Assassination",
+                "points": 13,
+                "talents": [
+                  {
+                    "name": "Malice",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Ruthlessness",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Improved Slice and Dice",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Lethality",
+                    "rank": 2,
+                    "max": 2
+                  }
+                ]
+              },
+              {
+                "tree": "Combat",
+                "points": 33,
+                "talents": [
+                  {
+                    "name": "Coup de Grace",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Efficient Strikes",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Puncturing Wounds",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Precision",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Endurance",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Composure",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Flawless Execution",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Weapon Expertise",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Aggression",
+                    "rank": 3,
+                    "max": 3
+                  },
+                  {
+                    "name": "Dual Wield Specialization",
+                    "rank": 2,
+                    "max": 2
+                  },
+                  {
+                    "name": "Blade Flurry",
+                    "rank": 1,
+                    "max": 1
+                  },
+                  {
+                    "name": "Hack and Slash",
+                    "rank": 3,
+                    "max": 5
+                  },
+                  {
+                    "name": "Flash of Steel",
+                    "rank": 5,
+                    "max": 5
+                  },
+                  {
+                    "name": "Adrenaline Rush",
+                    "rank": 1,
+                    "max": 1
+                  }
+                ]
+              },
+              {
+                "tree": "Subtlety",
+                "points": 5,
+                "talents": [
+                  {
+                    "name": "Opportunity",
+                    "rank": 5,
+                    "max": 5
+                  }
+                ]
+              }
+            ],
+            "sourceUrl": "https://wowtbc.gg/warcraftforever/class-guides/combat-rogue/"
+          }
+        ]
       },
       "rotation": [
         "Antes del pull: Deadly Poison e Instant Poison en las armas.",
@@ -151,18 +908,75 @@
         "Eviscerate a 5 puntos de combo (a 4 en la variante Backstab para no desperdiciar los puntos extra de Puncturing Wounds).",
         "Omitir Expose Armor si hay un guerrero en el grupo."
       ],
-      "stats": ["Daño de arma", "Golpe = Pericia", "Agilidad", "Golpe crítico", "Fuerza", "Aguante"],
+      "stats": [
+        "Daño de arma",
+        "Golpe = Pericia",
+        "Agilidad",
+        "Golpe crítico",
+        "Fuerza",
+        "Aguante"
+      ],
       "consumables": [
-        { "name": "Flask of Natural Accuracy", "nameEs": null, "type": "frasco", "note": "Frasco recomendado." },
-        { "name": "Elixir of the Mongoose", "nameEs": null, "type": "elixir", "note": "Elixir ofensivo principal." },
-        { "name": "Grilled Squid", "nameEs": null, "type": "comida", "note": "Comida recomendada." },
-        { "name": "Major Frenzy Potion", "nameEs": null, "type": "pocion", "note": "Poción ofensiva." },
-        { "name": "Major Healing Potion", "nameEs": null, "type": "pocion", "note": "Poción de sanación; combinar con vendas." },
-        { "name": "Deadly Poison", "nameEs": null, "type": "arma", "note": "Veneno de arma." },
-        { "name": "Instant Poison", "nameEs": null, "type": "arma", "note": "Veneno de arma." },
-        { "name": "Elemental Sharpening Stone", "nameEs": null, "type": "arma", "note": "Se aplica junto con los venenos." },
-        { "name": "Thistle Tea", "nameEs": null, "type": "otro", "note": "Recupera energía." },
-        { "name": "Heavy Runecloth Bandage", "nameEs": null, "type": "otro", "note": "Consumible defensivo." }
+        {
+          "name": "Flask of Natural Accuracy",
+          "nameEs": null,
+          "type": "frasco",
+          "note": "Frasco recomendado."
+        },
+        {
+          "name": "Elixir of the Mongoose",
+          "nameEs": null,
+          "type": "elixir",
+          "note": "Elixir ofensivo principal."
+        },
+        {
+          "name": "Grilled Squid",
+          "nameEs": null,
+          "type": "comida",
+          "note": "Comida recomendada."
+        },
+        {
+          "name": "Major Frenzy Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción ofensiva."
+        },
+        {
+          "name": "Major Healing Potion",
+          "nameEs": null,
+          "type": "pocion",
+          "note": "Poción de sanación; combinar con vendas."
+        },
+        {
+          "name": "Deadly Poison",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Veneno de arma."
+        },
+        {
+          "name": "Instant Poison",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Veneno de arma."
+        },
+        {
+          "name": "Elemental Sharpening Stone",
+          "nameEs": null,
+          "type": "arma",
+          "note": "Se aplica junto con los venenos."
+        },
+        {
+          "name": "Thistle Tea",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Recupera energía."
+        },
+        {
+          "name": "Heavy Runecloth Bandage",
+          "nameEs": null,
+          "type": "otro",
+          "note": "Consumible defensivo."
+        }
       ],
       "sources": [
         "https://www.method.gg/wow-forever/class-guides/combat-rogue",
@@ -221,7 +1035,9 @@
     {
       "date": "2026-11-20",
       "title": "Hotfix 20 nov",
-      "items": ["Blade Flurry ahora hace que el daño de Shank golpee correctamente a un objetivo adicional."],
+      "items": [
+        "Blade Flurry ahora hace que el daño de Shank golpee correctamente a un objetivo adicional."
+      ],
       "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
     },
     {
