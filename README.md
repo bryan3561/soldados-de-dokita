@@ -42,3 +42,7 @@ Una tarea programada de Claude (`dokita-cambios-nocturnos`) corre cada noche a l
 - `npm run check-data` comprueba que los datos tienen la forma correcta.
 
 Sitio hecho por fans. World of Warcraft es una marca de Blizzard Entertainment.
+
+## Calculadora de talentos
+
+`/talentos/<clase>/` usa `src/data/talents.json` (467 talentos, 51 puntos). Los datos salen de la calculadora de Wowhead: nombres en inglés y descripciones en español e inglés. Para regenerarlos tras un parche, exporta los datos en ambos idiomas y ejecuta `node scripts/build-talents.mjs <export-en.json> <export-es.json>`.

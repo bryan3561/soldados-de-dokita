@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import Video from '../components/Video.astro';
+import ChangeList from '../components/ChangeList.astro';
+import { changes, classes, videos, raids, channel } from '../lib/data.js';
+const groups = [
+  ...raids.map((r) => ({ title: r.name, slug: r.slug, items: videos.filter((v) => v.raid === r.slug) })),
+  { title: 'Otras guías', slug: null, items: videos.filter((v) => !v.raid) },
+].filter((g) => g.items.length > 0);
+---
+<Base title="Novedades" description="Cambios de clase de WoW Forever resumidos cada noche y los videos nuevos del canal.">
+  <div class="page">
+    <header class="compact">
+      <h1>Novedades</h1>
+      <p class="lead">Cambios de clase y videos nuevos. Se actualiza solo cada noche a las 12.</p>
+    </header>
+
+    <div data-tabs data-tabs-top>
+      <nav class="tabs tabs-big" aria-label="Secciones">
+        <a data-tab href="#cambios">Cambios de clase</a>
+        <a data-tab href="#videos">Videos ({videos.length})</a>
+      </nav>
+
+      <section data-panel id="cambios">
+        <h2 class="sr">Cambios de clase</h2>
+        <p class="lead wide">Todos los cambios desde la beta, del más reciente al más antiguo. Para ver solo los de una clase:</p>
+        <p class="jump part">{classes.map((c) => <a href={`/clases/${c.slug}/#cambios`}>{c.name}</a>)}</p>
+        <div class="part"><ChangeList items={changes} /></div>
+      </section>
+
+      <section data-panel id="videos">
+        <h2 class="sr">Videos</h2>
+        <p class="lead wide">Del canal <a href={channel} rel="noopener">WoW Forever | Guías en español</a>, ordenados por raid.</p>
+        {groups.map((g) => (
+          <div class="part">
+            <h4>{g.slug ? <a href={`/raids/${g.slug}/`}>{g.title}</a> : g.title}</h4>
+            <div class="vgrid">
+              {g.items.map((v) => (
+                <div>
+                  <Video id={v.id} title={v.title} />
+                  <p>{v.boss ? <a href={`/raids/${v.raid}/#${v.boss}`}>{v.title}</a> : v.title}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        ))}
+      </section>
+    </div>
+  </div>
+</Base>

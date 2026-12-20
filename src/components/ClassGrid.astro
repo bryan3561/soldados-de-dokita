@@ -1,0 +1,16 @@
+---
+// Las nueve clases; cada spec enlaza a su pestaña.
+import { classes } from '../lib/data.js';
+---
+<div class="class-grid">
+  {classes.map((c) => (
+    <article style={`--c:${c.color}`}>
+      <h3><a href={`/clases/${c.slug}/`}>{c.name}</a></h3>
+      <p class="specs">
+        {c.specs.map((s) => (
+          <a href={`/clases/${c.slug}/#${s.slug}`} class={s.raid === 'meta' ? 'on' : ''}>{s.name}</a>
+        ))}
+      </p>
+    </article>
+  ))}
+</div>

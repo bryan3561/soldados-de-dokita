@@ -1,0 +1,25 @@
+---
+// Las tres raids, cada una con su lista de jefes. Cada jefe enlaza directo a su guía.
+import { raids } from '../lib/data.js';
+---
+<div class="raid-panels">
+  {raids.map((r) => (
+    <article class="raid-panel">
+      <header>
+        <h3><a href={`/raids/${r.slug}/`}>{r.name}</a></h3>
+        <p class="lead">{[r.nameEs, r.size && `${r.size} jugadores`].filter(Boolean).join(' · ')}</p>
+      </header>
+      <ol>
+        {r.bosses.map((b, i) => (
+          <li>
+            <a href={`/raids/${r.slug}/#${b.slug}`}>
+              <span class="num">{String(b.order ?? i + 1).padStart(2, '0')}</span>
+              <span class="bn">{b.name}</span>
+              {b.video && <svg class="vid" viewBox="0 0 24 24" width="14" height="14" role="img" aria-label="Con video"><path d="M8 5v14l11-7z" fill="currentColor" /></svg>}
+            </a>
+          </li>
+        ))}
+      </ol>
+    </article>
+  ))}
+</div>

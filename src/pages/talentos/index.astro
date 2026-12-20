@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import { classes } from '../../lib/data.js';
+import talents from '../../data/talents.json';
+---
+<Base title="Calculadora de talentos" description="Calculadora de talentos de WoW Forever para las nueve clases, con enlace para compartir tu build.">
+  <div class="page">
+    <header class="compact">
+      <h1>Talentos</h1>
+      <p class="lead">Calculadora de talentos de WoW Forever. Elige tu clase, reparte los {talents.points} puntos y comparte el enlace de tu build.</p>
+    </header>
+    <div class="class-grid">
+      {classes.map((c) => (
+        <article style={`--c:${c.color}`}>
+          <h3><a href={`/talentos/${c.slug}/`}>{c.name}</a></h3>
+          <p class="specs">{(talents.classes[c.slug] ?? []).map((t) => <span>{t.name}</span>)}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</Base>

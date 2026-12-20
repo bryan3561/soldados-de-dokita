@@ -7,109 +7,120 @@ export function getStaticPaths() {
   return raids.map((r) => ({ params: { slug: r.slug }, props: { raid: r } }));
 }
 const { raid } = Astro.props;
+const num = (b, i) => String(b.order ?? i + 1).padStart(2, '0');
 ---
 <Base title={raid.name} description={`Guía de ${raid.name} en WoW Forever: ${raid.bosses.length} jefes con tácticas por rol y video.`}>
   <div class="page">
-    <p class="crumb"><a href="/raids/">Raids</a></p>
-    <header>
+    <header class="compact">
+      <p class="crumb"><a href="/raids/">Raids</a></p>
       <h1>{raid.name}</h1>
-      <p class="lead">{raid.summary}</p>
-      <dl class="facts">
-        {raid.nameEs && <><dt>En español</dt><dd>{raid.nameEs}</dd></>}
-        {raid.size && <><dt>Tamaño</dt><dd>{raid.size} jugadores</dd></>}
-        {raid.location && <><dt>Entrada</dt><dd>{raid.location}</dd></>}
-        {raid.lockout && <><dt>Reinicio</dt><dd>{raid.lockout}</dd></>}
-        {raid.release && <><dt>Abrió</dt><dd>{fecha(raid.release)}</dd></>}
-      </dl>
+      <p class="lead">{[raid.nameEs, raid.size && `${raid.size} jugadores`, `${raid.bosses.length} ${raid.bosses.length === 1 ? 'jefe' : 'jefes'}`].filter(Boolean).join(' · ')}</p>
     </header>
 
-    <nav class="jump" aria-label="Jefes">
-      {raid.bosses.map((b) => <a href={`#${b.slug}`}>{b.name}</a>)}
-    </nav>
+    <div class="with-side" data-tabs data-tabs-top>
+      <nav class="side" aria-label="Jefes">
+        <a data-tab href="#resumen"><span class="num">··</span><span class="bn">Resumen</span></a>
+        {raid.bosses.map((b, i) => (
+          <a data-tab href={`#${b.slug}`}>
+            <span class="num">{num(b, i)}</span>
+            <span class="bn">{b.name}</span>
+            {b.video && <svg class="vid" viewBox="0 0 24 24" width="14" height="14" role="img" aria-label="Con video"><path d="M8 5v14l11-7z" fill="currentColor" /></svg>}
+          </a>
+        ))}
+      </nav>
 
-    {(raid.attunement || raid.prep.length > 0) && (
-      <section class="sec cols2">
-        {raid.attunement && (
-          <div>
-            <h2 style="font-size:clamp(1.4rem,2.2vw,2.2rem);margin-block-end:.8rem">Cómo entrar</h2>
-            <p>{raid.attunement}</p>
-          </div>
-        )}
-        {raid.prep.length > 0 && (
-          <div>
-            <h2 style="font-size:clamp(1.4rem,2.2vw,2.2rem);margin-block-end:.8rem">Antes de entrar</h2>
-            <ul class="bullets">{raid.prep.map((p) => <li>{p}</li>)}</ul>
-          </div>
-        )}
-      </section>
-    )}
+      <div class="stage">
+        <section data-panel id="resumen">
+          <h2>Resumen</h2>
+          <p class="intro">{raid.summary}</p>
+          <dl class="facts row">
+            {raid.location && <div><dt>Entrada</dt><dd>{raid.location}</dd></div>}
+            {raid.lockout && <div><dt>Reinicio</dt><dd>{raid.lockout}</dd></div>}
+            {raid.release && <div><dt>Abrió</dt><dd>{fecha(raid.release)}</dd></div>}
+          </dl>
+          {raid.attunement && (
+            <div class="part">
+              <h4>Cómo entrar</h4>
+              <p>{raid.attunement}</p>
+            </div>
+          )}
+          {raid.prep.length > 0 && (
+            <div class="part">
+              <h4>Antes de entrar</h4>
+              <ul class="bullets">{raid.prep.map((p) => <li>{p}</li>)}</ul>
+            </div>
+          )}
+          {raid.sources.length > 0 && <p class="src part">Fuentes: {raid.sources.map((s) => <a href={s} rel="noopener">{host(s)}</a>)}</p>}
+          {raid.bosses[0] && <p class="pager"><span></span><a class="btn" data-tab href={`#${raid.bosses[0].slug}`}>Primer jefe: {raid.bosses[0].name}</a></p>}
+        </section>
 
-    <div class="sec">
-      {raid.bosses.map((b, i) => (
-        <section class="block" id={b.slug}>
-          <div class="head">
-            <p class="lead">Jefe {b.order ?? i + 1}</p>
-            <h3>{b.name}</h3>
-            {b.nameEs && <p class="lead">{b.nameEs}</p>}
-            <p>{b.summary}</p>
-          </div>
-          <div class="body">
-            {b.video
-              ? <Video id={b.video.id} title={b.video.title} />
-              : <p class="src">Este jefe todavía no tiene video en el canal.</p>}
+        {raid.bosses.map((b, i) => {
+          const prev = raid.bosses[i - 1];
+          const next = raid.bosses[i + 1];
+          return (
+            <section data-panel id={b.slug}>
+              <p class="lead">Jefe {num(b, i)}{b.nameEs ? ` · ${b.nameEs}` : ''}</p>
+              <h2>{b.name}</h2>
+              <p class="intro">{b.summary}</p>
 
-            {b.abilities.length > 0 && (
-              <div>
-                <h4>Habilidades</h4>
-                <dl class="defs">
-                  {b.abilities.map((a) => (<><dt>{a.name}</dt><dd>{a.what}</dd></>))}
-                </dl>
-              </div>
-            )}
+              {b.video
+                ? <div class="part"><Video id={b.video.id} title={b.video.title} /></div>
+                : <p class="src part">Este jefe todavía no tiene video en el canal.</p>}
 
-            {b.phases.length > 0 && (
-              <div>
-                <h4>Fases</h4>
-                <div class="cols2">
-                  {b.phases.map((p) => (
-                    <div>
-                      <p><strong>{p.name}</strong></p>
-                      <ul class="bullets" style="margin-block-start:.4rem">{(p.notes ?? []).map((n) => <li>{n}</li>)}</ul>
+              {(b.tanks.length + b.healers.length + b.dps.length) > 0 && (
+                <div class="part cols">
+                  {[['Tanques', b.tanks], ['Sanadores', b.healers], ['DPS', b.dps]].map(([label, tips]) => tips.length > 0 && (
+                    <div class="role">
+                      <h4>{label}</h4>
+                      <ul class="bullets">{tips.map((t) => <li>{t}</li>)}</ul>
                     </div>
                   ))}
                 </div>
-              </div>
-            )}
+              )}
 
-            {(b.tanks.length + b.healers.length + b.dps.length) > 0 && (
-              <div class="cols">
-                {[['Tanques', b.tanks], ['Sanadores', b.healers], ['DPS', b.dps]].map(([label, tips]) => tips.length > 0 && (
-                  <div>
-                    <h4>{label}</h4>
-                    <ul class="bullets">{tips.map((t) => <li>{t}</li>)}</ul>
-                  </div>
-                ))}
-              </div>
-            )}
-
-            {b.loot.length > 0 && (
-              <details>
-                <summary>Botín destacado ({b.loot.length})</summary>
-                <div class="scroll">
-                  <table>
-                    <thead><tr><th>Objeto</th><th>Hueco</th><th>Para</th></tr></thead>
-                    <tbody>{b.loot.map((l) => <tr><td>{l.name}</td><td>{l.slot}</td><td>{l.for}</td></tr>)}</tbody>
-                  </table>
+              {b.abilities.length > 0 && (
+                <div class="part">
+                  <h4>Habilidades</h4>
+                  <dl class="defs">
+                    {b.abilities.map((a) => (<><dt>{a.name}</dt><dd>{a.what}</dd></>))}
+                  </dl>
                 </div>
-              </details>
-            )}
-          </div>
-        </section>
-      ))}
-    </div>
+              )}
 
-    {raid.sources.length > 0 && (
-      <p class="src sec">Fuentes: {raid.sources.map((s) => <a href={s} rel="noopener">{host(s)}</a>)}</p>
-    )}
+              {b.phases.length > 0 && (
+                <div class="part">
+                  <h4>Fases</h4>
+                  <div class="cols2">
+                    {b.phases.map((p) => (
+                      <div>
+                        <p><strong>{p.name}</strong></p>
+                        <ul class="bullets" style="margin-block-start:.4rem">{(p.notes ?? []).map((n) => <li>{n}</li>)}</ul>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {b.loot.length > 0 && (
+                <details class="part">
+                  <summary>Botín destacado ({b.loot.length})</summary>
+                  <div class="scroll">
+                    <table>
+                      <thead><tr><th>Objeto</th><th>Hueco</th><th>Para</th></tr></thead>
+                      <tbody>{b.loot.map((l) => <tr><td>{l.name}</td><td>{l.slot}</td><td>{l.for}</td></tr>)}</tbody>
+                    </table>
+                  </div>
+                </details>
+              )}
+
+              <p class="pager">
+                {prev ? <a class="btn plain" data-tab href={`#${prev.slug}`}>Anterior: {prev.name}</a> : <a class="btn plain" data-tab href="#resumen">Resumen</a>}
+                {next && <a class="btn" data-tab href={`#${next.slug}`}>Siguiente: {next.name}</a>}
+              </p>
+            </section>
+          );
+        })}
+      </div>
+    </div>
   </div>
 </Base>

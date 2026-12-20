@@ -1,0 +1,235 @@
+---
+import Base from '../../layouts/Base.astro';
+import { classes } from '../../lib/data.js';
+import talents from '../../data/talents.json';
+
+export function getStaticPaths() {
+  return classes.filter((c) => talents.classes[c.slug]).map((c) => ({ params: { slug: c.slug }, props: { c } }));
+}
+const { c } = Astro.props;
+const data = { points: talents.points, trees: talents.classes[c.slug] };
+---
+<Base title={`Talentos de ${c.name}`} description={`Calculadora de talentos de ${c.name} en WoW Forever: ${data.trees.map((t) => t.name).join(', ')}.`}>
+  <div class="page" style={`--c:${c.color}`}>
+    <header class="compact">
+      <p class="crumb"><a href="/talentos/">Talentos</a></p>
+      <h1 style="color:var(--c)">{c.name}</h1>
+      <nav class="jump" aria-label="Otras clases" style="margin-block:1rem 0">
+        {classes.map((o) => <a href={`/talentos/${o.slug}/`} aria-current={o.slug === c.slug ? 'page' : undefined}>{o.name}</a>)}
+      </nav>
+    </header>
+
+    <div class="calc" id="calc">
+      <div class="calc-bar">
+        <p class="calc-sum"><strong id="calc-split">0 / 0 / 0</strong> <span id="calc-left"></span> <span id="calc-level"></span></p>
+        <p class="calc-actions">
+          <button type="button" class="btn plain" id="calc-copy">Copiar enlace</button>
+          <button type="button" class="btn plain" id="calc-reset">Reiniciar todo</button>
+          <span class="calc-lang" role="group" aria-label="Idioma de las descripciones">
+            <button type="button" data-lang="es" aria-pressed="true">ES</button>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          </span>
+        </p>
+      </div>
+
+      <div class="calc-trees">
+        {data.trees.map((t, i) => (
+          <section class="tree" data-tree={i}>
+            <header>
+              <h2>{t.name}</h2>
+              <p><strong data-tree-total>0</strong> puntos <button type="button" class="tree-reset" data-reset={i}>Reiniciar</button></p>
+            </header>
+            <div class="tree-grid">
+              <svg viewBox="0 0 4 7" preserveAspectRatio="none" aria-hidden="true"></svg>
+              {t.talents.map((x) => (
+                <button type="button" class="talent" data-id={x.id} style={`grid-column:${x.col + 1};grid-row:${x.row + 1}`} aria-label={`${x.name}, 0 de ${x.max}`}>
+                  <img src={`https://wow.zamimg.com/images/wow/icons/large/${x.icon}.jpg`} alt="" width="56" height="56" loading="lazy" decoding="async" />
+                  <span class="rank">0/{x.max}</span>
+                </button>
+              ))}
+            </div>
+          </section>
+        ))}
+      </div>
+
+      <aside class="calc-info" id="calc-info" aria-live="polite">
+        <p class="hint">Pasa el cursor o toca un talento para ver qué hace. Clic suma un punto; clic derecho lo quita.</p>
+      </aside>
+
+      <p class="src part">
+        <a href={`/clases/${c.slug}/`}>Ver la guía de {c.name}</a>
+        <span>Datos de talentos: Wowhead. Iconos de Blizzard Entertainment.</span>
+      </p>
+    </div>
+  </div>
+
+  <script type="application/json" id="talent-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')}></script>
+  <script is:inline>
+    (() => {
+      const data = JSON.parse(document.getElementById('talent-data').textContent);
+      const trees = data.trees;
+      const state = trees.map((t) => Object.fromEntries(t.talents.map((x) => [x.id, 0])));
+      const find = (i, id) => trees[i].talents.find((x) => x.id === id);
+      const sum = (o) => Object.values(o).reduce((a, b) => a + b, 0);
+      const total = () => state.reduce((a, s) => a + sum(s), 0);
+      const below = (i, row) => trees[i].talents.reduce((a, x) => a + (x.row < row ? state[i][x.id] : 0), 0);
+      let lang = 'es';
+      try { lang = localStorage.getItem('talent-lang') === 'en' ? 'en' : 'es'; } catch {}
+      let selected = null; // [árbol, id]
+
+      // Reglas: puntos libres, puntos gastados en filas anteriores y talento previo.
+      const canAdd = (i, t) => state[i][t.id] < t.max && total() < data.points && below(i, t.row) >= t.pts
+        && (!t.req || state[i][t.req[0]] >= t.req[1]);
+      const valid = (i) => trees[i].talents.every((t) => !state[i][t.id]
+        || (below(i, t.row) >= t.pts && (!t.req || state[i][t.req[0]] >= t.req[1])));
+      const canRemove = (i, t) => {
+        if (!state[i][t.id]) return false;
+        state[i][t.id]--; const ok = valid(i); state[i][t.id]++;
+        return ok;
+      };
+      const change = (i, t, by) => {
+        if (by > 0 ? canAdd(i, t) : canRemove(i, t)) { state[i][t.id] += by; render(); save(); }
+      };
+
+      // La build va en la dirección: los rangos de cada árbol, en orden, separados por guiones.
+      const encode = () => state.map((s, i) => trees[i].talents.map((x) => s[x.id]).join('').replace(/0+$/, '')).join('-').replace(/-+$/, '');
+      const save = () => history.replaceState(null, '', encode() ? '#' + encode() : location.pathname);
+      function load() {
+        const parts = location.hash.slice(1).split('-');
+        trees.forEach((t, i) => {
+          const digits = /^\d*$/.test(parts[i] ?? '') ? (parts[i] ?? '') : '';
+          t.talents.forEach((x, k) => { state[i][x.id] = Math.min(Number(digits[k] ?? 0), x.max); });
+          if (!valid(i)) t.talents.forEach((x) => { state[i][x.id] = 0; });
+        });
+        if (total() > data.points) state.forEach((s) => Object.keys(s).forEach((k) => { s[k] = 0; }));
+      }
+
+      const root = document.getElementById('calc');
+      const info = document.getElementById('calc-info');
+      const cell = (i, id) => root.querySelector(`[data-tree="${i}"] [data-id="${id}"]`);
+
+      // Flechas entre un talento y el que lo requiere.
+      trees.forEach((t, i) => {
+        const svg = root.querySelector(`[data-tree="${i}"] svg`);
+        for (const x of t.talents) {
+          if (!x.req) continue;
+          const from = find(i, x.req[0]);
+          if (!from) continue;
+          const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+          const [x1, y1, x2, y2] = [from.col + 0.5, from.row + 0.5, x.col + 0.5, x.row + 0.5];
+          p.setAttribute('d', x1 === x2 || y1 === y2 ? `M${x1} ${y1}L${x2} ${y2}` : `M${x1} ${y1}L${x2} ${y1}L${x2} ${y2}`);
+          p.dataset.for = x.id;
+          svg.append(p);
+        }
+      });
+
+      function showInfo() {
+        if (!selected) return;
+        const [i, id] = selected;
+        const t = find(i, id);
+        const r = state[i][id];
+        const text = (k) => (lang === 'en' ? t.en : t.desc)[k];
+        const needs = [];
+        if (t.pts > 0 && below(i, t.row) < t.pts) needs.push(`Requiere ${t.pts} puntos en ${trees[i].name}.`);
+        if (t.req && state[i][t.req[0]] < t.req[1]) needs.push(`Requiere ${t.req[1]} ${t.req[1] === 1 ? 'punto' : 'puntos'} en ${find(i, t.req[0]).name}.`);
+        info.innerHTML = '';
+        const head = document.createElement('div');
+        head.className = 'info-head';
+        head.innerHTML = '<div><h3></h3><p class="rk"></p></div><p class="pm"><button type="button" data-by="-1" aria-label="Quitar un punto">−</button><button type="button" data-by="1" aria-label="Sumar un punto">+</button></p>';
+        head.querySelector('h3').textContent = t.name;
+        head.querySelector('.rk').textContent = `${trees[i].name} · Rango ${r}/${t.max}`;
+        head.querySelector('[data-by="-1"]').disabled = !canRemove(i, t);
+        head.querySelector('[data-by="1"]').disabled = !canAdd(i, t);
+        info.append(head);
+        const add = (label, body, cls) => {
+          const p = document.createElement('p');
+          if (cls) p.className = cls;
+          if (label) { const b = document.createElement('strong'); b.textContent = label + ' '; p.append(b); }
+          p.append(body);
+          info.append(p);
+        };
+        if (r > 0) add(r < t.max ? 'Ahora:' : '', text(r - 1));
+        if (r < t.max) add(r > 0 ? 'Siguiente rango:' : '', text(r), r > 0 ? 'next' : '');
+        for (const n of needs) add('', n, 'need');
+      }
+
+      function render() {
+        const left = data.points - total();
+        trees.forEach((t, i) => {
+          const sec = root.querySelector(`[data-tree="${i}"]`);
+          sec.querySelector('[data-tree-total]').textContent = sum(state[i]);
+          for (const x of t.talents) {
+            const b = cell(i, x.id);
+            const r = state[i][x.id];
+            b.querySelector('.rank').textContent = `${r}/${x.max}`;
+            b.setAttribute('aria-label', `${x.name}, ${r} de ${x.max}`);
+            b.classList.toggle('on', r > 0);
+            b.classList.toggle('max', r === x.max);
+            b.classList.toggle('open', r < x.max && canAdd(i, x));
+            b.classList.toggle('sel', !!selected && selected[0] === i && selected[1] === x.id);
+          }
+          for (const p of sec.querySelectorAll('svg path')) {
+            const x = find(i, Number(p.dataset.for));
+            p.classList.toggle('on', state[i][x.req[0]] >= x.req[1]);
+          }
+        });
+        document.getElementById('calc-split').textContent = state.map(sum).join(' / ');
+        document.getElementById('calc-left').textContent = `${left} ${left === 1 ? 'punto libre' : 'puntos libres'}`;
+        document.getElementById('calc-level').textContent = total() ? `· nivel ${9 + total()}` : '';
+        for (const b of root.querySelectorAll('[data-lang]')) b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
+        showInfo();
+      }
+
+      const pick = (b) => {
+        const i = Number(b.closest('[data-tree]').dataset.tree);
+        selected = [i, Number(b.dataset.id)];
+        return [i, find(i, selected[1])];
+      };
+      let touch = false;
+      root.addEventListener('pointerdown', (e) => { touch = e.pointerType === 'touch'; });
+      root.addEventListener('click', (e) => {
+        const b = e.target.closest('.talent');
+        if (b) {
+          const already = selected && cell(selected[0], selected[1]) === b;
+          const [i, t] = pick(b);
+          // Con el dedo, el primer toque solo muestra el talento; los puntos se ponen con + y −.
+          if (!touch || e.detail === 0) change(i, t, e.shiftKey ? -1 : 1);
+          render();
+          return;
+        }
+        const pm = e.target.closest('.pm button');
+        if (pm && selected) { change(selected[0], find(selected[0], selected[1]), Number(pm.dataset.by)); return; }
+        const rs = e.target.closest('[data-reset]');
+        if (rs) { const i = Number(rs.dataset.reset); Object.keys(state[i]).forEach((k) => { state[i][k] = 0; }); render(); save(); return; }
+        const lg = e.target.closest('[data-lang]');
+        if (lg) { lang = lg.dataset.lang; try { localStorage.setItem('talent-lang', lang); } catch {} render(); }
+      });
+      root.addEventListener('contextmenu', (e) => {
+        const b = e.target.closest('.talent');
+        if (!b) return;
+        e.preventDefault();
+        const [i, t] = pick(b);
+        change(i, t, -1);
+        render();
+      });
+      const peek = (e) => { const b = e.target.closest?.('.talent'); if (b && !touch) { pick(b); render(); } };
+      root.addEventListener('pointerover', peek);
+      root.addEventListener('focusin', peek);
+
+      document.getElementById('calc-reset').addEventListener('click', () => {
+        state.forEach((s) => Object.keys(s).forEach((k) => { s[k] = 0; }));
+        render(); save();
+      });
+      const copy = document.getElementById('calc-copy');
+      copy.addEventListener('click', async () => {
+        try { await navigator.clipboard.writeText(location.href); copy.textContent = 'Enlace copiado'; }
+        catch { copy.textContent = 'Copia la dirección de la barra'; }
+        setTimeout(() => { copy.textContent = 'Copiar enlace'; }, 2500);
+      });
+      addEventListener('hashchange', () => { load(); render(); });
+
+      load();
+      render();
+    })();
+  </script>
+</Base>

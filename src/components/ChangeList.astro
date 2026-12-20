@@ -1,0 +1,24 @@
+---
+// Lista de cambios de clase. `items` viene de `changes` (todas las clases) o de una sola clase.
+import { fecha, host } from '../lib/data.js';
+const { items, max = Infinity, showClass = true, short = false } = Astro.props;
+---
+<div class="records">
+  {items.length === 0 && <p class="empty">Todavía no hay cambios registrados.</p>}
+  {items.slice(0, max).map((ch) => (
+    <article>
+      <p class="when">{fecha(ch.date)}</p>
+      <div>
+        <p>
+          {showClass && <><a class="cname" style={`--c:${ch.color}`} href={`/clases/${ch.classSlug}/#cambios`}>{ch.className}</a> · </>}
+          <strong>{ch.title}</strong>
+        </p>
+        <ul style="margin-block-start:.4rem">
+          {(short ? ch.items.slice(0, 2) : ch.items).map((i) => <li>{i}</li>)}
+          {short && ch.items.length > 2 && <li>y {ch.items.length - 2} más</li>}
+        </ul>
+        {!short && ch.sourceUrl && <p class="src" style="margin-block-start:.4rem"><a href={ch.sourceUrl} rel="noopener">Fuente: {host(ch.sourceUrl)}</a></p>}
+      </div>
+    </article>
+  ))}
+</div>

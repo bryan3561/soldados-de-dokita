@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import { addons, game, classes, host } from '../lib/data.js';
+const general = game.raidConsumables ?? [];
+const types = [...new Set(general.map((k) => k.type))];
+const all = addons.addons ?? [];
+const cats = [...new Set(all.map((a) => a.category))];
+---
+<Base title="Preparación" description="Qué llevar y qué instalar para raid en WoW Forever: consumibles y addons.">
+  <div class="page">
+    <header class="compact">
+      <h1>Preparación</h1>
+      <p class="lead">Qué llevar en la mochila y qué instalar antes de raid.</p>
+    </header>
+
+    <div data-tabs data-tabs-top>
+      <nav class="tabs tabs-big" aria-label="Secciones">
+        <a data-tab href="#consumibles">Consumibles</a>
+        <a data-tab href="#addons">Addons</a>
+      </nav>
+
+      <section data-panel id="consumibles">
+        <h2 class="sr">Consumibles</h2>
+        <p class="lead wide">Lo que sirve a todo el raid. Los de cada spec están en la pestaña Consumibles de su clase.</p>
+        <p class="jump part">{classes.map((c) => <a href={`/clases/${c.slug}/`}>{c.name}</a>)}</p>
+        {general.length === 0 && <p class="empty part">Todavía no hay una lista general confirmada.</p>}
+        {types.map((t) => (
+          <div class="part">
+            <h4>{t}</h4>
+            <div class="scroll">
+              <table>
+                <thead><tr><th style="inline-size:30%">Objeto</th><th>Efecto</th><th style="inline-size:25%">Quién lo usa</th></tr></thead>
+                <tbody>{general.filter((k) => k.type === t).map((k) => <tr><td>{k.name}</td><td>{k.effect}</td><td>{k.who}</td></tr>)}</tbody>
+              </table>
+            </div>
+          </div>
+        ))}
+        {(game.sources ?? []).length > 0 && <p class="src part">Fuentes: {game.sources.map((u) => <a href={u} rel="noopener">{host(u)}</a>)}</p>}
+      </section>
+
+      <section data-panel id="addons">
+        <h2 class="sr">Addons</h2>
+        {addons.policy && (
+          <div>
+            <h4>Qué permite Forever</h4>
+            <p class="note">{addons.policy}</p>
+            {addons.policySourceUrl && <p class="src" style="margin-block-start:.6rem"><a href={addons.policySourceUrl} rel="noopener">Fuente: {host(addons.policySourceUrl)}</a></p>}
+          </div>
+        )}
+        {cats.map((cat) => (
+          <div class="part">
+            <h4>{cat}</h4>
+            <dl class="defs">
+              {all.filter((a) => a.category === cat).map((a) => (
+                <>
+                  <dt>
+                    <a href={a.url} rel="noopener">{a.name}</a>
+                    {a.required && <span class="tag on">Obligatorio</span>}
+                    {a.confirmed === false && <span class="tag">Sin confirmar</span>}
+                  </dt>
+                  <dd>{a.what}</dd>
+                </>
+              ))}
+            </dl>
+          </div>
+        ))}
+      </section>
+    </div>
+  </div>
+</Base>

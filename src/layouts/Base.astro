@@ -2,16 +2,15 @@
 import '@fontsource-variable/oxanium';
 import '../styles/global.css';
 import '../styles/menu.css';
-const { title, description, home = false } = Astro.props;
+const { title, description } = Astro.props;
 const path = Astro.url.pathname;
 const links = [
   ['/raids/', 'Raids'],
   ['/clases/', 'Clases'],
-  ['/cambios/', 'Cambios'],
-  ['/consumibles/', 'Consumibles'],
+  ['/talentos/', 'Talentos'],
+  ['/preparacion/', 'Preparación'],
+  ['/novedades/', 'Novedades'],
   ['/roster/', 'Roster'],
-  ['/addons/', 'Addons'],
-  ['/videos/', 'Videos'],
 ];
 const full = title ? `${title} · Los Soldados de Dokita` : 'Los Soldados de Dokita · Manual de raid de WoW Forever';
 const desc = description ?? 'Manual de raid del core 2 para WoW Forever: clases, talentos, consumibles y tácticas de cada jefe con video.';
@@ -33,23 +32,19 @@ const desc = description ?? 'Manual de raid del core 2 para WoW Forever: clases,
   </head>
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
-    {!home && (
-      <header class="top">
-        <nav class="menu" data-ts-menu="Menú" aria-label="Principal">
-          <a href="/" rel="home">Soldados de Dokita</a>
-          {links.map(([href, label]) => (
-            <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a>
-          ))}
-        </nav>
-      </header>
-    )}
+    <header class="top">
+      <nav class="menu" data-ts-menu="Menú" aria-label="Principal">
+        <a href="/" rel="home">Soldados de Dokita</a>
+        {links.map(([href, label]) => (
+          <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a>
+        ))}
+      </nav>
+    </header>
     <main id="contenido">
       <slot />
     </main>
     <footer class="foot">
-      <p>
-        Los Soldados de Dokita, core 2. Horda, WoW Forever.
-      </p>
+      <p>Los Soldados de Dokita, core 2. Horda, WoW Forever.</p>
       <p>
         Sitio hecho por fans. World of Warcraft es una marca de Blizzard Entertainment. Los videos son del canal
         <a href="https://www.youtube.com/@guiaswowforever" rel="noopener">WoW Forever | Guías en español</a>
@@ -70,6 +65,52 @@ const desc = description ?? 'Manual de raid del core 2 para WoW Forever: clases,
         b.replaceWith(f);
         f.focus();
       });
+
+      // Pestañas: cada [data-tabs] muestra uno solo de sus [data-panel]; el activo sale de la dirección (#id).
+      // Sin JavaScript se ven todos los paneles seguidos.
+      (() => {
+        const groups = [...document.querySelectorAll('[data-tabs]')];
+        if (!groups.length) return;
+        const own = (g) => [...g.querySelectorAll('[data-panel]')].filter((p) => p.parentElement.closest('[data-tabs]') === g);
+        function apply(scroll) {
+          const id = decodeURIComponent(location.hash.slice(1));
+          const el = id ? document.getElementById(id) : null;
+          const target = el && el.matches('[data-panel]') ? el : null;
+          for (const g of groups) {
+            const ps = own(g);
+            const active = ps.find((p) => target && (p === target || p.contains(target)))
+              ?? ps.find((p) => p.dataset.on === '1')
+              ?? ps[0];
+            for (const p of ps) { p.hidden = p !== active; p.dataset.on = p === active ? '1' : '0'; }
+          }
+          for (const a of document.querySelectorAll('a[data-tab]')) {
+            const p = document.getElementById(a.hash.slice(1));
+            if (p && !p.hidden) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+          }
+          // En móvil la lista de jefes es una tira horizontal: deja a la vista el jefe activo.
+          const side = document.querySelector('.side');
+          const cur = side?.querySelector('a[aria-current]');
+          if (cur && side.scrollWidth > side.clientWidth) side.scrollLeft = cur.offsetLeft - (side.clientWidth - cur.offsetWidth) / 2;
+          if (scroll && target) {
+            const anchor = target.closest('[data-tabs-top]') ?? target;
+            const top = anchor.getBoundingClientRect().top;
+            if (top < 0 || top > innerHeight * 0.5) anchor.scrollIntoView({ block: 'start' });
+          }
+        }
+        // Al pulsar una pestaña se cambia la dirección sin el salto brusco del navegador.
+        document.addEventListener('click', (e) => {
+          const a = e.target.closest('a[data-tab]');
+          if (!a || a.pathname !== location.pathname) return;
+          e.preventDefault();
+          history.pushState(null, '', a.hash);
+          apply(true);
+        });
+        addEventListener('hashchange', () => apply(true));
+        addEventListener('popstate', () => apply(false));
+        apply(false);
+        // Si se entra con un enlace directo a un jefe o spec, deja las pestañas a la vista.
+        addEventListener('load', () => { if (location.hash) apply(true); });
+      })();
     </script>
   </body>
 </html>

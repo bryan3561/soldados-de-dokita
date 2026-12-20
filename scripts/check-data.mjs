@@ -40,7 +40,7 @@ for (const x of v?.videos ?? []) {
   seen.add(x.id);
   if (x.boss && !bosses.has(`${x.raid}/${x.boss}`)) errors.push(`videos.json: ${x.id} apunta a un jefe que no existe (${x.raid}/${x.boss})`);
 }
-for (const name of ['roster.json', 'addons.json', 'game.json']) {
+for (const name of ['roster.json', 'addons.json', 'game.json', 'talents.json']) {
   if (fs.existsSync(path.join(DATA, name))) read(path.join(DATA, name));
 }
 

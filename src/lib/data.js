@@ -26,6 +26,14 @@ export const addons = pick('addons', { addons: [] });
 export const roster = pick('roster', { members: [] });
 
 const bisBySlug = Object.fromEntries(Object.values(bisFiles).map((b) => [b.slug, b]));
+// Empareja la lista de equipo con su spec por el nombre en inglés (el druida feral, por oso o gato).
+function bisFor(classSlug, spec) {
+  const all = list(bisBySlug[classSlug]?.specs);
+  const en = String(spec.nameEn ?? '').toLowerCase();
+  return all.find((b) => String(b.nameEn ?? '').toLowerCase() === en)
+    ?? all.find((b) => ['bear', 'cat'].some((k) => en.includes(k) && String(b.nameEn ?? '').toLowerCase().includes(k)))
+    ?? null;
+}
 
 export const classes = Object.values(classFiles)
   .map((c) => ({
@@ -40,6 +48,7 @@ export const classes = Object.values(classFiles)
       stats: list(s.stats),
       consumables: list(s.consumables),
       sources: list(s.sources),
+      bis: bisFor(c.slug, s),
     })),
     changes: list(c.changes)
       .map((ch) => ({ ...ch, items: list(ch.items) }))
