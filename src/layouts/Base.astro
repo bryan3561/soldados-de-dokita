@@ -111,6 +111,22 @@ const desc = description ?? 'Manual de raid del core 2 para WoW Forever: clases,
         // Si se entra con un enlace directo a un jefe o spec, deja las pestañas a la vista.
         addEventListener('load', () => { if (location.hash) apply(true); });
       })();
+    
+      // Builds en solo lectura: muestra el talento señalado debajo de sus árboles.
+      const tip = (e) => {
+        const t = e.target.closest?.('.mini .talent');
+        const out = t?.closest('.build')?.querySelector('[data-tip-out]');
+        if (!out) return;
+        out.textContent = '';
+        const b = document.createElement('strong');
+        b.textContent = t.dataset.tip + ' ';
+        out.append(b, t.dataset.desc);
+        t.closest('.build').querySelectorAll('.talent.sel').forEach((x) => x.classList.remove('sel'));
+        t.classList.add('sel');
+      };
+      document.addEventListener('pointerover', tip);
+      document.addEventListener('focusin', tip);
+      document.addEventListener('click', tip);
     </script>
   </body>
 </html>

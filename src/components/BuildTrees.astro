@@ -1,0 +1,41 @@
+---
+// Árboles de talentos de una build, en solo lectura, con el mismo aspecto que la calculadora.
+import talents from '../data/talents.json';
+const { classSlug, hash } = Astro.props;
+const parts = String(hash ?? '').split('-');
+const trees = (talents.classes[classSlug] ?? []).map((t, i) => {
+  const digits = parts[i] ?? '';
+  const list = t.talents.map((x, k) => ({ ...x, rank: Math.min(Number(digits[k] ?? 0), x.max) }));
+  const arrows = list.filter((x) => x.req).map((x) => {
+    const from = list.find((y) => y.id === x.req[0]);
+    if (!from) return null;
+    const [x1, y1, x2, y2] = [from.col + 0.5, from.row + 0.5, x.col + 0.5, x.row + 0.5];
+    return { d: x1 === x2 || y1 === y2 ? `M${x1} ${y1}L${x2} ${y2}` : `M${x1} ${y1}L${x2} ${y1}L${x2} ${y2}`, on: x.rank > 0 };
+  }).filter(Boolean);
+  return { name: t.name, points: list.reduce((a, x) => a + x.rank, 0), list, arrows };
+});
+---
+<div class="calc-trees mini">
+  {trees.map((t) => (
+    <section class={`tree${t.points ? '' : ' empty'}`}>
+      <header>
+        <h6>{t.name}</h6>
+        <p><strong>{t.points}</strong> puntos</p>
+      </header>
+      <div class="tree-grid" role="list" aria-label={`Talentos de ${t.name}`}>
+        <svg viewBox="0 0 4 7" preserveAspectRatio="none" aria-hidden="true">
+          {t.arrows.map((a) => <path d={a.d} class={a.on ? 'on' : undefined} />)}
+        </svg>
+        {t.list.map((x) => (
+          <div role="listitem" tabindex="0" class={`talent${x.rank ? ' on' : ''}${x.rank === x.max ? ' max' : ''}`}
+            style={`grid-column:${x.col + 1};grid-row:${x.row + 1}`}
+            data-tip={`${x.name} ${x.rank}/${x.max}`} data-desc={x.desc[Math.max(x.rank, 1) - 1]}
+            aria-label={`${x.name}, ${x.rank} de ${x.max}`}>
+            <img src={`https://wow.zamimg.com/images/wow/icons/large/${x.icon}.jpg`} alt="" width="56" height="56" loading="lazy" decoding="async" />
+            <span class="rank">{x.rank}/{x.max}</span>
+          </div>
+        ))}
+      </div>
+    </section>
+  ))}
+</div>

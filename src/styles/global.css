@@ -407,3 +407,14 @@ tbody tr:hover { background: rgb(255 255 255 / .03); }
 .presets a { font-family: var(--display); font-size: .85rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; text-decoration: none; padding: .45em .8em; background: var(--panel); color: var(--ink); border-inline-start: 2px solid var(--c); }
 .presets a:hover { color: var(--c); }
 .presets small { color: var(--teal); margin-inline-start: .3em; font-variant-numeric: tabular-nums; }
+
+/* Árboles de una build en solo lectura */
+.calc-trees.mini { --cell: 3.1rem; margin-block-start: 0; grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr)); gap: .8rem; }
+.mini .tree { padding: .8rem; background: var(--panel); }
+.mini .tree.empty { opacity: .55; }
+.mini .tree h6 { font-family: var(--display); font-size: 1rem; text-transform: uppercase; letter-spacing: .04em; color: var(--c); }
+.mini .talent { cursor: help; }
+.mini .talent .rank { font-size: .62rem; inset: auto -0.35rem -0.4rem auto; }
+.mini .talent:not(.on) .rank { display: none; }
+.build .tip { min-block-size: 3.2em; color: var(--soft); font-size: .95rem; max-inline-size: 90ch; }
+.build .tip strong { color: var(--teal); }
