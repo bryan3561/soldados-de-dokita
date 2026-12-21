@@ -869,6 +869,14 @@
       "sourceUrl": "https://www.wowhead.com/forever/news/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes-384307"
     },
     {
+      "date": "2026-12-16",
+      "title": "Hotfix 16 dic",
+      "items": [
+        "Fury: se corrigió que el talento Enrage no otorgara el aumento de daño correcto cuando el guerrero recibía un golpe crítico."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
+    },
+    {
       "date": "2026-12-15",
       "title": "Ajuste de clases 15 dic (anunciado el 11 dic)",
       "items": [

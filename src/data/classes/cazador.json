@@ -923,6 +923,17 @@
   ],
   "changes": [
     {
+      "date": "2026-12-10",
+      "title": "Hotfix 10 dic",
+      "items": [
+        "Se corrigió que Explosive Trap no golpeara de forma consistente a los objetivos.",
+        "Explosive Trap de varios cazadores ya puede estar activa a la vez sobre el mismo objetivo.",
+        "Se corrigió que Explosive Trap no activara Entrapment.",
+        "Frost Trap de varios cazadores ya puede estar activa a la vez sobre el mismo objetivo."
+      ],
+      "sourceUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
+    },
+    {
       "date": "2026-12-08",
       "title": "Hotfix 8 dic",
       "items": [

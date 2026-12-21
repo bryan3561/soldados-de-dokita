@@ -2,6 +2,12 @@
   "channel": "https://www.youtube.com/@guiaswowforever",
   "videos": [
     {
+      "id": "ww56JjNmfwg",
+      "title": "Guía del Rey Salvaje en WoW Forever: tácticas del último jefe de la Cima Hyjal",
+      "raid": "hyjal-summit",
+      "boss": "the-wild-king"
+    },
+    {
       "id": "o2erlNWk65s",
       "title": "Guía de Umbrinoth en WoW Forever: cómo llegar y tácticas del jefe oculto del Túmulo",
       "raid": "barrow-deeps",
