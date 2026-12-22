@@ -2,6 +2,12 @@
   "channel": "https://www.youtube.com/@guiaswowforever",
   "videos": [
     {
+      "id": "yKlj2nDzJCI",
+      "title": "Broche de las Celadoras: cómo abrir la puerta en WoW Forever",
+      "raid": null,
+      "boss": null
+    },
+    {
       "id": "ww56JjNmfwg",
       "title": "Guía del Rey Salvaje en WoW Forever: tácticas del último jefe de la Cima Hyjal",
       "raid": "hyjal-summit",

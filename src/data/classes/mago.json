@@ -1152,6 +1152,21 @@
   ],
   "changes": [
     {
+      "date": "2026-12-22",
+      "title": "Ajuste de clases 22 dic (anunciado el 21 dic)",
+      "items": [
+        "Entra en vigor con el mantenimiento semanal de cada región (22 de diciembre en América, 23 en Europa).",
+        "Pyroblast: daño de impacto (no periódico) aumentado 11 %.",
+        "Fire Blast: daño base aumentado 9 %.",
+        "Fireball: daño de impacto (no periódico) aumentado 13 %.",
+        "Scorch: daño aumentado 12 %.",
+        "Arcane Missiles: daño aumentado 13 %.",
+        "Arcane Blast: daño aumentado 14 %.",
+        "Arcane Wrath: daño aumentado 19 %."
+      ],
+      "sourceUrl": "https://www.wowhead.com/forever/news/mage-buffs-coming-tomorrow-with-weekly-reset-384317"
+    },
+    {
       "date": "2026-12-17",
       "title": "Hotfix 17 dic",
       "items": [
