@@ -1,0 +1,5070 @@
+{
+ "updated": "2026-12-26",
+ "faction": "Horde",
+ "sourceUrl": "https://timesaver.gg/tools/wow-forever/professions",
+ "professions": [
+  {
+   "slug": "leatherworking",
+   "name": "Leatherworking",
+   "kind": "crafting",
+   "icon": "trade_leatherworking",
+   "sourceUrl": "https://timesaver.gg/tools/wow-forever/professions/leatherworking",
+   "ranks": [
+    {
+     "rank": "Apprentice",
+     "trainAt": 1,
+     "upTo": 75,
+     "steps": [
+      {
+       "from": 1,
+       "to": 52,
+       "qty": 68,
+       "name": "Light Armor Kit",
+       "url": "https://www.wowhead.com/forever/item=2304",
+       "icon": "inv_misc_armorkit_17",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 68,
+         "name": "Light Leather",
+         "url": "https://www.wowhead.com/forever/item=2318",
+         "icon": "inv_misc_leatherscrap_03",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 52,
+       "to": 56,
+       "qty": 5,
+       "name": "Cured Light Hide",
+       "url": "https://www.wowhead.com/forever/item=4231",
+       "icon": "inv_misc_pelt_wolf_01",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 5,
+         "name": "Light Hide",
+         "url": "https://www.wowhead.com/forever/item=783",
+         "icon": "inv_misc_pelt_wolf_ruin_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 5,
+         "name": "Salt",
+         "url": "https://www.wowhead.com/forever/item=4289",
+         "icon": "inv_misc_dust_02",
+         "quality": 1,
+         "vendor": true
+        }
+       ]
+      },
+      {
+       "from": 56,
+       "to": 89,
+       "qty": 44,
+       "name": "Embossed Leather Gloves",
+       "url": "https://www.wowhead.com/forever/item=4239",
+       "icon": "inv_gauntlets_05",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 132,
+         "name": "Light Leather",
+         "url": "https://www.wowhead.com/forever/item=2318",
+         "icon": "inv_misc_leatherscrap_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 88,
+         "name": "Coarse Thread",
+         "url": "https://www.wowhead.com/forever/item=2320",
+         "icon": "inv_fabric_linen_03",
+         "quality": 1,
+         "vendor": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Journeyman",
+     "trainAt": 50,
+     "upTo": 150,
+     "steps": [
+      {
+       "from": 89,
+       "to": 94,
+       "qty": 7,
+       "name": "Fine Leather Belt",
+       "url": "https://www.wowhead.com/forever/item=4246",
+       "icon": "inv_belt_04",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 42,
+         "name": "Light Leather",
+         "url": "https://www.wowhead.com/forever/item=2318",
+         "icon": "inv_misc_leatherscrap_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 14,
+         "name": "Coarse Thread",
+         "url": "https://www.wowhead.com/forever/item=2320",
+         "icon": "inv_fabric_linen_03",
+         "quality": 1,
+         "vendor": true
+        }
+       ]
+      },
+      {
+       "from": 94,
+       "to": 118,
+       "qty": 44,
+       "name": "Fine Leather Boots",
+       "url": "https://www.wowhead.com/forever/item=2307",
+       "icon": "inv_boots_06",
+       "quality": 2,
+       "isNew": false,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 308,
+         "name": "Light Leather",
+         "url": "https://www.wowhead.com/forever/item=2318",
+         "icon": "inv_misc_leatherscrap_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 88,
+         "name": "Coarse Thread",
+         "url": "https://www.wowhead.com/forever/item=2320",
+         "icon": "inv_fabric_linen_03",
+         "quality": 1,
+         "vendor": true
+        }
+       ]
+      },
+      {
+       "from": 118,
+       "to": 125,
+       "qty": 7,
+       "name": "Hillman's Belt",
+       "url": "https://www.wowhead.com/forever/item=4250",
+       "icon": "inv_belt_06",
+       "quality": 2,
+       "isNew": false,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 56,
+         "name": "Medium Leather",
+         "url": "https://www.wowhead.com/forever/item=2319",
+         "icon": "inv_misc_leatherscrap_05",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 7,
+         "name": "Elixir of Wisdom",
+         "url": "https://www.wowhead.com/forever/item=3383",
+         "icon": "inv_potion_06",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 14,
+         "name": "Fine Thread",
+         "url": "https://www.wowhead.com/forever/item=2321",
+         "icon": "inv_fabric_wool_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 125,
+       "to": 129,
+       "qty": 5,
+       "name": "Heavy Leather",
+       "url": "https://www.wowhead.com/forever/item=4234",
+       "icon": "inv_misc_leatherscrap_07",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 25,
+         "name": "Medium Leather",
+         "url": "https://www.wowhead.com/forever/item=2319",
+         "icon": "inv_misc_leatherscrap_05",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 129,
+       "to": 141,
+       "qty": 15,
+       "name": "Cured Heavy Hide",
+       "url": "https://www.wowhead.com/forever/item=4236",
+       "icon": "inv_misc_pelt_wolf_02",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 15,
+         "name": "Heavy Hide",
+         "url": "https://www.wowhead.com/forever/item=4235",
+         "icon": "inv_misc_pelt_wolf_ruin_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 45,
+         "name": "Salt",
+         "url": "https://www.wowhead.com/forever/item=4289",
+         "icon": "inv_misc_dust_02",
+         "quality": 1,
+         "vendor": true
+        }
+       ]
+      },
+      {
+       "from": 141,
+       "to": 165,
+       "qty": 28,
+       "name": "Mystic Heavy Armor Kit",
+       "url": "https://www.wowhead.com/forever/item=252452",
+       "icon": "inv_misc_armorkit_16",
+       "quality": 2,
+       "isNew": true,
+       "source": "Vendedor · Mahu, Thunder Bluff",
+       "reagents": [
+        {
+         "qty": 28,
+         "name": "Heavy Armor Kit",
+         "url": "https://www.wowhead.com/forever/item=4265",
+         "icon": "inv_misc_armorkit_16",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 56,
+         "name": "Soul Dust",
+         "url": "https://www.wowhead.com/forever/item=11083",
+         "icon": "inv_enchant_dustsoul",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 56,
+         "name": "Lesser Mana Potion",
+         "url": "https://www.wowhead.com/forever/item=3385",
+         "icon": "inv_potion_71",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Expert",
+     "trainAt": 125,
+     "upTo": 225,
+     "steps": [
+      {
+       "from": 165,
+       "to": 187,
+       "qty": 23,
+       "name": "Guardian Gloves",
+       "url": "https://www.wowhead.com/forever/item=5966",
+       "icon": "inv_gauntlets_05",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 92,
+         "name": "Heavy Leather",
+         "url": "https://www.wowhead.com/forever/item=4234",
+         "icon": "inv_misc_leatherscrap_07",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 23,
+         "name": "Cured Heavy Hide",
+         "url": "https://www.wowhead.com/forever/item=4236",
+         "icon": "inv_misc_pelt_wolf_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 23,
+         "name": "Silken Thread",
+         "url": "https://www.wowhead.com/forever/item=4291",
+         "icon": "inv_fabric_silk_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 187,
+       "to": 202,
+       "qty": 17,
+       "name": "Thick Armor Kit",
+       "url": "https://www.wowhead.com/forever/item=8173",
+       "icon": "inv_misc_armorkit_07",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 85,
+         "name": "Thick Leather",
+         "url": "https://www.wowhead.com/forever/item=4304",
+         "icon": "inv_misc_leatherscrap_08",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 17,
+         "name": "Silken Thread",
+         "url": "https://www.wowhead.com/forever/item=4291",
+         "icon": "inv_fabric_silk_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 202,
+       "to": 212,
+       "qty": 16,
+       "name": "Nightscape Headband",
+       "url": "https://www.wowhead.com/forever/item=8176",
+       "icon": "inv_belt_24",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 80,
+         "name": "Thick Leather",
+         "url": "https://www.wowhead.com/forever/item=4304",
+         "icon": "inv_misc_leatherscrap_08",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 32,
+         "name": "Silken Thread",
+         "url": "https://www.wowhead.com/forever/item=4291",
+         "icon": "inv_fabric_silk_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 212,
+       "to": 218,
+       "qty": 7,
+       "name": "Wild Leather Shoulders",
+       "url": "https://www.wowhead.com/forever/item=8210",
+       "icon": "inv_shoulder_18",
+       "quality": 2,
+       "isNew": false,
+       "source": "Misión · Wild Leather Shoulders",
+       "reagents": [
+        {
+         "qty": 70,
+         "name": "Thick Leather",
+         "url": "https://www.wowhead.com/forever/item=4304",
+         "icon": "inv_misc_leatherscrap_08",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 7,
+         "name": "Wildvine",
+         "url": "https://www.wowhead.com/forever/item=8153",
+         "icon": "inv_misc_herb_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 7,
+         "name": "Cured Thick Hide",
+         "url": "https://www.wowhead.com/forever/item=8172",
+         "icon": "inv_misc_pelt_bear_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 218,
+       "to": 225,
+       "qty": 8,
+       "name": "Wild Leather Helmet",
+       "url": "https://www.wowhead.com/forever/item=8214",
+       "icon": "inv_helmet_10",
+       "quality": 2,
+       "isNew": false,
+       "source": "Misión · Wild Leather Helmet",
+       "reagents": [
+        {
+         "qty": 80,
+         "name": "Thick Leather",
+         "url": "https://www.wowhead.com/forever/item=4304",
+         "icon": "inv_misc_leatherscrap_08",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 16,
+         "name": "Wildvine",
+         "url": "https://www.wowhead.com/forever/item=8153",
+         "icon": "inv_misc_herb_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 8,
+         "name": "Cured Thick Hide",
+         "url": "https://www.wowhead.com/forever/item=8172",
+         "icon": "inv_misc_pelt_bear_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Artisan",
+     "trainAt": 200,
+     "upTo": 300,
+     "steps": [
+      {
+       "from": 225,
+       "to": 235,
+       "qty": 14,
+       "name": "Rugged Armor Kit",
+       "url": "https://www.wowhead.com/forever/item=15564",
+       "icon": "inv_misc_armorkit_09",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 70,
+         "name": "Rugged Leather",
+         "url": "https://www.wowhead.com/forever/item=8170",
+         "icon": "inv_misc_leatherscrap_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 235,
+       "to": 244,
+       "qty": 10,
+       "name": "Wild Leather Boots",
+       "url": "https://www.wowhead.com/forever/item=8213",
+       "icon": "inv_boots_07",
+       "quality": 2,
+       "isNew": false,
+       "source": "Misión · Wild Leather Boots",
+       "reagents": [
+        {
+         "qty": 140,
+         "name": "Thick Leather",
+         "url": "https://www.wowhead.com/forever/item=4304",
+         "icon": "inv_misc_leatherscrap_08",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 40,
+         "name": "Wildvine",
+         "url": "https://www.wowhead.com/forever/item=8153",
+         "icon": "inv_misc_herb_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 20,
+         "name": "Cured Thick Hide",
+         "url": "https://www.wowhead.com/forever/item=8172",
+         "icon": "inv_misc_pelt_bear_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 244,
+       "to": 251,
+       "qty": 8,
+       "name": "Wild Leather Cloak",
+       "url": "https://www.wowhead.com/forever/item=8215",
+       "icon": "inv_misc_cape_03",
+       "quality": 2,
+       "isNew": false,
+       "source": "Misión · Master of the Wild Leather",
+       "reagents": [
+        {
+         "qty": 128,
+         "name": "Thick Leather",
+         "url": "https://www.wowhead.com/forever/item=4304",
+         "icon": "inv_misc_leatherscrap_08",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 16,
+         "name": "Wildvine",
+         "url": "https://www.wowhead.com/forever/item=8153",
+         "icon": "inv_misc_herb_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 16,
+         "name": "Cured Thick Hide",
+         "url": "https://www.wowhead.com/forever/item=8172",
+         "icon": "inv_misc_pelt_bear_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 251,
+       "to": 266,
+       "qty": 16,
+       "name": "Blue Suede Gloves",
+       "url": "https://www.wowhead.com/forever/item=252546",
+       "icon": "inv_gauntlets_17",
+       "quality": 2,
+       "isNew": true,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 128,
+         "name": "Rugged Leather",
+         "url": "https://www.wowhead.com/forever/item=8170",
+         "icon": "inv_misc_leatherscrap_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 16,
+         "name": "Rune Thread",
+         "url": "https://www.wowhead.com/forever/item=14341",
+         "icon": "spell_shadow_antimagicshell",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 16,
+         "name": "Blue Dye",
+         "url": "https://www.wowhead.com/forever/item=6260",
+         "icon": "inv_potion_15",
+         "quality": 1,
+         "vendor": true
+        }
+       ]
+      },
+      {
+       "from": 266,
+       "to": 277,
+       "qty": 13,
+       "name": "Supple Scorpid Bracers",
+       "url": "https://www.wowhead.com/forever/item=252582",
+       "icon": "inv_bracer_23a",
+       "quality": 2,
+       "isNew": true,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 91,
+         "name": "Rugged Leather",
+         "url": "https://www.wowhead.com/forever/item=8170",
+         "icon": "inv_misc_leatherscrap_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 26,
+         "name": "Heavy Scorpid Scale",
+         "url": "https://www.wowhead.com/forever/item=15408",
+         "icon": "inv_misc_monsterscales_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 13,
+         "name": "Rune Thread",
+         "url": "https://www.wowhead.com/forever/item=14341",
+         "icon": "spell_shadow_antimagicshell",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 277,
+       "to": 288,
+       "qty": 13,
+       "name": "Wicked Leather Boots",
+       "url": "https://www.wowhead.com/forever/item=252479",
+       "icon": "inv_boots_chain_05",
+       "quality": 2,
+       "isNew": true,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 130,
+         "name": "Rugged Leather",
+         "url": "https://www.wowhead.com/forever/item=8170",
+         "icon": "inv_misc_leatherscrap_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 13,
+         "name": "Rune Thread",
+         "url": "https://www.wowhead.com/forever/item=14341",
+         "icon": "spell_shadow_antimagicshell",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 13,
+         "name": "Black Dye",
+         "url": "https://www.wowhead.com/forever/item=2325",
+         "icon": "inv_potion_63",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 288,
+       "to": 295,
+       "qty": 8,
+       "name": "Frostsaber Gloves",
+       "url": "https://www.wowhead.com/forever/item=15070",
+       "icon": "inv_gauntlets_16",
+       "quality": 2,
+       "isNew": false,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 48,
+         "name": "Rugged Leather",
+         "url": "https://www.wowhead.com/forever/item=8170",
+         "icon": "inv_misc_leatherscrap_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 80,
+         "name": "Frostsaber Leather",
+         "url": "https://www.wowhead.com/forever/item=15422",
+         "icon": "inv_misc_pelt_06",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 8,
+         "name": "Rune Thread",
+         "url": "https://www.wowhead.com/forever/item=14341",
+         "icon": "spell_shadow_antimagicshell",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 295,
+       "to": 300,
+       "qty": 5,
+       "name": "Blue Suede Hat",
+       "url": "https://www.wowhead.com/forever/item=252482",
+       "icon": "inv_helm_armor_buckledhat_b_01_blue",
+       "quality": 2,
+       "isNew": true,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 80,
+         "name": "Rugged Leather",
+         "url": "https://www.wowhead.com/forever/item=8170",
+         "icon": "inv_misc_leatherscrap_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 5,
+         "name": "Rune Thread",
+         "url": "https://www.wowhead.com/forever/item=14341",
+         "icon": "spell_shadow_antimagicshell",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 20,
+         "name": "Blue Dye",
+         "url": "https://www.wowhead.com/forever/item=6260",
+         "icon": "inv_potion_15",
+         "quality": 1,
+         "vendor": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "tailoring",
+   "name": "Tailoring",
+   "kind": "crafting",
+   "icon": "trade_tailoring",
+   "sourceUrl": "https://timesaver.gg/tools/wow-forever/professions/tailoring",
+   "ranks": [
+    {
+     "rank": "Apprentice",
+     "trainAt": 1,
+     "upTo": 75,
+     "steps": [
+      {
+       "from": 1,
+       "to": 35,
+       "qty": 37,
+       "name": "Bolt of Linen Cloth",
+       "url": "https://www.wowhead.com/forever/item=2996",
+       "icon": "inv_fabric_linen_02",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 74,
+         "name": "Linen Cloth",
+         "url": "https://www.wowhead.com/forever/item=2589",
+         "icon": "inv_fabric_linen_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 35,
+       "to": 39,
+       "qty": 5,
+       "name": "Brown Linen Shirt",
+       "url": "https://www.wowhead.com/forever/item=4344",
+       "icon": "inv_shirt_02",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 5,
+         "name": "Bolt of Linen Cloth",
+         "url": "https://www.wowhead.com/forever/item=2996",
+         "icon": "inv_fabric_linen_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 5,
+         "name": "Coarse Thread",
+         "url": "https://www.wowhead.com/forever/item=2320",
+         "icon": "inv_fabric_linen_03",
+         "quality": 1,
+         "vendor": true
+        }
+       ]
+      },
+      {
+       "from": 39,
+       "to": 43,
+       "qty": 5,
+       "name": "Simple Linen Pants",
+       "url": "https://www.wowhead.com/forever/item=10045",
+       "icon": "inv_pants_11",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 5,
+         "name": "Bolt of Linen Cloth",
+         "url": "https://www.wowhead.com/forever/item=2996",
+         "icon": "inv_fabric_linen_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 5,
+         "name": "Coarse Thread",
+         "url": "https://www.wowhead.com/forever/item=2320",
+         "icon": "inv_fabric_linen_03",
+         "quality": 1,
+         "vendor": true
+        }
+       ]
+      },
+      {
+       "from": 43,
+       "to": 79,
+       "qty": 67,
+       "name": "Linen Belt",
+       "url": "https://www.wowhead.com/forever/item=7026",
+       "icon": "inv_belt_05",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 67,
+         "name": "Bolt of Linen Cloth",
+         "url": "https://www.wowhead.com/forever/item=2996",
+         "icon": "inv_fabric_linen_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 67,
+         "name": "Coarse Thread",
+         "url": "https://www.wowhead.com/forever/item=2320",
+         "icon": "inv_fabric_linen_03",
+         "quality": 1,
+         "vendor": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Journeyman",
+     "trainAt": 50,
+     "upTo": 150,
+     "steps": [
+      {
+       "from": 79,
+       "to": 86,
+       "qty": 20,
+       "name": "Reinforced Linen Cape",
+       "url": "https://www.wowhead.com/forever/item=2580",
+       "icon": "inv_misc_cape_07",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 40,
+         "name": "Bolt of Linen Cloth",
+         "url": "https://www.wowhead.com/forever/item=2996",
+         "icon": "inv_fabric_linen_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 60,
+         "name": "Coarse Thread",
+         "url": "https://www.wowhead.com/forever/item=2320",
+         "icon": "inv_fabric_linen_03",
+         "quality": 1,
+         "vendor": true
+        }
+       ]
+      },
+      {
+       "from": 86,
+       "to": 100,
+       "qty": 30,
+       "name": "Simple Kilt",
+       "url": "https://www.wowhead.com/forever/item=10047",
+       "icon": "inv_pants_11",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 120,
+         "name": "Bolt of Linen Cloth",
+         "url": "https://www.wowhead.com/forever/item=2996",
+         "icon": "inv_fabric_linen_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 30,
+         "name": "Fine Thread",
+         "url": "https://www.wowhead.com/forever/item=2321",
+         "icon": "inv_fabric_wool_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 100,
+       "to": 118,
+       "qty": 25,
+       "name": "Bolt of Silk Cloth",
+       "url": "https://www.wowhead.com/forever/item=4305",
+       "icon": "inv_fabric_silk_03",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 100,
+         "name": "Silk Cloth",
+         "url": "https://www.wowhead.com/forever/item=4306",
+         "icon": "inv_fabric_silk_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 118,
+       "to": 120,
+       "qty": 3,
+       "name": "White Woolen Dress",
+       "url": "https://www.wowhead.com/forever/item=6787",
+       "icon": "inv_shirt_12",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 9,
+         "name": "Bolt of Woolen Cloth",
+         "url": "https://www.wowhead.com/forever/item=2997",
+         "icon": "inv_fabric_wool_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 12,
+         "name": "Bleach",
+         "url": "https://www.wowhead.com/forever/item=2324",
+         "icon": "inv_drink_12",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 3,
+         "name": "Fine Thread",
+         "url": "https://www.wowhead.com/forever/item=2321",
+         "icon": "inv_fabric_wool_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 120,
+       "to": 135,
+       "qty": 17,
+       "name": "Azure Silk Hood",
+       "url": "https://www.wowhead.com/forever/item=7048",
+       "icon": "inv_helmet_29",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 34,
+         "name": "Bolt of Silk Cloth",
+         "url": "https://www.wowhead.com/forever/item=4305",
+         "icon": "inv_fabric_silk_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 34,
+         "name": "Blue Dye",
+         "url": "https://www.wowhead.com/forever/item=6260",
+         "icon": "inv_potion_15",
+         "quality": 1,
+         "vendor": true
+        },
+        {
+         "qty": 17,
+         "name": "Fine Thread",
+         "url": "https://www.wowhead.com/forever/item=2321",
+         "icon": "inv_fabric_wool_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 135,
+       "to": 147,
+       "qty": 13,
+       "name": "Formal White Shirt",
+       "url": "https://www.wowhead.com/forever/item=4334",
+       "icon": "inv_shirt_08",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 39,
+         "name": "Bolt of Silk Cloth",
+         "url": "https://www.wowhead.com/forever/item=4305",
+         "icon": "inv_fabric_silk_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 26,
+         "name": "Bleach",
+         "url": "https://www.wowhead.com/forever/item=2324",
+         "icon": "inv_drink_12",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 13,
+         "name": "Fine Thread",
+         "url": "https://www.wowhead.com/forever/item=2321",
+         "icon": "inv_fabric_wool_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 147,
+       "to": 174,
+       "qty": 32,
+       "name": "Azure Silk Cloak",
+       "url": "https://www.wowhead.com/forever/item=7053",
+       "icon": "inv_chest_cloth_14",
+       "quality": 2,
+       "isNew": false,
+       "source": "Vendedor · Jun'ha, Arathi Highlands",
+       "reagents": [
+        {
+         "qty": 96,
+         "name": "Bolt of Silk Cloth",
+         "url": "https://www.wowhead.com/forever/item=4305",
+         "icon": "inv_fabric_silk_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 64,
+         "name": "Blue Dye",
+         "url": "https://www.wowhead.com/forever/item=6260",
+         "icon": "inv_potion_15",
+         "quality": 1,
+         "vendor": true
+        },
+        {
+         "qty": 64,
+         "name": "Fine Thread",
+         "url": "https://www.wowhead.com/forever/item=2321",
+         "icon": "inv_fabric_wool_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Expert",
+     "trainAt": 125,
+     "upTo": 225,
+     "steps": [
+      {
+       "from": 174,
+       "to": 185,
+       "qty": 12,
+       "name": "Crimson Silk Pantaloons",
+       "url": "https://www.wowhead.com/forever/item=7062",
+       "icon": "inv_pants_06",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 48,
+         "name": "Bolt of Silk Cloth",
+         "url": "https://www.wowhead.com/forever/item=4305",
+         "icon": "inv_fabric_silk_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 24,
+         "name": "Red Dye",
+         "url": "https://www.wowhead.com/forever/item=2604",
+         "icon": "inv_potion_11",
+         "quality": 1,
+         "vendor": true
+        },
+        {
+         "qty": 24,
+         "name": "Silken Thread",
+         "url": "https://www.wowhead.com/forever/item=4291",
+         "icon": "inv_fabric_silk_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 185,
+       "to": 191,
+       "qty": 9,
+       "name": "White Bandit Mask",
+       "url": "https://www.wowhead.com/forever/item=10008",
+       "icon": "inv_helmet_30",
+       "quality": 2,
+       "isNew": false,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 9,
+         "name": "Bolt of Mageweave",
+         "url": "https://www.wowhead.com/forever/item=4339",
+         "icon": "inv_fabric_mageweave_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 9,
+         "name": "Bleach",
+         "url": "https://www.wowhead.com/forever/item=2324",
+         "icon": "inv_drink_12",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 9,
+         "name": "Heavy Silken Thread",
+         "url": "https://www.wowhead.com/forever/item=8343",
+         "icon": "inv_fabric_silk_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 191,
+       "to": 199,
+       "qty": 12,
+       "name": "Black Mageweave Vest",
+       "url": "https://www.wowhead.com/forever/item=9998",
+       "icon": "inv_chest_leather_03",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 24,
+         "name": "Bolt of Mageweave",
+         "url": "https://www.wowhead.com/forever/item=4339",
+         "icon": "inv_fabric_mageweave_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 36,
+         "name": "Silken Thread",
+         "url": "https://www.wowhead.com/forever/item=4291",
+         "icon": "inv_fabric_silk_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 199,
+       "to": 205,
+       "qty": 8,
+       "name": "Black Mageweave Gloves",
+       "url": "https://www.wowhead.com/forever/item=10003",
+       "icon": "inv_gauntlets_05",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 16,
+         "name": "Bolt of Mageweave",
+         "url": "https://www.wowhead.com/forever/item=4339",
+         "icon": "inv_fabric_mageweave_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 16,
+         "name": "Heavy Silken Thread",
+         "url": "https://www.wowhead.com/forever/item=8343",
+         "icon": "inv_fabric_silk_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 205,
+       "to": 215,
+       "qty": 17,
+       "name": "Bolt of Runecloth",
+       "url": "https://www.wowhead.com/forever/item=14048",
+       "icon": "inv_fabric_purplefire_02",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 85,
+         "name": "Runecloth",
+         "url": "https://www.wowhead.com/forever/item=14047",
+         "icon": "inv_fabric_purplefire_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 215,
+       "to": 238,
+       "qty": 27,
+       "name": "Runecloth Belt",
+       "url": "https://www.wowhead.com/forever/item=13856",
+       "icon": "inv_belt_15",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 81,
+         "name": "Bolt of Runecloth",
+         "url": "https://www.wowhead.com/forever/item=14048",
+         "icon": "inv_fabric_purplefire_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 27,
+         "name": "Rune Thread",
+         "url": "https://www.wowhead.com/forever/item=14341",
+         "icon": "spell_shadow_antimagicshell",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Artisan",
+     "trainAt": 200,
+     "upTo": 300,
+     "steps": [
+      {
+       "from": 238,
+       "to": 245,
+       "qty": 8,
+       "name": "Brightcloth Gloves",
+       "url": "https://www.wowhead.com/forever/item=14101",
+       "icon": "inv_gauntlets_21",
+       "quality": 2,
+       "isNew": false,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 32,
+         "name": "Bolt of Runecloth",
+         "url": "https://www.wowhead.com/forever/item=14048",
+         "icon": "inv_fabric_purplefire_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 16,
+         "name": "Gold Bar",
+         "url": "https://www.wowhead.com/forever/item=3577",
+         "icon": "inv_ingot_03",
+         "quality": 2,
+         "vendor": false
+        },
+        {
+         "qty": 8,
+         "name": "Rune Thread",
+         "url": "https://www.wowhead.com/forever/item=14341",
+         "icon": "spell_shadow_antimagicshell",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 245,
+       "to": 259,
+       "qty": 19,
+       "name": "Brightcloth Cloak",
+       "url": "https://www.wowhead.com/forever/item=14103",
+       "icon": "inv_misc_cape_11",
+       "quality": 2,
+       "isNew": false,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 76,
+         "name": "Bolt of Runecloth",
+         "url": "https://www.wowhead.com/forever/item=14048",
+         "icon": "inv_fabric_purplefire_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 38,
+         "name": "Gold Bar",
+         "url": "https://www.wowhead.com/forever/item=3577",
+         "icon": "inv_ingot_03",
+         "quality": 2,
+         "vendor": false
+        },
+        {
+         "qty": 19,
+         "name": "Rune Thread",
+         "url": "https://www.wowhead.com/forever/item=14341",
+         "icon": "spell_shadow_antimagicshell",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 259,
+       "to": 285,
+       "qty": 38,
+       "name": "Runecloth Cuffs",
+       "url": "https://www.wowhead.com/forever/item=254123",
+       "icon": "inv_bracer_13",
+       "quality": 2,
+       "isNew": true,
+       "source": "Vendedor · Pexmit, Mount Hyjal",
+       "reagents": [
+        {
+         "qty": 190,
+         "name": "Bolt of Runecloth",
+         "url": "https://www.wowhead.com/forever/item=14048",
+         "icon": "inv_fabric_purplefire_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 38,
+         "name": "Ironweb Spider Silk",
+         "url": "https://www.wowhead.com/forever/item=14227",
+         "icon": "spell_nature_web",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 38,
+         "name": "Rune Thread",
+         "url": "https://www.wowhead.com/forever/item=14341",
+         "icon": "spell_shadow_antimagicshell",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 285,
+       "to": 292,
+       "qty": 8,
+       "name": "Venomspew Gloves",
+       "url": "https://www.wowhead.com/forever/item=275604",
+       "icon": "inv_gauntlets_18",
+       "quality": 3,
+       "isNew": true,
+       "source": "Vendedor · Mishta, Silithus",
+       "reagents": [
+        {
+         "qty": 32,
+         "name": "Bolt of Runecloth",
+         "url": "https://www.wowhead.com/forever/item=14048",
+         "icon": "inv_fabric_purplefire_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 8,
+         "name": "Small Brilliant Shard",
+         "url": "https://www.wowhead.com/forever/item=14343",
+         "icon": "inv_enchant_shardbrilliantsmall",
+         "quality": 3,
+         "vendor": false
+        },
+        {
+         "qty": 24,
+         "name": "Essence of Air",
+         "url": "https://www.wowhead.com/forever/item=7082",
+         "icon": "spell_nature_earthbind",
+         "quality": 2,
+         "vendor": false
+        },
+        {
+         "qty": 48,
+         "name": "Rune Thread",
+         "url": "https://www.wowhead.com/forever/item=14341",
+         "icon": "spell_shadow_antimagicshell",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 292,
+       "to": 299,
+       "qty": 10,
+       "name": "Venomspew Cord",
+       "url": "https://www.wowhead.com/forever/item=275605",
+       "icon": "inv_belt_25",
+       "quality": 3,
+       "isNew": true,
+       "source": "Vendedor · Mishta, Silithus",
+       "reagents": [
+        {
+         "qty": 60,
+         "name": "Bolt of Runecloth",
+         "url": "https://www.wowhead.com/forever/item=14048",
+         "icon": "inv_fabric_purplefire_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 10,
+         "name": "Small Brilliant Shard",
+         "url": "https://www.wowhead.com/forever/item=14343",
+         "icon": "inv_enchant_shardbrilliantsmall",
+         "quality": 3,
+         "vendor": false
+        },
+        {
+         "qty": 30,
+         "name": "Essence of Air",
+         "url": "https://www.wowhead.com/forever/item=7082",
+         "icon": "spell_nature_earthbind",
+         "quality": 2,
+         "vendor": false
+        },
+        {
+         "qty": 60,
+         "name": "Rune Thread",
+         "url": "https://www.wowhead.com/forever/item=14341",
+         "icon": "spell_shadow_antimagicshell",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 299,
+       "to": 300,
+       "qty": 5,
+       "name": "Runecloth Shoulders",
+       "url": "https://www.wowhead.com/forever/item=13867",
+       "icon": "inv_shoulder_21",
+       "quality": 2,
+       "isNew": false,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 35,
+         "name": "Bolt of Runecloth",
+         "url": "https://www.wowhead.com/forever/item=14048",
+         "icon": "inv_fabric_purplefire_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 10,
+         "name": "Ironweb Spider Silk",
+         "url": "https://www.wowhead.com/forever/item=14227",
+         "icon": "spell_nature_web",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 20,
+         "name": "Rugged Leather",
+         "url": "https://www.wowhead.com/forever/item=8170",
+         "icon": "inv_misc_leatherscrap_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 5,
+         "name": "Rune Thread",
+         "url": "https://www.wowhead.com/forever/item=14341",
+         "icon": "spell_shadow_antimagicshell",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "blacksmithing",
+   "name": "Blacksmithing",
+   "kind": "crafting",
+   "icon": "trade_blacksmithing",
+   "sourceUrl": "https://timesaver.gg/tools/wow-forever/professions/blacksmithing",
+   "ranks": [
+    {
+     "rank": "Apprentice",
+     "trainAt": 1,
+     "upTo": 75,
+     "steps": [
+      {
+       "from": 1,
+       "to": 40,
+       "qty": 53,
+       "name": "Rough Sharpening Stone",
+       "url": "https://www.wowhead.com/forever/item=2862",
+       "icon": "inv_stone_sharpeningstone_01",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 53,
+         "name": "Rough Stone",
+         "url": "https://www.wowhead.com/forever/item=2835",
+         "icon": "inv_stone_06",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 40,
+       "to": 85,
+       "qty": 177,
+       "name": "Rough Grinding Stone",
+       "url": "https://www.wowhead.com/forever/item=3470",
+       "icon": "inv_stone_grindingstone_01",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 354,
+         "name": "Rough Stone",
+         "url": "https://www.wowhead.com/forever/item=2835",
+         "icon": "inv_stone_06",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Journeyman",
+     "trainAt": 50,
+     "upTo": 150,
+     "steps": [
+      {
+       "from": 85,
+       "to": 100,
+       "qty": 15,
+       "name": "Rough Bronze Leggings",
+       "url": "https://www.wowhead.com/forever/item=2865",
+       "icon": "inv_pants_03",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 90,
+         "name": "Bronze Bar",
+         "url": "https://www.wowhead.com/forever/item=2841",
+         "icon": "inv_ingot_bronze",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 100,
+       "to": 113,
+       "qty": 28,
+       "name": "Heavy Sharpening Stone",
+       "url": "https://www.wowhead.com/forever/item=2871",
+       "icon": "inv_stone_sharpeningstone_03",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 28,
+         "name": "Heavy Stone",
+         "url": "https://www.wowhead.com/forever/item=2838",
+         "icon": "inv_stone_12",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 113,
+       "to": 125,
+       "qty": 13,
+       "name": "Rough Bronze Leggings",
+       "url": "https://www.wowhead.com/forever/item=2865",
+       "icon": "inv_pants_03",
+       "quality": 2,
+       "isNew": false,
+       "source": "",
+       "reagents": [
+        {
+         "qty": 78,
+         "name": "Bronze Bar",
+         "url": "https://www.wowhead.com/forever/item=2841",
+         "icon": "inv_ingot_bronze",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 125,
+       "to": 129,
+       "qty": 7,
+       "name": "Iron Buckle",
+       "url": "https://www.wowhead.com/forever/item=7071",
+       "icon": "inv_misc_armorkit_12",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 7,
+         "name": "Iron Bar",
+         "url": "https://www.wowhead.com/forever/item=3575",
+         "icon": "inv_ingot_iron",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 129,
+       "to": 140,
+       "qty": 22,
+       "name": "Rough Bronze Leggings",
+       "url": "https://www.wowhead.com/forever/item=2865",
+       "icon": "inv_pants_03",
+       "quality": 2,
+       "isNew": false,
+       "source": "",
+       "reagents": [
+        {
+         "qty": 132,
+         "name": "Bronze Bar",
+         "url": "https://www.wowhead.com/forever/item=2841",
+         "icon": "inv_ingot_bronze",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 140,
+       "to": 142,
+       "qty": 3,
+       "name": "Anvil",
+       "url": "https://www.wowhead.com/forever/item=279988",
+       "icon": "inv_blacksmith_anvil",
+       "quality": 1,
+       "isNew": true,
+       "source": "Vendedor · Happy Camper, Dun Morogh",
+       "reagents": [
+        {
+         "qty": 15,
+         "name": "Bronze Bar",
+         "url": "https://www.wowhead.com/forever/item=2841",
+         "icon": "inv_ingot_bronze",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 6,
+         "name": "Coarse Grinding Stone",
+         "url": "https://www.wowhead.com/forever/item=3478",
+         "icon": "inv_stone_grindingstone_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 6,
+         "name": "Medium Leather",
+         "url": "https://www.wowhead.com/forever/item=2319",
+         "icon": "inv_misc_leatherscrap_05",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 142,
+       "to": 175,
+       "qty": 36,
+       "name": "Green Iron Bracers",
+       "url": "https://www.wowhead.com/forever/item=3835",
+       "icon": "inv_bracer_06",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 216,
+         "name": "Iron Bar",
+         "url": "https://www.wowhead.com/forever/item=3575",
+         "icon": "inv_ingot_iron",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 36,
+         "name": "Green Dye",
+         "url": "https://www.wowhead.com/forever/item=2605",
+         "icon": "inv_potion_12",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Expert",
+     "trainAt": 125,
+     "upTo": 225,
+     "steps": [
+      {
+       "from": 175,
+       "to": 185,
+       "qty": 30,
+       "name": "Solid Sharpening Stone",
+       "url": "https://www.wowhead.com/forever/item=7964",
+       "icon": "inv_stone_sharpeningstone_04",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 30,
+         "name": "Solid Stone",
+         "url": "https://www.wowhead.com/forever/item=7912",
+         "icon": "inv_stone_10",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 185,
+       "to": 192,
+       "qty": 9,
+       "name": "Golden Scale Bracers",
+       "url": "https://www.wowhead.com/forever/item=6040",
+       "icon": "inv_bracer_10",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 45,
+         "name": "Steel Bar",
+         "url": "https://www.wowhead.com/forever/item=3859",
+         "icon": "inv_ingot_steel",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 18,
+         "name": "Heavy Grinding Stone",
+         "url": "https://www.wowhead.com/forever/item=3486",
+         "icon": "inv_stone_grindingstone_03",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 192,
+       "to": 207,
+       "qty": 17,
+       "name": "Heavy Mithril Gauntlet",
+       "url": "https://www.wowhead.com/forever/item=7919",
+       "icon": "inv_gauntlets_27",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 102,
+         "name": "Mithril Bar",
+         "url": "https://www.wowhead.com/forever/item=3860",
+         "icon": "inv_ingot_06",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 68,
+         "name": "Mageweave Cloth",
+         "url": "https://www.wowhead.com/forever/item=4338",
+         "icon": "inv_fabric_mageweave_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 207,
+       "to": 212,
+       "qty": 6,
+       "name": "Mithril Plate Bracers",
+       "url": "https://www.wowhead.com/forever/item=7924",
+       "icon": "inv_bracer_07",
+       "quality": 2,
+       "isNew": false,
+       "source": "Vendedor · Gharash, Swamp of Sorrows",
+       "reagents": [
+        {
+         "qty": 48,
+         "name": "Mithril Bar",
+         "url": "https://www.wowhead.com/forever/item=3860",
+         "icon": "inv_ingot_06",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 12,
+         "name": "Citrine",
+         "url": "https://www.wowhead.com/forever/item=3864",
+         "icon": "inv_misc_gem_opal_02",
+         "quality": 2,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 212,
+       "to": 225,
+       "qty": 13,
+       "name": "Mithril Spurs",
+       "url": "https://www.wowhead.com/forever/item=7969",
+       "icon": "ability_rogue_sprint",
+       "quality": 2,
+       "isNew": false,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 52,
+         "name": "Mithril Bar",
+         "url": "https://www.wowhead.com/forever/item=3860",
+         "icon": "inv_ingot_06",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 39,
+         "name": "Solid Grinding Stone",
+         "url": "https://www.wowhead.com/forever/item=7966",
+         "icon": "inv_stone_grindingstone_04",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Artisan",
+     "trainAt": 200,
+     "upTo": 300,
+     "steps": [
+      {
+       "from": 225,
+       "to": 235,
+       "qty": 17,
+       "name": "Dense Sharpening Stone",
+       "url": "https://www.wowhead.com/forever/item=12404",
+       "icon": "inv_stone_sharpeningstone_05",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 17,
+         "name": "Dense Stone",
+         "url": "https://www.wowhead.com/forever/item=12365",
+         "icon": "inv_misc_stonetablet_07",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 235,
+       "to": 245,
+       "qty": 21,
+       "name": "Mithril Spurs",
+       "url": "https://www.wowhead.com/forever/item=7969",
+       "icon": "ability_rogue_sprint",
+       "quality": 2,
+       "isNew": false,
+       "source": "",
+       "reagents": [
+        {
+         "qty": 84,
+         "name": "Mithril Bar",
+         "url": "https://www.wowhead.com/forever/item=3860",
+         "icon": "inv_ingot_06",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 63,
+         "name": "Solid Grinding Stone",
+         "url": "https://www.wowhead.com/forever/item=7966",
+         "icon": "inv_stone_grindingstone_04",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 245,
+       "to": 260,
+       "qty": 19,
+       "name": "Thorium Bracers",
+       "url": "https://www.wowhead.com/forever/item=12408",
+       "icon": "inv_bracer_13",
+       "quality": 2,
+       "isNew": false,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 228,
+         "name": "Thorium Bar",
+         "url": "https://www.wowhead.com/forever/item=12359",
+         "icon": "inv_ingot_07",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 76,
+         "name": "Blue Power Crystal",
+         "url": "https://www.wowhead.com/forever/item=11184",
+         "icon": "inv_misc_gem_sapphire_03",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 260,
+       "to": 271,
+       "qty": 12,
+       "name": "Imperial Plate Bracers",
+       "url": "https://www.wowhead.com/forever/item=12425",
+       "icon": "inv_bracer_19",
+       "quality": 2,
+       "isNew": false,
+       "source": "Misión · Imperial Plate Bracer",
+       "reagents": [
+        {
+         "qty": 240,
+         "name": "Thorium Bar",
+         "url": "https://www.wowhead.com/forever/item=12359",
+         "icon": "inv_ingot_07",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 12,
+         "name": "Star Ruby",
+         "url": "https://www.wowhead.com/forever/item=7910",
+         "icon": "inv_misc_gem_ruby_02",
+         "quality": 2,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 271,
+       "to": 280,
+       "qty": 10,
+       "name": "Thorium Boots",
+       "url": "https://www.wowhead.com/forever/item=12409",
+       "icon": "inv_boots_plate_08",
+       "quality": 2,
+       "isNew": false,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 200,
+         "name": "Thorium Bar",
+         "url": "https://www.wowhead.com/forever/item=12359",
+         "icon": "inv_ingot_07",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 80,
+         "name": "Rugged Leather",
+         "url": "https://www.wowhead.com/forever/item=8170",
+         "icon": "inv_misc_leatherscrap_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 40,
+         "name": "Green Power Crystal",
+         "url": "https://www.wowhead.com/forever/item=11185",
+         "icon": "inv_misc_gem_emerald_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 280,
+       "to": 300,
+       "qty": 21,
+       "name": "Thorium Leggings",
+       "url": "https://www.wowhead.com/forever/item=12414",
+       "icon": "inv_pants_04",
+       "quality": 2,
+       "isNew": false,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 546,
+         "name": "Thorium Bar",
+         "url": "https://www.wowhead.com/forever/item=12359",
+         "icon": "inv_ingot_07",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 84,
+         "name": "Red Power Crystal",
+         "url": "https://www.wowhead.com/forever/item=11186",
+         "icon": "inv_misc_gem_ruby_03",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "alchemy",
+   "name": "Alchemy",
+   "kind": "crafting",
+   "icon": "trade_alchemy",
+   "sourceUrl": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+   "ranks": [
+    {
+     "rank": "Apprentice",
+     "trainAt": 1,
+     "upTo": 75,
+     "steps": [
+      {
+       "from": 1,
+       "to": 10,
+       "qty": 9,
+       "name": "Elixir of Minor Defense",
+       "url": "https://www.wowhead.com/forever/item=5997",
+       "icon": "inv_potion_63",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 9,
+         "name": "Silverleaf",
+         "url": "https://www.wowhead.com/forever/item=765",
+         "icon": "inv_misc_herb_10",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 9,
+         "name": "Peacebloom",
+         "url": "https://www.wowhead.com/forever/item=2447",
+         "icon": "inv_misc_flower_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 9,
+         "name": "Empty Vial",
+         "url": "https://www.wowhead.com/forever/item=3371",
+         "icon": "inv_potion_84",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 10,
+       "to": 13,
+       "qty": 4,
+       "name": "Elixir of Minor Force",
+       "url": "https://www.wowhead.com/forever/item=247755",
+       "icon": "inv_potion_77",
+       "quality": 1,
+       "isNew": true,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 4,
+         "name": "Silverleaf",
+         "url": "https://www.wowhead.com/forever/item=765",
+         "icon": "inv_misc_herb_10",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 4,
+         "name": "Empty Vial",
+         "url": "https://www.wowhead.com/forever/item=3371",
+         "icon": "inv_potion_84",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 13,
+       "to": 86,
+       "qty": 100,
+       "name": "Elixir of Minor Defense",
+       "url": "https://www.wowhead.com/forever/item=5997",
+       "icon": "inv_potion_63",
+       "quality": 1,
+       "isNew": false,
+       "source": "",
+       "reagents": [
+        {
+         "qty": 100,
+         "name": "Silverleaf",
+         "url": "https://www.wowhead.com/forever/item=765",
+         "icon": "inv_misc_herb_10",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 100,
+         "name": "Peacebloom",
+         "url": "https://www.wowhead.com/forever/item=2447",
+         "icon": "inv_misc_flower_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 100,
+         "name": "Empty Vial",
+         "url": "https://www.wowhead.com/forever/item=3371",
+         "icon": "inv_potion_84",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Journeyman",
+     "trainAt": 50,
+     "upTo": 150,
+     "steps": [
+      {
+       "from": 86,
+       "to": 108,
+       "qty": 28,
+       "name": "Rage Potion",
+       "url": "https://www.wowhead.com/forever/item=5631",
+       "icon": "inv_potion_24",
+       "quality": 1,
+       "isNew": false,
+       "source": "Vendedor · Hagrus, Orgrimmar",
+       "reagents": [
+        {
+         "qty": 28,
+         "name": "Sharp Claw",
+         "url": "https://www.wowhead.com/forever/item=5635",
+         "icon": "inv_misc_monsterclaw_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 28,
+         "name": "Briarthorn",
+         "url": "https://www.wowhead.com/forever/item=2450",
+         "icon": "inv_misc_root_01",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 28,
+         "name": "Empty Vial",
+         "url": "https://www.wowhead.com/forever/item=3371",
+         "icon": "inv_potion_84",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 108,
+       "to": 141,
+       "qty": 42,
+       "name": "Elixir of Wisdom",
+       "url": "https://www.wowhead.com/forever/item=3383",
+       "icon": "inv_potion_06",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 42,
+         "name": "Mageroyal",
+         "url": "https://www.wowhead.com/forever/item=785",
+         "icon": "inv_jewelry_talisman_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 84,
+         "name": "Briarthorn",
+         "url": "https://www.wowhead.com/forever/item=2450",
+         "icon": "inv_misc_root_01",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 42,
+         "name": "Empty Vial",
+         "url": "https://www.wowhead.com/forever/item=3371",
+         "icon": "inv_potion_84",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 141,
+       "to": 156,
+       "qty": 17,
+       "name": "Lesser Mana Potion",
+       "url": "https://www.wowhead.com/forever/item=3385",
+       "icon": "inv_potion_71",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 17,
+         "name": "Mageroyal",
+         "url": "https://www.wowhead.com/forever/item=785",
+         "icon": "inv_jewelry_talisman_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 17,
+         "name": "Stranglekelp",
+         "url": "https://www.wowhead.com/forever/item=3820",
+         "icon": "inv_misc_herb_11",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 17,
+         "name": "Empty Vial",
+         "url": "https://www.wowhead.com/forever/item=3371",
+         "icon": "inv_potion_84",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Expert",
+     "trainAt": 125,
+     "upTo": 225,
+     "steps": [
+      {
+       "from": 156,
+       "to": 200,
+       "qty": 58,
+       "name": "Elixir of Ogre Strength",
+       "url": "https://www.wowhead.com/forever/item=3391",
+       "icon": "inv_potion_57",
+       "quality": 1,
+       "isNew": false,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 58,
+         "name": "Earthroot",
+         "url": "https://www.wowhead.com/forever/item=2449",
+         "icon": "inv_misc_herb_07",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 58,
+         "name": "Kingsblood",
+         "url": "https://www.wowhead.com/forever/item=3356",
+         "icon": "inv_misc_herb_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 58,
+         "name": "Leaded Vial",
+         "url": "https://www.wowhead.com/forever/item=3372",
+         "icon": "inv_potion_85",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 200,
+       "to": 240,
+       "qty": 64,
+       "name": "Nature Protection Potion",
+       "url": "https://www.wowhead.com/forever/item=6052",
+       "icon": "inv_potion_06",
+       "quality": 1,
+       "isNew": false,
+       "source": "Vendedor · Bronk, Feralas",
+       "reagents": [
+        {
+         "qty": 64,
+         "name": "Liferoot",
+         "url": "https://www.wowhead.com/forever/item=3357",
+         "icon": "inv_misc_root_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 64,
+         "name": "Stranglekelp",
+         "url": "https://www.wowhead.com/forever/item=3820",
+         "icon": "inv_misc_herb_11",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 64,
+         "name": "Leaded Vial",
+         "url": "https://www.wowhead.com/forever/item=3372",
+         "icon": "inv_potion_85",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Artisan",
+     "trainAt": 200,
+     "upTo": 300,
+     "steps": [
+      {
+       "from": 240,
+       "to": 265,
+       "qty": 33,
+       "name": "Draught of Detect Undead",
+       "url": "https://www.wowhead.com/forever/item=9154",
+       "icon": "inv_potion_53",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 33,
+         "name": "Arthas' Tears",
+         "url": "https://www.wowhead.com/forever/item=8836",
+         "icon": "inv_misc_herb_13",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 33,
+         "name": "Crystal Vial",
+         "url": "https://www.wowhead.com/forever/item=8925",
+         "icon": "inv_potion_86",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 265,
+       "to": 300,
+       "qty": 43,
+       "name": "Elixir of Greater Defense",
+       "url": "https://www.wowhead.com/forever/item=13445",
+       "icon": "inv_potion_66",
+       "quality": 1,
+       "isNew": false,
+       "source": "Vendedor · Kor'geld, Orgrimmar",
+       "reagents": [
+        {
+         "qty": 86,
+         "name": "Stonescale Oil",
+         "url": "https://www.wowhead.com/forever/item=13423",
+         "icon": "inv_potion_68",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 43,
+         "name": "Sungrass",
+         "url": "https://www.wowhead.com/forever/item=8838",
+         "icon": "inv_misc_herb_18",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 43,
+         "name": "Crystal Vial",
+         "url": "https://www.wowhead.com/forever/item=8925",
+         "icon": "inv_potion_86",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "enchanting",
+   "name": "Enchanting",
+   "kind": "crafting",
+   "icon": "trade_engraving",
+   "sourceUrl": "https://timesaver.gg/tools/wow-forever/professions/enchanting",
+   "ranks": [
+    {
+     "rank": "Apprentice",
+     "trainAt": 1,
+     "upTo": 75,
+     "steps": [
+      {
+       "from": 5,
+       "to": 9,
+       "qty": 7,
+       "name": "Runed Copper Rod",
+       "url": "https://www.wowhead.com/forever/item=6218",
+       "icon": "inv_staff_goldfeathered_01",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 7,
+         "name": "Copper Rod",
+         "url": "https://www.wowhead.com/forever/item=6217",
+         "icon": "inv_misc_flute_01",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 7,
+         "name": "Mote of Magic",
+         "url": "https://www.wowhead.com/forever/item=247786",
+         "icon": "inv_elemental_mote_mana",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 9,
+       "to": 10,
+       "qty": 1,
+       "name": "Minor Wizard Oil",
+       "url": "https://www.wowhead.com/forever/item=20744",
+       "icon": "inv_poison_mindnumbing",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 1,
+         "name": "Strange Dust",
+         "url": "https://www.wowhead.com/forever/item=10940",
+         "icon": "inv_enchant_duststrange",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 1,
+         "name": "Maple Seed",
+         "url": "https://www.wowhead.com/forever/item=17034",
+         "icon": "inv_misc_food_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 1,
+         "name": "Empty Vial",
+         "url": "https://www.wowhead.com/forever/item=3371",
+         "icon": "inv_potion_84",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 10,
+       "to": 14,
+       "qty": 7,
+       "name": "Novice's Practice Wand",
+       "url": "https://www.wowhead.com/forever/item=247789",
+       "icon": "inv_weapon_shortblade_09",
+       "quality": 1,
+       "isNew": true,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 7,
+         "name": "Simple Wood",
+         "url": "https://www.wowhead.com/forever/item=4470",
+         "icon": "inv_tradeskillitem_01",
+         "quality": 1,
+         "vendor": true
+        },
+        {
+         "qty": 7,
+         "name": "Mote of Magic",
+         "url": "https://www.wowhead.com/forever/item=247786",
+         "icon": "inv_elemental_mote_mana",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 14,
+       "to": 15,
+       "qty": 1,
+       "name": "Lesser Magic Wand",
+       "url": "https://www.wowhead.com/forever/item=11287",
+       "icon": "inv_staff_02",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 1,
+         "name": "Simple Wood",
+         "url": "https://www.wowhead.com/forever/item=4470",
+         "icon": "inv_tradeskillitem_01",
+         "quality": 1,
+         "vendor": true
+        },
+        {
+         "qty": 1,
+         "name": "Lesser Magic Essence",
+         "url": "https://www.wowhead.com/forever/item=10938",
+         "icon": "inv_enchant_essencemagicsmall",
+         "quality": 2,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 15,
+       "to": 20,
+       "qty": 5,
+       "name": "Enchant Chest - Inferior Stamina",
+       "url": "https://www.wowhead.com/forever/spell=7420",
+       "icon": "trade_engraving",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 5,
+         "name": "Strange Dust",
+         "url": "https://www.wowhead.com/forever/item=10940",
+         "icon": "inv_enchant_duststrange",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 20,
+       "to": 23,
+       "qty": 4,
+       "name": "Enchant Bracer - Inferior Stamina",
+       "url": "https://www.wowhead.com/forever/search?q=Enchant%20Bracer%20-%20Inferior%20Stamina",
+       "icon": "trade_engraving",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 4,
+         "name": "Mote of Magic",
+         "url": "https://www.wowhead.com/forever/item=247786",
+         "icon": "inv_elemental_mote_mana",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 23,
+       "to": 92,
+       "qty": 79,
+       "name": "Enchant Chest - Inferior Stamina",
+       "url": "https://www.wowhead.com/forever/spell=7420",
+       "icon": "trade_engraving",
+       "quality": 1,
+       "isNew": false,
+       "source": "",
+       "reagents": [
+        {
+         "qty": 79,
+         "name": "Strange Dust",
+         "url": "https://www.wowhead.com/forever/item=10940",
+         "icon": "inv_enchant_duststrange",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Journeyman",
+     "trainAt": 50,
+     "upTo": 150,
+     "steps": [
+      {
+       "from": 92,
+       "to": 100,
+       "qty": 10,
+       "name": "Enchant Chest - Minor Absorption",
+       "url": "https://www.wowhead.com/forever/spell=7426",
+       "icon": "trade_engraving",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 10,
+         "name": "Lesser Magic Essence",
+         "url": "https://www.wowhead.com/forever/item=10938",
+         "icon": "inv_enchant_essencemagicsmall",
+         "quality": 2,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 100,
+       "to": 122,
+       "qty": 32,
+       "name": "Enchant Bracer - Minor Stamina",
+       "url": "https://www.wowhead.com/forever/spell=7457",
+       "icon": "trade_engraving",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 64,
+         "name": "Strange Dust",
+         "url": "https://www.wowhead.com/forever/item=10940",
+         "icon": "inv_enchant_duststrange",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 122,
+       "to": 140,
+       "qty": 20,
+       "name": "Enchant 2H Weapon - Minor Impact",
+       "url": "https://www.wowhead.com/forever/spell=7745",
+       "icon": "trade_engraving",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 20,
+         "name": "Strange Dust",
+         "url": "https://www.wowhead.com/forever/item=10940",
+         "icon": "inv_enchant_duststrange",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 20,
+         "name": "Small Glimmering Shard",
+         "url": "https://www.wowhead.com/forever/item=10978",
+         "icon": "inv_enchant_shardglimmeringsmall",
+         "quality": 3,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 140,
+       "to": 163,
+       "qty": 24,
+       "name": "Enchant Bracer - Lesser Stamina",
+       "url": "https://www.wowhead.com/forever/spell=13501",
+       "icon": "trade_engraving",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 24,
+         "name": "Soul Dust",
+         "url": "https://www.wowhead.com/forever/item=11083",
+         "icon": "inv_enchant_dustsoul",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Expert",
+     "trainAt": 125,
+     "upTo": 225,
+     "steps": [
+      {
+       "from": 163,
+       "to": 199,
+       "qty": 43,
+       "name": "Enchant Boots - Lesser Agility",
+       "url": "https://www.wowhead.com/forever/spell=13637",
+       "icon": "trade_engraving",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 43,
+         "name": "Soul Dust",
+         "url": "https://www.wowhead.com/forever/item=11083",
+         "icon": "inv_enchant_dustsoul",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 199,
+       "to": 218,
+       "qty": 22,
+       "name": "Enchant Chest - Greater Intellect",
+       "url": "https://www.wowhead.com/forever/spell=13663",
+       "icon": "trade_engraving",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 22,
+         "name": "Lesser Mystic Essence",
+         "url": "https://www.wowhead.com/forever/item=11134",
+         "icon": "inv_enchant_essencemysticalsmall",
+         "quality": 2,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 218,
+       "to": 259,
+       "qty": 63,
+       "name": "Enchant Gloves - Agility",
+       "url": "https://www.wowhead.com/forever/spell=13815",
+       "icon": "trade_engraving",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 63,
+         "name": "Vision Dust",
+         "url": "https://www.wowhead.com/forever/item=11137",
+         "icon": "inv_enchant_dustvision",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Artisan",
+     "trainAt": 200,
+     "upTo": 300,
+     "steps": [
+      {
+       "from": 259,
+       "to": 275,
+       "qty": 28,
+       "name": "Lesser Mana Oil",
+       "url": "https://www.wowhead.com/forever/item=20747",
+       "icon": "inv_potion_99",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 28,
+         "name": "Dream Dust",
+         "url": "https://www.wowhead.com/forever/item=11176",
+         "icon": "inv_enchant_dustdream",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 28,
+         "name": "Purple Lotus",
+         "url": "https://www.wowhead.com/forever/item=8831",
+         "icon": "inv_misc_herb_17",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 28,
+         "name": "Crystal Vial",
+         "url": "https://www.wowhead.com/forever/item=8925",
+         "icon": "inv_potion_86",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 275,
+       "to": 300,
+       "qty": 37,
+       "name": "Wizard Oil",
+       "url": "https://www.wowhead.com/forever/item=20750",
+       "icon": "inv_potion_104",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 111,
+         "name": "Illusion Dust",
+         "url": "https://www.wowhead.com/forever/item=16204",
+         "icon": "inv_enchant_dustillusion",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 74,
+         "name": "Firebloom",
+         "url": "https://www.wowhead.com/forever/item=4625",
+         "icon": "inv_misc_herb_19",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 37,
+         "name": "Crystal Vial",
+         "url": "https://www.wowhead.com/forever/item=8925",
+         "icon": "inv_potion_86",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "engineering",
+   "name": "Engineering",
+   "kind": "crafting",
+   "icon": "trade_engineering",
+   "sourceUrl": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+   "ranks": [
+    {
+     "rank": "Apprentice",
+     "trainAt": 1,
+     "upTo": 75,
+     "steps": [
+      {
+       "from": 1,
+       "to": 38,
+       "qty": 61,
+       "name": "Rough Blasting Powder",
+       "url": "https://www.wowhead.com/forever/item=4357",
+       "icon": "inv_misc_dust_01",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 61,
+         "name": "Rough Stone",
+         "url": "https://www.wowhead.com/forever/item=2835",
+         "icon": "inv_stone_06",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 38,
+       "to": 57,
+       "qty": 56,
+       "name": "Rough Dynamite",
+       "url": "https://www.wowhead.com/forever/item=4358",
+       "icon": "inv_misc_bomb_06",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 56,
+         "name": "Rough Blasting Powder",
+         "url": "https://www.wowhead.com/forever/item=4357",
+         "icon": "inv_misc_dust_01",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 56,
+         "name": "Linen Cloth",
+         "url": "https://www.wowhead.com/forever/item=2589",
+         "icon": "inv_fabric_linen_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 57,
+       "to": 75,
+       "qty": 18,
+       "name": "Copper Tube",
+       "url": "https://www.wowhead.com/forever/item=4361",
+       "icon": "inv_gizmo_pipe_02",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 36,
+         "name": "Copper Bar",
+         "url": "https://www.wowhead.com/forever/item=2840",
+         "icon": "inv_ingot_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 18,
+         "name": "Weak Flux",
+         "url": "https://www.wowhead.com/forever/item=2880",
+         "icon": "inv_misc_ammo_gunpowder_02",
+         "quality": 1,
+         "vendor": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Journeyman",
+     "trainAt": 50,
+     "upTo": 150,
+     "steps": [
+      {
+       "from": 75,
+       "to": 93,
+       "qty": 25,
+       "name": "Coarse Blasting Powder",
+       "url": "https://www.wowhead.com/forever/item=4364",
+       "icon": "inv_misc_dust_02",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 25,
+         "name": "Coarse Stone",
+         "url": "https://www.wowhead.com/forever/item=2836",
+         "icon": "inv_stone_09",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 93,
+       "to": 103,
+       "qty": 14,
+       "name": "Crude Scope",
+       "url": "https://www.wowhead.com/forever/item=4405",
+       "icon": "inv_misc_spyglass_02",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 14,
+         "name": "Copper Tube",
+         "url": "https://www.wowhead.com/forever/item=4361",
+         "icon": "inv_gizmo_pipe_02",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 14,
+         "name": "Malachite",
+         "url": "https://www.wowhead.com/forever/item=774",
+         "icon": "inv_misc_gem_emerald_03",
+         "quality": 2,
+         "vendor": false
+        },
+        {
+         "qty": 14,
+         "name": "Handful of Copper Bolts",
+         "url": "https://www.wowhead.com/forever/item=4359",
+         "icon": "inv_misc_gear_06",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 103,
+       "to": 105,
+       "qty": 2,
+       "name": "Practice Lock",
+       "url": "https://www.wowhead.com/forever/item=6712",
+       "icon": "inv_box_01",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 2,
+         "name": "Bronze Bar",
+         "url": "https://www.wowhead.com/forever/item=2841",
+         "icon": "inv_ingot_bronze",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 4,
+         "name": "Handful of Copper Bolts",
+         "url": "https://www.wowhead.com/forever/item=4359",
+         "icon": "inv_misc_gear_06",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 2,
+         "name": "Weak Flux",
+         "url": "https://www.wowhead.com/forever/item=2880",
+         "icon": "inv_misc_ammo_gunpowder_02",
+         "quality": 1,
+         "vendor": true
+        }
+       ]
+      },
+      {
+       "from": 105,
+       "to": 125,
+       "qty": 26,
+       "name": "Bronze Tube",
+       "url": "https://www.wowhead.com/forever/item=4371",
+       "icon": "inv_gizmo_pipe_01",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 52,
+         "name": "Bronze Bar",
+         "url": "https://www.wowhead.com/forever/item=2841",
+         "icon": "inv_ingot_bronze",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 26,
+         "name": "Weak Flux",
+         "url": "https://www.wowhead.com/forever/item=2880",
+         "icon": "inv_misc_ammo_gunpowder_02",
+         "quality": 1,
+         "vendor": true
+        }
+       ]
+      },
+      {
+       "from": 125,
+       "to": 140,
+       "qty": 27,
+       "name": "Heavy Blasting Powder",
+       "url": "https://www.wowhead.com/forever/item=4377",
+       "icon": "inv_misc_dust_06",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 27,
+         "name": "Heavy Stone",
+         "url": "https://www.wowhead.com/forever/item=2838",
+         "icon": "inv_stone_12",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 140,
+       "to": 145,
+       "qty": 8,
+       "name": "Whirring Bronze Gizmo",
+       "url": "https://www.wowhead.com/forever/item=4375",
+       "icon": "inv_gizmo_02",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 16,
+         "name": "Bronze Bar",
+         "url": "https://www.wowhead.com/forever/item=2841",
+         "icon": "inv_ingot_bronze",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 8,
+         "name": "Wool Cloth",
+         "url": "https://www.wowhead.com/forever/item=2592",
+         "icon": "inv_fabric_wool_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 145,
+       "to": 150,
+       "qty": 6,
+       "name": "Bronze Framework",
+       "url": "https://www.wowhead.com/forever/item=4382",
+       "icon": "inv_gizmo_bronzeframework_01",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 12,
+         "name": "Bronze Bar",
+         "url": "https://www.wowhead.com/forever/item=2841",
+         "icon": "inv_ingot_bronze",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 6,
+         "name": "Medium Leather",
+         "url": "https://www.wowhead.com/forever/item=2319",
+         "icon": "inv_misc_leatherscrap_05",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 6,
+         "name": "Wool Cloth",
+         "url": "https://www.wowhead.com/forever/item=2592",
+         "icon": "inv_fabric_wool_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Expert",
+     "trainAt": 125,
+     "upTo": 225,
+     "steps": [
+      {
+       "from": 150,
+       "to": 160,
+       "qty": 14,
+       "name": "Aquadynamic Fish Attractor",
+       "url": "https://www.wowhead.com/forever/item=6533",
+       "icon": "inv_misc_food_26",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 28,
+         "name": "Bronze Bar",
+         "url": "https://www.wowhead.com/forever/item=2841",
+         "icon": "inv_ingot_bronze",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 14,
+         "name": "Nightcrawlers",
+         "url": "https://www.wowhead.com/forever/item=6530",
+         "icon": "inv_misc_monstertail_03",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 14,
+         "name": "Coarse Blasting Powder",
+         "url": "https://www.wowhead.com/forever/item=4364",
+         "icon": "inv_misc_dust_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 160,
+       "to": 170,
+       "qty": 14,
+       "name": "Iron Strut",
+       "url": "https://www.wowhead.com/forever/item=4387",
+       "icon": "inv_spear_05",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 28,
+         "name": "Iron Bar",
+         "url": "https://www.wowhead.com/forever/item=3575",
+         "icon": "inv_ingot_iron",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 170,
+       "to": 175,
+       "qty": 6,
+       "name": "Gyrochronatom",
+       "url": "https://www.wowhead.com/forever/item=4389",
+       "icon": "inv_misc_pocketwatch_02",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 6,
+         "name": "Iron Bar",
+         "url": "https://www.wowhead.com/forever/item=3575",
+         "icon": "inv_ingot_iron",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 6,
+         "name": "Gold Power Core",
+         "url": "https://www.wowhead.com/forever/item=10558",
+         "icon": "inv_battery_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 175,
+       "to": 191,
+       "qty": 31,
+       "name": "Solid Blasting Powder",
+       "url": "https://www.wowhead.com/forever/item=10505",
+       "icon": "inv_misc_powder_black",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 62,
+         "name": "Solid Stone",
+         "url": "https://www.wowhead.com/forever/item=7912",
+         "icon": "inv_stone_10",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 191,
+       "to": 200,
+       "qty": 19,
+       "name": "Iron Grenade",
+       "url": "https://www.wowhead.com/forever/item=4390",
+       "icon": "inv_misc_bomb_08",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 19,
+         "name": "Iron Bar",
+         "url": "https://www.wowhead.com/forever/item=3575",
+         "icon": "inv_ingot_iron",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 19,
+         "name": "Heavy Blasting Powder",
+         "url": "https://www.wowhead.com/forever/item=4377",
+         "icon": "inv_misc_dust_06",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 19,
+         "name": "Silk Cloth",
+         "url": "https://www.wowhead.com/forever/item=4306",
+         "icon": "inv_fabric_silk_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 200,
+       "to": 210,
+       "qty": 12,
+       "name": "Mechanical Repair Kit",
+       "url": "https://www.wowhead.com/forever/item=11590",
+       "icon": "inv_gizmo_03",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 12,
+         "name": "Mithril Bar",
+         "url": "https://www.wowhead.com/forever/item=3860",
+         "icon": "inv_ingot_06",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 12,
+         "name": "Mageweave Cloth",
+         "url": "https://www.wowhead.com/forever/item=4338",
+         "icon": "inv_fabric_mageweave_01",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 12,
+         "name": "Solid Blasting Powder",
+         "url": "https://www.wowhead.com/forever/item=10505",
+         "icon": "inv_misc_powder_black",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 210,
+       "to": 239,
+       "qty": 51,
+       "name": "Hi-Impact Mithril Slugs",
+       "url": "https://www.wowhead.com/forever/item=10512",
+       "icon": "inv_ammo_bullet_01",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 51,
+         "name": "Mithril Bar",
+         "url": "https://www.wowhead.com/forever/item=3860",
+         "icon": "inv_ingot_06",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 51,
+         "name": "Solid Blasting Powder",
+         "url": "https://www.wowhead.com/forever/item=10505",
+         "icon": "inv_misc_powder_black",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Artisan",
+     "trainAt": 200,
+     "upTo": 300,
+     "steps": [
+      {
+       "from": 239,
+       "to": 245,
+       "qty": 7,
+       "name": "Catseye Ultra Goggles",
+       "url": "https://www.wowhead.com/forever/item=10501",
+       "icon": "inv_helmet_47",
+       "quality": 2,
+       "isNew": false,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 28,
+         "name": "Thick Leather",
+         "url": "https://www.wowhead.com/forever/item=4304",
+         "icon": "inv_misc_leatherscrap_08",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 14,
+         "name": "Aquamarine",
+         "url": "https://www.wowhead.com/forever/item=7909",
+         "icon": "inv_misc_gem_crystal_02",
+         "quality": 2,
+         "vendor": false
+        },
+        {
+         "qty": 7,
+         "name": "Catseye Draught",
+         "url": "https://www.wowhead.com/forever/item=10592",
+         "icon": "inv_potion_36",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 245,
+       "to": 250,
+       "qty": 6,
+       "name": "Mithril Gyro-Shot",
+       "url": "https://www.wowhead.com/forever/item=10513",
+       "icon": "inv_ammo_bullet_01",
+       "quality": 2,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 12,
+         "name": "Mithril Bar",
+         "url": "https://www.wowhead.com/forever/item=3860",
+         "icon": "inv_ingot_06",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 12,
+         "name": "Solid Blasting Powder",
+         "url": "https://www.wowhead.com/forever/item=10505",
+         "icon": "inv_misc_powder_black",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 250,
+       "to": 258,
+       "qty": 15,
+       "name": "Dense Blasting Powder",
+       "url": "https://www.wowhead.com/forever/item=15992",
+       "icon": "inv_misc_ammo_gunpowder_01",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 30,
+         "name": "Dense Stone",
+         "url": "https://www.wowhead.com/forever/item=12365",
+         "icon": "inv_misc_stonetablet_07",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 258,
+       "to": 265,
+       "qty": 12,
+       "name": "Mithril Gyro-Shot",
+       "url": "https://www.wowhead.com/forever/item=10513",
+       "icon": "inv_ammo_bullet_01",
+       "quality": 2,
+       "isNew": false,
+       "source": "",
+       "reagents": [
+        {
+         "qty": 24,
+         "name": "Mithril Bar",
+         "url": "https://www.wowhead.com/forever/item=3860",
+         "icon": "inv_ingot_06",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 24,
+         "name": "Solid Blasting Powder",
+         "url": "https://www.wowhead.com/forever/item=10505",
+         "icon": "inv_misc_powder_black",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 265,
+       "to": 292,
+       "qty": 33,
+       "name": "Thorium Widget",
+       "url": "https://www.wowhead.com/forever/item=15994",
+       "icon": "inv_gizmo_04",
+       "quality": 1,
+       "isNew": false,
+       "source": "Vendedor · Sovik, Orgrimmar",
+       "reagents": [
+        {
+         "qty": 99,
+         "name": "Thorium Bar",
+         "url": "https://www.wowhead.com/forever/item=12359",
+         "icon": "inv_ingot_07",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 33,
+         "name": "Runecloth",
+         "url": "https://www.wowhead.com/forever/item=14047",
+         "icon": "inv_fabric_purplefire_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 292,
+       "to": 300,
+       "qty": 9,
+       "name": "Thorium Tube",
+       "url": "https://www.wowhead.com/forever/item=16000",
+       "icon": "inv_gizmo_pipe_04",
+       "quality": 1,
+       "isNew": false,
+       "source": "Vendedor · Xizzer Fizzbolt, Winterspring",
+       "reagents": [
+        {
+         "qty": 54,
+         "name": "Thorium Bar",
+         "url": "https://www.wowhead.com/forever/item=12359",
+         "icon": "inv_ingot_07",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cooking",
+   "name": "Cooking",
+   "kind": "crafting",
+   "icon": "inv_misc_food_15",
+   "sourceUrl": "https://timesaver.gg/tools/wow-forever/professions/cooking",
+   "ranks": [
+    {
+     "rank": null,
+     "steps": [
+      {
+       "from": 1,
+       "to": 4,
+       "qty": 5,
+       "name": "Basic Campfire Kit",
+       "url": "https://www.wowhead.com/forever/item=279981",
+       "icon": "inv_camelot_camping_welcomingcampfire",
+       "quality": 1,
+       "isNew": true,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 5,
+         "name": "Simple Wood",
+         "url": "https://www.wowhead.com/forever/item=4470",
+         "icon": "inv_tradeskillitem_01",
+         "quality": 1,
+         "vendor": true
+        }
+       ]
+      },
+      {
+       "from": 4,
+       "to": 20,
+       "qty": 16,
+       "name": "Slitherskin Mackerel",
+       "url": "https://www.wowhead.com/forever/item=787",
+       "icon": "inv_misc_fish_24",
+       "quality": 1,
+       "isNew": false,
+       "source": "Vendedor · Zansoa, Durotar",
+       "reagents": [
+        {
+         "qty": 16,
+         "name": "Raw Slitherskin Mackerel",
+         "url": "https://www.wowhead.com/forever/item=6303",
+         "icon": "inv_misc_fish_24",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 20,
+       "to": 50,
+       "qty": 30,
+       "name": "Scorpid Surprise",
+       "url": "https://www.wowhead.com/forever/item=5473",
+       "icon": "inv_misc_food_10",
+       "quality": 1,
+       "isNew": false,
+       "source": "Vendedor · Grimtak, Durotar",
+       "reagents": [
+        {
+         "qty": 30,
+         "name": "Scorpid Stinger",
+         "url": "https://www.wowhead.com/forever/item=5466",
+         "icon": "spell_nature_nullifypoison",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 50,
+       "to": 125,
+       "qty": 120,
+       "name": "Longjaw Mud Snapper",
+       "url": "https://www.wowhead.com/forever/item=4592",
+       "icon": "inv_misc_fish_32",
+       "quality": 1,
+       "isNew": false,
+       "source": "Vendedor · Naal Mistrunner, Thunder Bluff",
+       "reagents": [
+        {
+         "qty": 120,
+         "name": "Raw Longjaw Mud Snapper",
+         "url": "https://www.wowhead.com/forever/item=6289",
+         "icon": "inv_misc_fish_32",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 125,
+       "to": 162,
+       "qty": 47,
+       "name": "Bristle Whisker Catfish",
+       "url": "https://www.wowhead.com/forever/item=4593",
+       "icon": "inv_misc_fish_30",
+       "quality": 1,
+       "isNew": false,
+       "source": "Vendedor · Naal Mistrunner, Thunder Bluff",
+       "reagents": [
+        {
+         "qty": 47,
+         "name": "Raw Bristle Whisker Catfish",
+         "url": "https://www.wowhead.com/forever/item=6308",
+         "icon": "inv_misc_fish_30",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 162,
+       "to": 175,
+       "qty": 15,
+       "name": "Goblin Deviled Clams",
+       "url": "https://www.wowhead.com/forever/item=5527",
+       "icon": "inv_misc_shell_01",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 15,
+         "name": "Tangy Clam Meat",
+         "url": "https://www.wowhead.com/forever/item=5504",
+         "icon": "inv_misc_food_51",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 15,
+         "name": "Hot Spices",
+         "url": "https://www.wowhead.com/forever/item=2692",
+         "icon": "inv_misc_food_legion_dalapenopepper",
+         "quality": 1,
+         "vendor": true
+        }
+       ]
+      },
+      {
+       "from": 175,
+       "to": 225,
+       "qty": 95,
+       "name": "Rockscale Cod",
+       "url": "https://www.wowhead.com/forever/item=4594",
+       "icon": "inv_misc_fish_04",
+       "quality": 1,
+       "isNew": false,
+       "source": "Vendedor · Shankys, Orgrimmar",
+       "reagents": [
+        {
+         "qty": 95,
+         "name": "Raw Rockscale Cod",
+         "url": "https://www.wowhead.com/forever/item=6362",
+         "icon": "inv_misc_fish_04",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 225,
+       "to": 300,
+       "qty": 120,
+       "name": "Filet of Redgill",
+       "url": "https://www.wowhead.com/forever/item=13930",
+       "icon": "inv_misc_fish_06",
+       "quality": 1,
+       "isNew": false,
+       "source": "Vendedor · Kelsey Yance, Stranglethorn Vale",
+       "reagents": [
+        {
+         "qty": 120,
+         "name": "Raw Redgill",
+         "url": "https://www.wowhead.com/forever/item=13758",
+         "icon": "inv_misc_fish_06",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "first-aid",
+   "name": "First Aid",
+   "kind": "crafting",
+   "icon": "spell_holy_sealofsacrifice",
+   "sourceUrl": "https://timesaver.gg/tools/wow-forever/professions/first-aid",
+   "ranks": [
+    {
+     "rank": "Apprentice",
+     "trainAt": 1,
+     "upTo": 75,
+     "steps": [
+      {
+       "from": 1,
+       "to": 48,
+       "qty": 56,
+       "name": "Linen Bandage",
+       "url": "https://www.wowhead.com/forever/item=1251",
+       "icon": "inv_misc_bandage_15",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 56,
+         "name": "Linen Cloth",
+         "url": "https://www.wowhead.com/forever/item=2589",
+         "icon": "inv_fabric_linen_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 48,
+       "to": 55,
+       "qty": 8,
+       "name": "Heavy Linen Bandage",
+       "url": "https://www.wowhead.com/forever/item=2581",
+       "icon": "inv_misc_bandage_18",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 16,
+         "name": "Linen Cloth",
+         "url": "https://www.wowhead.com/forever/item=2589",
+         "icon": "inv_fabric_linen_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 55,
+       "to": 85,
+       "qty": 54,
+       "name": "Minor Healing Potion",
+       "url": "https://www.wowhead.com/forever/item=118",
+       "icon": "inv_potion_49",
+       "quality": 1,
+       "isNew": true,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 54,
+         "name": "Empty Vial",
+         "url": "https://www.wowhead.com/forever/item=3371",
+         "icon": "inv_potion_84",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 54,
+         "name": "Mild Spices",
+         "url": "https://www.wowhead.com/forever/item=2678",
+         "icon": "inv_misc_food_wheat_02",
+         "quality": 1,
+         "vendor": true
+        },
+        {
+         "qty": 54,
+         "name": "Peacebloom",
+         "url": "https://www.wowhead.com/forever/item=2447",
+         "icon": "inv_misc_flower_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Journeyman",
+     "trainAt": 50,
+     "upTo": 150,
+     "steps": [
+      {
+       "from": 85,
+       "to": 102,
+       "qty": 22,
+       "name": "Lesser Healing Potion",
+       "url": "https://www.wowhead.com/forever/item=858",
+       "icon": "inv_potion_50",
+       "quality": 1,
+       "isNew": true,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 22,
+         "name": "Empty Vial",
+         "url": "https://www.wowhead.com/forever/item=3371",
+         "icon": "inv_potion_84",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 44,
+         "name": "Mild Spices",
+         "url": "https://www.wowhead.com/forever/item=2678",
+         "icon": "inv_misc_food_wheat_02",
+         "quality": 1,
+         "vendor": true
+        },
+        {
+         "qty": 22,
+         "name": "Briarthorn",
+         "url": "https://www.wowhead.com/forever/item=2450",
+         "icon": "inv_misc_root_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 102,
+       "to": 135,
+       "qty": 59,
+       "name": "Simple Poultice",
+       "url": "https://www.wowhead.com/forever/item=255716",
+       "icon": "inv_10_alchemy2_quenchingfluid_color2",
+       "quality": 1,
+       "isNew": true,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 59,
+         "name": "Spider Ichor",
+         "url": "https://www.wowhead.com/forever/item=3174",
+         "icon": "inv_misc_slime_01",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 59,
+         "name": "Mild Spices",
+         "url": "https://www.wowhead.com/forever/item=2678",
+         "icon": "inv_misc_food_wheat_02",
+         "quality": 1,
+         "vendor": true
+        },
+        {
+         "qty": 59,
+         "name": "Bottle of Dalaran Noir",
+         "url": "https://www.wowhead.com/forever/item=2723",
+         "icon": "inv_drink_10",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 135,
+       "to": 159,
+       "qty": 36,
+       "name": "Healing Potion",
+       "url": "https://www.wowhead.com/forever/item=929",
+       "icon": "inv_potion_51",
+       "quality": 1,
+       "isNew": true,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 36,
+         "name": "Leaded Vial",
+         "url": "https://www.wowhead.com/forever/item=3372",
+         "icon": "inv_potion_85",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 36,
+         "name": "Hot Spices",
+         "url": "https://www.wowhead.com/forever/item=2692",
+         "icon": "inv_misc_food_legion_dalapenopepper",
+         "quality": 1,
+         "vendor": true
+        },
+        {
+         "qty": 36,
+         "name": "Bruiseweed",
+         "url": "https://www.wowhead.com/forever/item=2453",
+         "icon": "inv_misc_herb_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Expert",
+     "trainAt": 125,
+     "upTo": 225,
+     "steps": [
+      {
+       "from": 159,
+       "to": 198,
+       "qty": 50,
+       "name": "Greater Healing Potion",
+       "url": "https://www.wowhead.com/forever/item=1710",
+       "icon": "inv_potion_52",
+       "quality": 1,
+       "isNew": true,
+       "source": "Receta en la subasta",
+       "reagents": [
+        {
+         "qty": 50,
+         "name": "Leaded Vial",
+         "url": "https://www.wowhead.com/forever/item=3372",
+         "icon": "inv_potion_85",
+         "quality": 1,
+         "vendor": false
+        },
+        {
+         "qty": 150,
+         "name": "Hot Spices",
+         "url": "https://www.wowhead.com/forever/item=2692",
+         "icon": "inv_misc_food_legion_dalapenopepper",
+         "quality": 1,
+         "vendor": true
+        },
+        {
+         "qty": 50,
+         "name": "Liferoot",
+         "url": "https://www.wowhead.com/forever/item=3357",
+         "icon": "inv_misc_root_02",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 198,
+       "to": 210,
+       "qty": 20,
+       "name": "Heavy Silk Bandage",
+       "url": "https://www.wowhead.com/forever/item=6451",
+       "icon": "inv_misc_bandage_02",
+       "quality": 1,
+       "isNew": false,
+       "source": "Vendedor · Balai Lok'Wein, Dustwallow Marsh",
+       "reagents": [
+        {
+         "qty": 40,
+         "name": "Silk Cloth",
+         "url": "https://www.wowhead.com/forever/item=4306",
+         "icon": "inv_fabric_silk_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 210,
+       "to": 247,
+       "qty": 57,
+       "name": "Mageweave Bandage",
+       "url": "https://www.wowhead.com/forever/item=8544",
+       "icon": "inv_misc_bandage_19",
+       "quality": 1,
+       "isNew": false,
+       "source": "Vendedor · Balai Lok'Wein, Dustwallow Marsh",
+       "reagents": [
+        {
+         "qty": 57,
+         "name": "Mageweave Cloth",
+         "url": "https://www.wowhead.com/forever/item=4338",
+         "icon": "inv_fabric_mageweave_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "rank": "Artisan",
+     "trainAt": 225,
+     "upTo": 300,
+     "steps": [
+      {
+       "from": 247,
+       "to": 260,
+       "qty": 17,
+       "name": "Heavy Mageweave Bandage",
+       "url": "https://www.wowhead.com/forever/item=8545",
+       "icon": "inv_misc_bandage_20",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 34,
+         "name": "Mageweave Cloth",
+         "url": "https://www.wowhead.com/forever/item=4338",
+         "icon": "inv_fabric_mageweave_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 260,
+       "to": 297,
+       "qty": 57,
+       "name": "Runecloth Bandage",
+       "url": "https://www.wowhead.com/forever/item=14529",
+       "icon": "inv_misc_bandage_11",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 57,
+         "name": "Runecloth",
+         "url": "https://www.wowhead.com/forever/item=14047",
+         "icon": "inv_fabric_purplefire_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      },
+      {
+       "from": 297,
+       "to": 300,
+       "qty": 4,
+       "name": "Heavy Runecloth Bandage",
+       "url": "https://www.wowhead.com/forever/item=14530",
+       "icon": "inv_misc_bandage_12",
+       "quality": 1,
+       "isNew": false,
+       "source": "Instructor",
+       "reagents": [
+        {
+         "qty": 8,
+         "name": "Runecloth",
+         "url": "https://www.wowhead.com/forever/item=14047",
+         "icon": "inv_fabric_purplefire_01",
+         "quality": 1,
+         "vendor": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "mining",
+   "name": "Mining",
+   "kind": "gathering",
+   "icon": "trade_mining",
+   "sourceUrl": "https://timesaver.gg/tools/wow-forever/professions/mining",
+   "rows": [
+    {
+     "skill": "1",
+     "node": "Copper Vein",
+     "items": [
+      {
+       "name": "Copper Ore",
+       "url": "https://www.wowhead.com/forever/item=2770",
+       "icon": "inv_ore_copper_01",
+       "quality": 1
+      },
+      {
+       "name": "Rough Stone",
+       "url": "https://www.wowhead.com/forever/item=2835",
+       "icon": "inv_stone_06",
+       "quality": 1
+      },
+      {
+       "name": "Rethban Ore",
+       "url": "https://www.wowhead.com/forever/item=2798",
+       "icon": "inv_ore_iron_01",
+       "quality": 1
+      }
+     ],
+     "zones": "Durotar, Duskwood, Silverpine Forest"
+    },
+    {
+     "skill": "65",
+     "node": "Tin Vein",
+     "items": [
+      {
+       "name": "Tin Ore",
+       "url": "https://www.wowhead.com/forever/item=2771",
+       "icon": "inv_ore_tin_01",
+       "quality": 1
+      },
+      {
+       "name": "Coarse Stone",
+       "url": "https://www.wowhead.com/forever/item=2836",
+       "icon": "inv_stone_09",
+       "quality": 1
+      },
+      {
+       "name": "Rethban Ore",
+       "url": "https://www.wowhead.com/forever/item=2798",
+       "icon": "inv_ore_iron_01",
+       "quality": 1
+      }
+     ],
+     "zones": "Wetlands, Duskwood, Silverpine Forest"
+    },
+    {
+     "skill": "75",
+     "node": "Silver Vein",
+     "items": [
+      {
+       "name": "Silver Ore",
+       "url": "https://www.wowhead.com/forever/item=2775",
+       "icon": "inv_stone_16",
+       "quality": 2
+      }
+     ],
+     "zones": "Arathi Highlands, Alterac Mountains, Stranglethorn Vale"
+    },
+    {
+     "skill": "125",
+     "node": "Iron Deposit",
+     "items": [
+      {
+       "name": "Iron Ore",
+       "url": "https://www.wowhead.com/forever/item=2772",
+       "icon": "inv_ore_iron_01",
+       "quality": 1
+      },
+      {
+       "name": "Heavy Stone",
+       "url": "https://www.wowhead.com/forever/item=2838",
+       "icon": "inv_stone_12",
+       "quality": 1
+      }
+     ],
+     "zones": "Arathi Highlands, Alterac Mountains, Stranglethorn Vale"
+    },
+    {
+     "skill": "155",
+     "node": "Gold Vein",
+     "items": [
+      {
+       "name": "Gold Ore",
+       "url": "https://www.wowhead.com/forever/item=2776",
+       "icon": "inv_ore_gold_01",
+       "quality": 2
+      }
+     ],
+     "zones": "Arathi Highlands, Alterac Mountains, Stranglethorn Vale"
+    },
+    {
+     "skill": "175",
+     "node": "Mithril Deposit",
+     "items": [
+      {
+       "name": "Mithril Ore",
+       "url": "https://www.wowhead.com/forever/item=3858",
+       "icon": "inv_ore_mithril_02",
+       "quality": 1
+      },
+      {
+       "name": "Solid Stone",
+       "url": "https://www.wowhead.com/forever/item=7912",
+       "icon": "inv_stone_10",
+       "quality": 1
+      }
+     ],
+     "zones": "Badlands, The Hinterlands, Alterac Mountains"
+    },
+    {
+     "skill": "230",
+     "node": "Dark Iron Deposit",
+     "items": [
+      {
+       "name": "Dark Iron Ore",
+       "url": "https://www.wowhead.com/forever/item=11370",
+       "icon": "inv_ore_mithril_01",
+       "quality": 1
+      }
+     ],
+     "zones": "Searing Gorge"
+    },
+    {
+     "skill": "230",
+     "node": "Truesilver Deposit",
+     "items": [
+      {
+       "name": "Truesilver Ore",
+       "url": "https://www.wowhead.com/forever/item=7911",
+       "icon": "inv_ore_truesilver_01",
+       "quality": 2
+      }
+     ],
+     "zones": "Badlands, The Hinterlands, Alterac Mountains"
+    },
+    {
+     "skill": "245",
+     "node": "Small Thorium Vein",
+     "items": [
+      {
+       "name": "Thorium Ore",
+       "url": "https://www.wowhead.com/forever/item=10620",
+       "icon": "inv_ore_thorium_02",
+       "quality": 1
+      },
+      {
+       "name": "Dense Stone",
+       "url": "https://www.wowhead.com/forever/item=12365",
+       "icon": "inv_misc_stonetablet_07",
+       "quality": 1
+      },
+      {
+       "name": "Arcane Crystal",
+       "url": "https://www.wowhead.com/forever/item=12363",
+       "icon": "inv_misc_gem_topaz_01",
+       "quality": 2
+      }
+     ],
+     "zones": "Winterspring, Swamp of Sorrows, Blasted Lands"
+    },
+    {
+     "skill": "275",
+     "node": "Rich Thorium Vein",
+     "items": [
+      {
+       "name": "Thorium Ore",
+       "url": "https://www.wowhead.com/forever/item=10620",
+       "icon": "inv_ore_thorium_02",
+       "quality": 1
+      },
+      {
+       "name": "Dense Stone",
+       "url": "https://www.wowhead.com/forever/item=12365",
+       "icon": "inv_misc_stonetablet_07",
+       "quality": 1
+      },
+      {
+       "name": "Arcane Crystal",
+       "url": "https://www.wowhead.com/forever/item=12363",
+       "icon": "inv_misc_gem_topaz_01",
+       "quality": 2
+      }
+     ],
+     "zones": "Winterspring, Azshara"
+    }
+   ]
+  },
+  {
+   "slug": "herbalism",
+   "name": "Herbalism",
+   "kind": "gathering",
+   "icon": "trade_herbalism",
+   "sourceUrl": "https://timesaver.gg/tools/wow-forever/professions/herbalism",
+   "rows": [
+    {
+     "skill": "1",
+     "node": "Peacebloom",
+     "items": [
+      {
+       "name": "Peacebloom",
+       "url": "https://www.wowhead.com/forever/item=2447",
+       "icon": "inv_misc_flower_02",
+       "quality": 1
+      }
+     ],
+     "zones": "The Barrens, Durotar, Mulgore"
+    },
+    {
+     "skill": "1",
+     "node": "Silverleaf",
+     "items": [
+      {
+       "name": "Silverleaf",
+       "url": "https://www.wowhead.com/forever/item=765",
+       "icon": "inv_misc_herb_10",
+       "quality": 1
+      },
+      {
+       "name": "Root Sample",
+       "url": "https://www.wowhead.com/forever/item=5056",
+       "icon": "inv_misc_herb_07",
+       "quality": 1
+      }
+     ],
+     "zones": "Durotar, The Barrens, Mulgore"
+    },
+    {
+     "skill": "15",
+     "node": "Earthroot",
+     "items": [
+      {
+       "name": "Earthroot",
+       "url": "https://www.wowhead.com/forever/item=2449",
+       "icon": "inv_misc_herb_07",
+       "quality": 1
+      },
+      {
+       "name": "Root Sample",
+       "url": "https://www.wowhead.com/forever/item=5056",
+       "icon": "inv_misc_herb_07",
+       "quality": 1
+      }
+     ],
+     "zones": "The Barrens, Durotar, Tirisfal Glades"
+    },
+    {
+     "skill": "50",
+     "node": "Mageroyal",
+     "items": [
+      {
+       "name": "Mageroyal",
+       "url": "https://www.wowhead.com/forever/item=785",
+       "icon": "inv_jewelry_talisman_03",
+       "quality": 1
+      },
+      {
+       "name": "Root Sample",
+       "url": "https://www.wowhead.com/forever/item=5056",
+       "icon": "inv_misc_herb_07",
+       "quality": 1
+      },
+      {
+       "name": "Swiftthistle",
+       "url": "https://www.wowhead.com/forever/item=2452",
+       "icon": "inv_misc_herb_04",
+       "quality": 1
+      }
+     ],
+     "zones": "The Barrens, Ashenvale, Silverpine Forest"
+    },
+    {
+     "skill": "70",
+     "node": "Briarthorn",
+     "items": [
+      {
+       "name": "Briarthorn",
+       "url": "https://www.wowhead.com/forever/item=2450",
+       "icon": "inv_misc_root_01",
+       "quality": 1
+      },
+      {
+       "name": "Swiftthistle",
+       "url": "https://www.wowhead.com/forever/item=2452",
+       "icon": "inv_misc_herb_04",
+       "quality": 1
+      },
+      {
+       "name": "Root Sample",
+       "url": "https://www.wowhead.com/forever/item=5056",
+       "icon": "inv_misc_herb_07",
+       "quality": 1
+      }
+     ],
+     "zones": "The Barrens, Duskwood, Ashenvale"
+    },
+    {
+     "skill": "85",
+     "node": "Stranglekelp",
+     "items": [
+      {
+       "name": "Stranglekelp",
+       "url": "https://www.wowhead.com/forever/item=3820",
+       "icon": "inv_misc_herb_11",
+       "quality": 1
+      }
+     ],
+     "zones": "Stranglethorn Vale, Wetlands, Ashenvale"
+    },
+    {
+     "skill": "100",
+     "node": "Bruiseweed",
+     "items": [
+      {
+       "name": "Bruiseweed",
+       "url": "https://www.wowhead.com/forever/item=2453",
+       "icon": "inv_misc_herb_01",
+       "quality": 1
+      }
+     ],
+     "zones": "Stonetalon Mountains, The Barrens, Hillsbrad Foothills"
+    },
+    {
+     "skill": "115",
+     "node": "Wild Steelbloom",
+     "items": [
+      {
+       "name": "Wild Steelbloom",
+       "url": "https://www.wowhead.com/forever/item=3355",
+       "icon": "inv_misc_flower_01",
+       "quality": 1
+      }
+     ],
+     "zones": "Arathi Highlands, Stonetalon Mountains, Stranglethorn Vale"
+    },
+    {
+     "skill": "120",
+     "node": "Grave Moss",
+     "items": [
+      {
+       "name": "Grave Moss",
+       "url": "https://www.wowhead.com/forever/item=3369",
+       "icon": "inv_misc_dust_02",
+       "quality": 1
+      }
+     ],
+     "zones": "Duskwood, Desolace, Wetlands"
+    },
+    {
+     "skill": "125",
+     "node": "Kingsblood",
+     "items": [
+      {
+       "name": "Kingsblood",
+       "url": "https://www.wowhead.com/forever/item=3356",
+       "icon": "inv_misc_herb_03",
+       "quality": 1
+      }
+     ],
+     "zones": "Stranglethorn Vale, Wetlands, Ashenvale"
+    },
+    {
+     "skill": "150",
+     "node": "Liferoot",
+     "items": [
+      {
+       "name": "Liferoot",
+       "url": "https://www.wowhead.com/forever/item=3357",
+       "icon": "inv_misc_root_02",
+       "quality": 1
+      }
+     ],
+     "zones": "Stranglethorn Vale, Wetlands, Arathi Highlands"
+    },
+    {
+     "skill": "160",
+     "node": "Fadeleaf",
+     "items": [
+      {
+       "name": "Fadeleaf",
+       "url": "https://www.wowhead.com/forever/item=3818",
+       "icon": "inv_misc_herb_12",
+       "quality": 1
+      }
+     ],
+     "zones": "Arathi Highlands, Swamp of Sorrows, Alterac Mountains"
+    },
+    {
+     "skill": "170",
+     "node": "Goldthorn",
+     "items": [
+      {
+       "name": "Goldthorn",
+       "url": "https://www.wowhead.com/forever/item=3821",
+       "icon": "inv_misc_herb_15",
+       "quality": 1
+      }
+     ],
+     "zones": "Stranglethorn Vale, Arathi Highlands, Swamp of Sorrows"
+    },
+    {
+     "skill": "185",
+     "node": "Khadgar's Whisker",
+     "items": [
+      {
+       "name": "Khadgar's Whisker",
+       "url": "https://www.wowhead.com/forever/item=3358",
+       "icon": "inv_misc_herb_08",
+       "quality": 1
+      }
+     ],
+     "zones": "Stranglethorn Vale, Arathi Highlands, Swamp of Sorrows"
+    },
+    {
+     "skill": "195",
+     "node": "Wintersbite",
+     "items": [
+      {
+       "name": "Wintersbite",
+       "url": "https://www.wowhead.com/forever/item=3819",
+       "icon": "inv_misc_flower_03",
+       "quality": 1
+      }
+     ],
+     "zones": "Alterac Mountains"
+    },
+    {
+     "skill": "205",
+     "node": "Firebloom",
+     "items": [
+      {
+       "name": "Firebloom",
+       "url": "https://www.wowhead.com/forever/item=4625",
+       "icon": "inv_misc_herb_19",
+       "quality": 1
+      }
+     ],
+     "zones": "Tanaris, Searing Gorge, Badlands"
+    },
+    {
+     "skill": "210",
+     "node": "Purple Lotus",
+     "items": [
+      {
+       "name": "Purple Lotus",
+       "url": "https://www.wowhead.com/forever/item=8831",
+       "icon": "inv_misc_herb_17",
+       "quality": 1
+      },
+      {
+       "name": "Wildvine",
+       "url": "https://www.wowhead.com/forever/item=8153",
+       "icon": "inv_misc_herb_03",
+       "quality": 1
+      }
+     ],
+     "zones": "Azshara, The Hinterlands, Tanaris"
+    },
+    {
+     "skill": "220",
+     "node": "Arthas' Tears",
+     "items": [
+      {
+       "name": "Arthas' Tears",
+       "url": "https://www.wowhead.com/forever/item=8836",
+       "icon": "inv_misc_herb_13",
+       "quality": 1
+      }
+     ],
+     "zones": "Western Plaguelands, Eastern Plaguelands, Felwood"
+    },
+    {
+     "skill": "230",
+     "node": "Sungrass",
+     "items": [
+      {
+       "name": "Sungrass",
+       "url": "https://www.wowhead.com/forever/item=8838",
+       "icon": "inv_misc_herb_18",
+       "quality": 1
+      }
+     ],
+     "zones": "Azshara, The Hinterlands, Feralas"
+    },
+    {
+     "skill": "235",
+     "node": "Blindweed",
+     "items": [
+      {
+       "name": "Blindweed",
+       "url": "https://www.wowhead.com/forever/item=8839",
+       "icon": "inv_misc_herb_14",
+       "quality": 1
+      }
+     ],
+     "zones": "Swamp of Sorrows, Un'Goro Crater"
+    },
+    {
+     "skill": "245",
+     "node": "Ghost Mushroom",
+     "items": [
+      {
+       "name": "Ghost Mushroom",
+       "url": "https://www.wowhead.com/forever/item=8845",
+       "icon": "inv_mushroom_08",
+       "quality": 1
+      }
+     ],
+     "zones": "The Hinterlands, Desolace"
+    },
+    {
+     "skill": "250",
+     "node": "Gromsblood",
+     "items": [
+      {
+       "name": "Gromsblood",
+       "url": "https://www.wowhead.com/forever/item=8846",
+       "icon": "inv_misc_herb_16",
+       "quality": 1
+      }
+     ],
+     "zones": "Felwood, Desolace"
+    },
+    {
+     "skill": "260",
+     "node": "Golden Sansam",
+     "items": [
+      {
+       "name": "Golden Sansam",
+       "url": "https://www.wowhead.com/forever/item=13464",
+       "icon": "inv_misc_herb_sansamroot",
+       "quality": 1
+      }
+     ],
+     "zones": "Un'Goro Crater, Azshara, Eastern Plaguelands"
+    },
+    {
+     "skill": "270",
+     "node": "Dreamfoil",
+     "items": [
+      {
+       "name": "Dreamfoil",
+       "url": "https://www.wowhead.com/forever/item=13463",
+       "icon": "inv_misc_herb_dreamfoil",
+       "quality": 1
+      }
+     ],
+     "zones": "Azshara, Eastern Plaguelands, Un'Goro Crater"
+    },
+    {
+     "skill": "280",
+     "node": "Mountain Silversage",
+     "items": [
+      {
+       "name": "Mountain Silversage",
+       "url": "https://www.wowhead.com/forever/item=13465",
+       "icon": "inv_misc_herb_mountainsilversage",
+       "quality": 1
+      }
+     ],
+     "zones": "Winterspring, Un'Goro Crater, Azshara"
+    },
+    {
+     "skill": "285",
+     "node": "Plaguebloom",
+     "items": [
+      {
+       "name": "Plaguebloom",
+       "url": "https://www.wowhead.com/forever/item=13466",
+       "icon": "inv_misc_herb_plaguebloom",
+       "quality": 1
+      }
+     ],
+     "zones": "Eastern Plaguelands, Western Plaguelands"
+    },
+    {
+     "skill": "290",
+     "node": "Icecap",
+     "items": [
+      {
+       "name": "Icecap",
+       "url": "https://www.wowhead.com/forever/item=13467",
+       "icon": "inv_misc_herb_icecap",
+       "quality": 1
+      }
+     ],
+     "zones": "Winterspring"
+    },
+    {
+     "skill": "300",
+     "node": "Black Lotus",
+     "items": [
+      {
+       "name": "Black Lotus",
+       "url": "https://www.wowhead.com/forever/item=13468",
+       "icon": "inv_misc_herb_blacklotus",
+       "quality": 2
+      }
+     ],
+     "zones": "Burning Steppes, Winterspring, Eastern Plaguelands"
+    }
+   ]
+  },
+  {
+   "slug": "skinning",
+   "name": "Skinning",
+   "kind": "gathering",
+   "icon": "inv_misc_pelt_wolf_01",
+   "sourceUrl": "https://timesaver.gg/tools/wow-forever/professions/skinning",
+   "rows": [
+    {
+     "skill": "1–10",
+     "node": null,
+     "items": [
+      {
+       "name": "Ruined Leather Scraps",
+       "url": "https://www.wowhead.com/forever/item=2934",
+       "icon": "inv_misc_pelt_bear_ruin_05",
+       "quality": 1
+      },
+      {
+       "name": "Light Leather",
+       "url": "https://www.wowhead.com/forever/item=2318",
+       "icon": "inv_misc_leatherscrap_03",
+       "quality": 1
+      },
+      {
+       "name": "Light Hide",
+       "url": "https://www.wowhead.com/forever/item=783",
+       "icon": "inv_misc_pelt_wolf_ruin_02",
+       "quality": 1
+      },
+      {
+       "name": "Wool Cloth",
+       "url": "https://www.wowhead.com/forever/item=2592",
+       "icon": "inv_fabric_wool_01",
+       "quality": 1
+      }
+     ],
+     "zones": "Mulgore, Durotar, Tirisfal Glades"
+    },
+    {
+     "skill": "11–20",
+     "node": null,
+     "items": [
+      {
+       "name": "Light Leather",
+       "url": "https://www.wowhead.com/forever/item=2318",
+       "icon": "inv_misc_leatherscrap_03",
+       "quality": 1
+      },
+      {
+       "name": "Ruined Leather Scraps",
+       "url": "https://www.wowhead.com/forever/item=2934",
+       "icon": "inv_misc_pelt_bear_ruin_05",
+       "quality": 1
+      },
+      {
+       "name": "Medium Leather",
+       "url": "https://www.wowhead.com/forever/item=2319",
+       "icon": "inv_misc_leatherscrap_05",
+       "quality": 1
+      },
+      {
+       "name": "Shiny Fish Scales",
+       "url": "https://www.wowhead.com/forever/item=17057",
+       "icon": "inv_misc_monsterscales_08",
+       "quality": 1
+      }
+     ],
+     "zones": "The Barrens, Silverpine Forest, Ashenvale"
+    },
+    {
+     "skill": "21–30",
+     "node": null,
+     "items": [
+      {
+       "name": "Medium Leather",
+       "url": "https://www.wowhead.com/forever/item=2319",
+       "icon": "inv_misc_leatherscrap_05",
+       "quality": 1
+      },
+      {
+       "name": "Light Leather",
+       "url": "https://www.wowhead.com/forever/item=2318",
+       "icon": "inv_misc_leatherscrap_03",
+       "quality": 1
+      },
+      {
+       "name": "Heavy Leather",
+       "url": "https://www.wowhead.com/forever/item=4234",
+       "icon": "inv_misc_leatherscrap_07",
+       "quality": 1
+      },
+      {
+       "name": "Heavy Hide",
+       "url": "https://www.wowhead.com/forever/item=4235",
+       "icon": "inv_misc_pelt_wolf_ruin_03",
+       "quality": 1
+      }
+     ],
+     "zones": "Wetlands, Ashenvale, Hillsbrad Foothills"
+    },
+    {
+     "skill": "31–40",
+     "node": null,
+     "items": [
+      {
+       "name": "Heavy Leather",
+       "url": "https://www.wowhead.com/forever/item=4234",
+       "icon": "inv_misc_leatherscrap_07",
+       "quality": 1
+      },
+      {
+       "name": "Thick Leather",
+       "url": "https://www.wowhead.com/forever/item=4304",
+       "icon": "inv_misc_leatherscrap_08",
+       "quality": 1
+      },
+      {
+       "name": "Medium Leather",
+       "url": "https://www.wowhead.com/forever/item=2319",
+       "icon": "inv_misc_leatherscrap_05",
+       "quality": 1
+      },
+      {
+       "name": "Turtle Scale",
+       "url": "https://www.wowhead.com/forever/item=8167",
+       "icon": "inv_misc_monsterscales_11",
+       "quality": 1
+      }
+     ],
+     "zones": "Dustwallow Marsh, Desolace, Stranglethorn Vale"
+    },
+    {
+     "skill": "41–50",
+     "node": null,
+     "items": [
+      {
+       "name": "Thick Leather",
+       "url": "https://www.wowhead.com/forever/item=4304",
+       "icon": "inv_misc_leatherscrap_08",
+       "quality": 1
+      },
+      {
+       "name": "Heavy Leather",
+       "url": "https://www.wowhead.com/forever/item=4234",
+       "icon": "inv_misc_leatherscrap_07",
+       "quality": 1
+      },
+      {
+       "name": "Rugged Leather",
+       "url": "https://www.wowhead.com/forever/item=8170",
+       "icon": "inv_misc_leatherscrap_02",
+       "quality": 1
+      },
+      {
+       "name": "Turtle Scale",
+       "url": "https://www.wowhead.com/forever/item=8167",
+       "icon": "inv_misc_monsterscales_11",
+       "quality": 1
+      }
+     ],
+     "zones": "Tanaris, Feralas, The Hinterlands"
+    },
+    {
+     "skill": "51–60",
+     "node": null,
+     "items": [
+      {
+       "name": "Rugged Leather",
+       "url": "https://www.wowhead.com/forever/item=8170",
+       "icon": "inv_misc_leatherscrap_02",
+       "quality": 1
+      },
+      {
+       "name": "Thick Leather",
+       "url": "https://www.wowhead.com/forever/item=4304",
+       "icon": "inv_misc_leatherscrap_08",
+       "quality": 1
+      },
+      {
+       "name": "Heavy Scorpid Scale",
+       "url": "https://www.wowhead.com/forever/item=15408",
+       "icon": "inv_misc_monsterscales_03",
+       "quality": 1
+      },
+      {
+       "name": "Rugged Hide",
+       "url": "https://www.wowhead.com/forever/item=8171",
+       "icon": "inv_misc_pelt_bear_ruin_02",
+       "quality": 1
+      }
+     ],
+     "zones": "Winterspring, Azshara, Silithus"
+    }
+   ]
+  },
+  {
+   "slug": "fishing",
+   "name": "Fishing",
+   "kind": "gathering",
+   "icon": "trade_fishing",
+   "sourceUrl": "https://timesaver.gg/tools/wow-forever/professions/fishing",
+   "rows": [
+    {
+     "skill": "25",
+     "note": null,
+     "zones": "Durotar, Mulgore, Tirisfal Glades"
+    },
+    {
+     "skill": "75",
+     "note": null,
+     "zones": "Blackfathom Deeps, Darkshore, Loch Modan, Orgrimmar, Silverpine Forest, The Barrens, The Deadmines, Thunder Bluff, Undercity, Wailing Caverns, Westfall"
+    },
+    {
+     "skill": "150",
+     "note": null,
+     "zones": "Ashenvale, Duskwood, Hillsbrad Foothills, Redridge Mountains, Stonetalon Mountains, Wetlands"
+    },
+    {
+     "skill": "225",
+     "note": null,
+     "zones": "Alterac Mountains, Arathi Highlands, Desolace, Dustwallow Marsh, Scarlet Monastery, Stranglethorn Vale, Swamp of Sorrows, Thousand Needles"
+    },
+    {
+     "skill": "300",
+     "note": null,
+     "zones": "Azshara, Felwood, Feralas, Jaguero Isle, Maraudon, Moonglade, Sunken Temple, Tanaris, The Hinterlands, Un'Goro Crater, Western Plaguelands"
+    },
+    {
+     "skill": "425",
+     "note": "Need +125",
+     "zones": "Bay of Storms, Burning Steppes, Deadwind Pass, Eastern Plaguelands, Hetaera's Clutch, Jademir Lake, Scalebeard's Cave, Scholomance, Silithus, Stratholme, Winterspring, Zul'Gurub"
+    }
+   ]
+  }
+ ]
+}

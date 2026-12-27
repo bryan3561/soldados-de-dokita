@@ -1,0 +1,128 @@
+---
+import Base from '../../layouts/Base.astro';
+import { professions, fecha } from '../../lib/data.js';
+
+const all = professions.professions ?? [];
+export function getStaticPaths() {
+  return (professions.professions ?? []).map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+const { p } = Astro.props;
+const crafting = p.kind === 'crafting';
+const fishing = p.slug === 'fishing';
+const icon = (name, size = 'medium') => `https://wow.zamimg.com/images/wow/icons/${size}/${name}.jpg`;
+const steps = (p.ranks ?? []).flatMap((r) => r.steps);
+const crafts = steps.reduce((n, s) => n + s.qty, 0);
+---
+<Base title={p.name} description={`Guía de subida de ${p.name} de 1 a 300 en WoW Forever para Horda.`}>
+  <div class="page">
+    <header class="compact">
+      <p class="crumb"><a href="/profesiones/">Profesiones</a></p>
+      <h1 class="prof-title">
+        <img src={icon(p.icon, 'large')} alt="" width="56" height="56" />
+        {p.name}
+      </h1>
+      {crafting && (
+        <p class="lead wide">
+          Ruta más barata de {steps[0]?.from ?? 1} a 300 para Horda, con {crafts} fabricaciones. Sale de los precios de la subasta de EE. UU.{professions.updated ? ` del ${fecha(professions.updated)}` : ''}, así que puede cambiar con el mercado.
+        </p>
+      )}
+      {!crafting && !fishing && <p class="lead wide">Se sube recolectando. Qué recoger desde cada nivel de habilidad y las mejores zonas para Horda, ordenadas por cantidad de nodos.</p>}
+      {fishing && <p class="lead wide">Se sube pescando. Por debajo de la habilidad indicada algunos peces se escapan; desde ella, cada lanzamiento saca pesca. Cuenta tu habilidad más la caña y el cebo.</p>}
+    </header>
+
+    <nav class="jump prof-jump" aria-label="Profesiones">
+      {all.map((o) => (
+        <a href={`/profesiones/${o.slug}/`} aria-current={o.slug === p.slug ? 'page' : undefined}>
+          <img src={icon(o.icon, 'small')} alt="" width="18" height="18" loading="lazy" />{o.name}
+        </a>
+      ))}
+    </nav>
+
+    {crafting && (
+      <div class="scroll">
+        <table class="route">
+          <thead>
+            <tr><th style="inline-size:7rem">Habilidad</th><th>Fabricar</th><th>Materiales</th><th style="inline-size:22%">Receta</th></tr>
+          </thead>
+          <tbody>
+            {(p.ranks ?? []).map((r) => (
+              <>
+                {r.rank && (
+                  <tr class="rank"><th colspan="4" scope="colgroup">{r.rank} <span>se aprende en {r.trainAt}, llega hasta {r.upTo}</span></th></tr>
+                )}
+                {r.steps.map((s) => (
+                  <tr>
+                    <td class="skill">{s.from}–{s.to}</td>
+                    <td>
+                      <span class="it big">
+                        {s.icon && <img src={icon(s.icon)} alt="" width="36" height="36" loading="lazy" decoding="async" />}
+                        <span>
+                          <span class="qty">×{s.qty}</span>
+                          <a href={s.url} rel="noopener" class={`q${s.quality}`}>{s.name}</a>
+                          {s.isNew && <span class="tag on">Nuevo en Forever</span>}
+                        </span>
+                      </span>
+                    </td>
+                    <td>
+                      <ul class="mats">
+                        {s.reagents.map((m) => (
+                          <li class="it">
+                            {m.icon && <img src={icon(m.icon, 'small')} alt="" width="18" height="18" loading="lazy" decoding="async" />}
+                            <span>
+                              <span class="qty">×{m.qty}</span>
+                              <a href={m.url} rel="noopener" class={`q${m.quality}`}>{m.name}</a>
+                              {m.vendor && <span class="tag">Vendedor</span>}
+                            </span>
+                          </li>
+                        ))}
+                      </ul>
+                    </td>
+                    <td class="from">{s.source || 'Ya aprendida'}</td>
+                  </tr>
+                ))}
+              </>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
+
+    {!crafting && (
+      <div class="scroll">
+        <table class="route">
+          <thead>
+            {fishing
+              ? <tr><th style="inline-size:9rem">Sin escapes desde</th><th>Zonas de Horda</th></tr>
+              : <tr><th style="inline-size:7rem">Habilidad</th><th>Qué recoger</th><th style="inline-size:38%">Zonas de Horda</th></tr>}
+          </thead>
+          <tbody>
+            {(p.rows ?? []).map((r) => (
+              <tr>
+                <td class="skill">{r.skill}{r.note && <span class="tag">Pide +{Number(r.skill) - 300} de caña y cebo</span>}</td>
+                {!fishing && (
+                  <td>
+                    {r.node && <strong class="node">{r.node}</strong>}
+                    <ul class="mats row">
+                      {r.items.map((m) => (
+                        <li class="it">
+                          {m.icon && <img src={icon(m.icon, 'small')} alt="" width="18" height="18" loading="lazy" decoding="async" />}
+                          <a href={m.url} rel="noopener" class={`q${m.quality}`}>{m.name}</a>
+                        </li>
+                      ))}
+                    </ul>
+                  </td>
+                )}
+                <td>{r.zones}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
+
+    <p class="src part">
+      Fuente: <a href={p.sourceUrl} rel="noopener">timesaver.gg</a>
+      {professions.updated && <span>Datos del {fecha(professions.updated)}</span>}
+    </p>
+  </div>
+</Base>

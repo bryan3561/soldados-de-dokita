@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import { professions, fecha } from '../../lib/data.js';
+const all = professions.professions ?? [];
+const groups = [
+  ['Crafting professions', all.filter((p) => p.kind === 'crafting')],
+  ['Gathering professions', all.filter((p) => p.kind === 'gathering')],
+];
+const icon = (name) => `https://wow.zamimg.com/images/wow/icons/large/${name}.jpg`;
+---
+<Base title="Profesiones" description="Guías de subida de nivel 1-300 de todas las profesiones de WoW Forever para Horda.">
+  <div class="page">
+    <header class="compact">
+      <h1>Profesiones</h1>
+      <p class="lead wide">Guías de subida de 1 a 300 para Horda. Elige una profesión.</p>
+    </header>
+
+    {groups.map(([title, list]) => (
+      <section class="sec">
+        <h2>{title}</h2>
+        <div class="prof-grid">
+          {list.map((p) => (
+            <a href={`/profesiones/${p.slug}/`}>
+              <img src={icon(p.icon)} alt="" width="56" height="56" loading="lazy" decoding="async" />
+              <span>{p.name}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    <p class="src part">
+      Fuente: <a href={professions.sourceUrl} rel="noopener">timesaver.gg</a>
+      {professions.updated && <span>Datos del {fecha(professions.updated)}</span>}
+    </p>
+  </div>
+</Base>

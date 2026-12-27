@@ -21,6 +21,7 @@ npm run build    # genera dist/
 | Roster del core | `src/data/roster.json` |
 | Addons | `src/data/addons.json` |
 | Datos generales y consumibles de raid | `src/data/game.json` |
+| Guías de subida de profesiones | `src/data/professions.json` |
 
 ### Roster
 
@@ -46,3 +47,7 @@ Sitio hecho por fans. World of Warcraft es una marca de Blizzard Entertainment.
 ## Calculadora de talentos
 
 `/talentos/<clase>/` usa `src/data/talents.json` (467 talentos, 51 puntos). Los datos salen de la calculadora de Wowhead: nombres en inglés y descripciones en español e inglés. Para regenerarlos tras un parche, exporta los datos en ambos idiomas y ejecuta `node scripts/build-talents.mjs <export-en.json> <export-es.json>`.
+
+## Profesiones
+
+`/profesiones/` muestra la ruta de subida 1-300 de cada profesión para Horda, tomada de [timesaver.gg](https://timesaver.gg/tools/wow-forever/professions). La ruta de fabricación es la más barata según la subasta del día, así que cambia con el mercado. Para regenerar `src/data/professions.json`, guarda las 12 páginas de profesión como `<slug>.html`, copia la ruta de Horda de cada una al archivo de rutas (el formato está al inicio del script) y ejecuta `node scripts/build-professions.mjs <rutas.txt> <carpeta-html>`.

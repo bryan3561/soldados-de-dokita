@@ -24,6 +24,7 @@ export const channel = pick('videos', {}).channel ?? 'https://www.youtube.com/@g
 export const game = pick('game', {});
 export const addons = pick('addons', { addons: [] });
 export const roster = pick('roster', { members: [] });
+export const professions = pick('professions', { professions: [] });
 
 const bisBySlug = Object.fromEntries(Object.values(bisFiles).map((b) => [b.slug, b]));
 // Empareja la lista de equipo con su spec por el nombre en inglés (el druida feral, por oso o gato).
