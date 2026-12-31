@@ -4,7 +4,8 @@ import { addons, game, classes, host } from '../lib/data.js';
 const general = game.raidConsumables ?? [];
 const types = [...new Set(general.map((k) => k.type))];
 const all = addons.addons ?? [];
-const cats = [...new Set(all.map((a) => a.category))];
+const icon = (name) => `https://wow.zamimg.com/images/wow/icons/medium/${name}.jpg`;
+const cats =[...new Set(all.map((a) => a.category))];
 ---
 <Base title="Preparación" description="Qué llevar y qué instalar para raid en WoW Forever: consumibles y addons.">
   <div class="page">
@@ -30,7 +31,20 @@ const cats = [...new Set(all.map((a) => a.category))];
             <div class="scroll">
               <table>
                 <thead><tr><th style="inline-size:30%">Objeto</th><th>Efecto</th><th style="inline-size:25%">Quién lo usa</th></tr></thead>
-                <tbody>{general.filter((k) => k.type === t).map((k) => <tr><td>{k.name}</td><td>{k.effect}</td><td>{k.who}</td></tr>)}</tbody>
+                <tbody>{general.filter((k) => k.type === t).map((k) => <tr>
+                    <td>
+                      {(k.items ?? []).length === 0 ? k.name : (
+                        <ul class="mats">
+                          {k.items.map((m) => (
+                            <li class="it big">
+                              <img src={icon(m.icon)} alt="" width="36" height="36" loading="lazy" decoding="async" />
+                              <a href={m.url} rel="noopener" class={`q${m.quality}`}>{m.name}</a>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </td>
+                    <td>{k.effect}</td><td>{k.who}</td></tr>)}</tbody>
               </table>
             </div>
           </div>

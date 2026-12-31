@@ -33,6 +33,14 @@
     {
       "name": "Flask of the Titans",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Flask of the Titans",
+          "url": "https://www.wowhead.com/forever/item=13510",
+          "icon": "inv_potion_62",
+          "quality": 1
+        }
+      ],
       "type": "frasco",
       "effect": "+1200 de vida máxima durante 2 horas; persiste tras morir. Solo un frasco activo a la vez.",
       "who": "Tanques"
@@ -40,6 +48,14 @@
     {
       "name": "Flask of Distilled Wisdom",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Flask of Distilled Wisdom",
+          "url": "https://www.wowhead.com/forever/item=13511",
+          "icon": "inv_potion_97",
+          "quality": 1
+        }
+      ],
       "type": "frasco",
       "effect": "+2000 de maná máximo durante 2 horas; persiste tras morir.",
       "who": "Sanadores"
@@ -47,6 +63,14 @@
     {
       "name": "Flask of Supreme Power",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Flask of Supreme Power",
+          "url": "https://www.wowhead.com/forever/item=13512",
+          "icon": "inv_potion_41",
+          "quality": 1
+        }
+      ],
       "type": "frasco",
       "effect": "+150 de daño con hechizos durante 2 horas; persiste tras morir.",
       "who": "DPS lanzadores de hechizos"
@@ -54,6 +78,32 @@
     {
       "name": "Flask of Natural Accuracy / Aggression / Precision / Swiftness",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Flask of Natural Accuracy",
+          "url": "https://www.wowhead.com/forever/item=274273",
+          "icon": "inv_potionc_5",
+          "quality": 2
+        },
+        {
+          "name": "Flask of Natural Aggression",
+          "url": "https://www.wowhead.com/forever/item=274274",
+          "icon": "inv_potionc_1",
+          "quality": 2
+        },
+        {
+          "name": "Flask of Natural Precision",
+          "url": "https://www.wowhead.com/forever/item=274275",
+          "icon": "inv_potionc_3",
+          "quality": 2
+        },
+        {
+          "name": "Flask of Natural Swiftness",
+          "url": "https://www.wowhead.com/forever/item=274276",
+          "icon": "inv_potionc_4",
+          "quality": 2
+        }
+      ],
       "type": "frasco",
       "effect": "Frascos nuevos de Forever: darían un 2 % de bonificación que solo funciona en Mount Hyjal, Hyjal Summit y Barrow Deeps, más aguante en cualquier lugar. Datos del cliente, sin verificar en el juego.",
       "who": "Según especialización (sin confirmar)"
@@ -61,6 +111,14 @@
     {
       "name": "Elixir of the Mongoose",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Elixir of the Mongoose",
+          "url": "https://www.wowhead.com/forever/item=13452",
+          "icon": "inv_potion_32",
+          "quality": 1
+        }
+      ],
       "type": "elixir",
       "effect": "+25 de agilidad y +2 % de golpe crítico. Los elixires se pierden al morir.",
       "who": "DPS físico y tanques"
@@ -68,6 +126,14 @@
     {
       "name": "Elixir of the Grizzly",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Elixir of the Grizzly",
+          "url": "https://www.wowhead.com/forever/item=250351",
+          "icon": "inv_potion_160",
+          "quality": 1
+        }
+      ],
       "type": "elixir",
       "effect": "+25 de fuerza y +2 % de golpe crítico.",
       "who": "DPS cuerpo a cuerpo de fuerza"
@@ -75,6 +141,14 @@
     {
       "name": "Elixir of the Owl",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Elixir of the Owl",
+          "url": "https://www.wowhead.com/forever/item=250337",
+          "icon": "inv_potion_164",
+          "quality": 1
+        }
+      ],
       "type": "elixir",
       "effect": "+25 de intelecto y +2 % de golpe crítico.",
       "who": "Lanzadores de hechizos"
@@ -82,6 +156,14 @@
     {
       "name": "Elixir of Brute Force",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Elixir of Brute Force",
+          "url": "https://www.wowhead.com/forever/item=13453",
+          "icon": "inv_potion_40",
+          "quality": 1
+        }
+      ],
       "type": "elixir",
       "effect": "+18 de fuerza y +18 de aguante durante 1 hora.",
       "who": "Cuerpo a cuerpo y tanques"
@@ -89,6 +171,14 @@
     {
       "name": "Elixir of the Phalanx",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Elixir of the Phalanx",
+          "url": "https://www.wowhead.com/forever/item=250329",
+          "icon": "trade_alchemy_dpotion_a25",
+          "quality": 1
+        }
+      ],
       "type": "elixir",
       "effect": "+400 de vida máxima y +500 de armadura.",
       "who": "Tanques"
@@ -96,6 +186,14 @@
     {
       "name": "Major Troll's Blood Elixir",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Major Troll's Blood Elixir",
+          "url": "https://www.wowhead.com/forever/item=20004",
+          "icon": "inv_potion_82",
+          "quality": 1
+        }
+      ],
       "type": "elixir",
       "effect": "Regenera 20 de vida cada 5 segundos durante 1 hora.",
       "who": "Tanques"
@@ -103,6 +201,14 @@
     {
       "name": "Greater Cleric's Elixir",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Greater Cleric's Elixir",
+          "url": "https://www.wowhead.com/forever/item=250333",
+          "icon": "inv_potion_150",
+          "quality": 1
+        }
+      ],
       "type": "elixir",
       "effect": "+40 de sanación.",
       "who": "Sanadores"
@@ -110,6 +216,14 @@
     {
       "name": "Greater Mageblood Elixir",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Greater Mageblood Elixir",
+          "url": "https://www.wowhead.com/forever/item=250341",
+          "icon": "inv_potion_168",
+          "quality": 1
+        }
+      ],
       "type": "elixir",
       "effect": "Regenera 20 de maná cada 5 segundos.",
       "who": "Sanadores y lanzadores"
@@ -117,6 +231,14 @@
     {
       "name": "Greater Arcane Elixir",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Greater Arcane Elixir",
+          "url": "https://www.wowhead.com/forever/item=13454",
+          "icon": "inv_potion_109",
+          "quality": 1
+        }
+      ],
       "type": "elixir",
       "effect": "+35 de daño con hechizos durante 1 hora.",
       "who": "DPS lanzadores de hechizos"
@@ -124,6 +246,14 @@
     {
       "name": "Elixir of Shadow Power",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Elixir of Shadow Power",
+          "url": "https://www.wowhead.com/forever/item=9264",
+          "icon": "inv_potion_48",
+          "quality": 1
+        }
+      ],
       "type": "elixir",
       "effect": "+40 de daño de sombras.",
       "who": "Brujos y sacerdotes Shadow"
@@ -131,6 +261,14 @@
     {
       "name": "Elixir of Nature Power",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Elixir of Nature Power",
+          "url": "https://www.wowhead.com/forever/item=250343",
+          "icon": "inv_potion_97",
+          "quality": 1
+        }
+      ],
       "type": "elixir",
       "effect": "+40 de daño de naturaleza.",
       "who": "Chamanes Elemental y druidas Balance"
@@ -138,6 +276,14 @@
     {
       "name": "Elixir of Fire Power",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Elixir of Fire Power",
+          "url": "https://www.wowhead.com/forever/item=6373",
+          "icon": "inv_potion_55",
+          "quality": 1
+        }
+      ],
       "type": "elixir",
       "effect": "+10 de daño de fuego.",
       "who": "Magos Fire"
@@ -145,6 +291,14 @@
     {
       "name": "Elixir of Frost Power",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Elixir of Frost Power",
+          "url": "https://www.wowhead.com/forever/item=17708",
+          "icon": "inv_potion_76",
+          "quality": 1
+        }
+      ],
       "type": "elixir",
       "effect": "+15 de daño de escarcha.",
       "who": "Magos Frost"
@@ -152,6 +306,14 @@
     {
       "name": "Distilled Firewater",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Distilled Firewater",
+          "url": "https://www.wowhead.com/forever/item=246948",
+          "icon": "inv_potion_92",
+          "quality": 1
+        }
+      ],
       "type": "elixir",
       "effect": "+35 de poder de ataque durante 20 minutos. No se acumula con Winterfall Firewater.",
       "who": "DPS físico"
@@ -159,6 +321,14 @@
     {
       "name": "Smoked Desert Dumplings",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Smoked Desert Dumplings",
+          "url": "https://www.wowhead.com/forever/item=20452",
+          "icon": "inv_misc_food_64",
+          "quality": 1
+        }
+      ],
       "type": "comida",
       "effect": "+20 de fuerza (bufo Bien alimentado; solo una comida activa a la vez).",
       "who": "DPS cuerpo a cuerpo de fuerza"
@@ -166,6 +336,14 @@
     {
       "name": "Swiftstrike Steak",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Swiftstrike Steak",
+          "url": "https://www.wowhead.com/forever/item=250072",
+          "icon": "inv_misc_food_49",
+          "quality": 1
+        }
+      ],
       "type": "comida",
       "effect": "+20 de agilidad.",
       "who": "DPS de agilidad"
@@ -173,6 +351,14 @@
     {
       "name": "Savory Turtle Stew",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Savory Turtle Stew",
+          "url": "https://www.wowhead.com/forever/item=250068",
+          "icon": "inv_misc_food_cooked_braisedturtle",
+          "quality": 1
+        }
+      ],
       "type": "comida",
       "effect": "+20 de aguante.",
       "who": "Tanques"
@@ -180,6 +366,14 @@
     {
       "name": "Sage's Tea",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Sage's Tea",
+          "url": "https://www.wowhead.com/forever/item=249870",
+          "icon": "inv_drink_15",
+          "quality": 1
+        }
+      ],
       "type": "comida",
       "effect": "+44 de sanación.",
       "who": "Sanadores"
@@ -187,6 +381,14 @@
     {
       "name": "Lobster Stew",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Lobster Stew",
+          "url": "https://www.wowhead.com/forever/item=13933",
+          "icon": "inv_drink_17",
+          "quality": 1
+        }
+      ],
       "type": "comida",
       "effect": "+28 de daño con hechizos.",
       "who": "DPS lanzadores de hechizos"
@@ -194,6 +396,14 @@
     {
       "name": "Elemental Sharpening Stone",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Elemental Sharpening Stone",
+          "url": "https://www.wowhead.com/forever/item=18262",
+          "icon": "inv_stone_02",
+          "quality": 2
+        }
+      ],
       "type": "mejora de arma",
       "effect": "+2 % de golpe crítico cuerpo a cuerpo y a distancia durante 30 minutos.",
       "who": "DPS físico"
@@ -201,6 +411,14 @@
     {
       "name": "Brilliant Wizard Oil",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Brilliant Wizard Oil",
+          "url": "https://www.wowhead.com/forever/item=20749",
+          "icon": "inv_potion_105",
+          "quality": 1
+        }
+      ],
       "type": "mejora de arma",
       "effect": "+36 de daño y sanación con hechizos y +1 % de crítico con hechizos durante 30 minutos.",
       "who": "DPS lanzadores de hechizos"
@@ -208,6 +426,14 @@
     {
       "name": "Brilliant Mana Oil",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Brilliant Mana Oil",
+          "url": "https://www.wowhead.com/forever/item=20748",
+          "icon": "inv_potion_100",
+          "quality": 1
+        }
+      ],
       "type": "mejora de arma",
       "effect": "Regenera 15 de maná cada 5 segundos y +30 de sanación durante 30 minutos.",
       "who": "Sanadores"
@@ -215,6 +441,14 @@
     {
       "name": "Major Mana Potion",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Major Mana Potion",
+          "url": "https://www.wowhead.com/forever/item=13444",
+          "icon": "inv_potion_76",
+          "quality": 1
+        }
+      ],
       "type": "poción",
       "effect": "Restaura 1350-2250 de maná. Las pociones comparten un tiempo de reutilización de 2 minutos.",
       "who": "Usuarios de maná"
@@ -222,6 +456,14 @@
     {
       "name": "Major Frenzy Potion",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Major Frenzy Potion",
+          "url": "https://www.wowhead.com/forever/item=250943",
+          "icon": "inv_potione_6",
+          "quality": 1
+        }
+      ],
       "type": "poción",
       "effect": "+80 de poder de ataque durante 30 segundos.",
       "who": "DPS físico"
@@ -229,6 +471,14 @@
     {
       "name": "Mighty Rage Potion",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Mighty Rage Potion",
+          "url": "https://www.wowhead.com/forever/item=13442",
+          "icon": "inv_potion_41",
+          "quality": 1
+        }
+      ],
       "type": "poción",
       "effect": "Restaura 45-75 de ira y +60 de fuerza durante 20 segundos.",
       "who": "Guerreros"
@@ -236,6 +486,14 @@
     {
       "name": "Major Spellblasting Potion",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Major Spellblasting Potion",
+          "url": "https://www.wowhead.com/forever/item=250937",
+          "icon": "inv_potione_4",
+          "quality": 1
+        }
+      ],
       "type": "poción",
       "effect": "+47 de daño con hechizos durante 30 segundos.",
       "who": "DPS lanzadores de hechizos"
@@ -243,6 +501,14 @@
     {
       "name": "Major Mender's Potion",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Major Mender's Potion",
+          "url": "https://www.wowhead.com/forever/item=250949",
+          "icon": "inv_potione_2",
+          "quality": 1
+        }
+      ],
       "type": "poción",
       "effect": "+88 de sanación durante 30 segundos.",
       "who": "Sanadores"
@@ -250,6 +516,14 @@
     {
       "name": "Greater Stoneshield Potion",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Greater Stoneshield Potion",
+          "url": "https://www.wowhead.com/forever/item=13455",
+          "icon": "inv_potion_69",
+          "quality": 1
+        }
+      ],
       "type": "poción",
       "effect": "+2000 de armadura durante 2 minutos.",
       "who": "Tanques"
@@ -257,6 +531,14 @@
     {
       "name": "Greater Fire Protection Potion",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Greater Fire Protection Potion",
+          "url": "https://www.wowhead.com/forever/item=13457",
+          "icon": "inv_potion_24",
+          "quality": 1
+        }
+      ],
       "type": "poción",
       "effect": "Absorbe 1950-3250 de daño de fuego durante 2 minutos. Útil en Onyxia y, según reportes, en Umbrinoth.",
       "who": "Toda la banda"
@@ -264,6 +546,14 @@
     {
       "name": "Magic Resistance Potion",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Magic Resistance Potion",
+          "url": "https://www.wowhead.com/forever/item=9036",
+          "icon": "inv_potion_120",
+          "quality": 1
+        }
+      ],
       "type": "poción",
       "effect": "+50 a todas las resistencias durante 3 minutos.",
       "who": "Toda la banda"
@@ -271,6 +561,20 @@
     {
       "name": "Dark Rune / Demonic Rune",
       "nameEs": null,
+      "items": [
+        {
+          "name": "Dark Rune",
+          "url": "https://www.wowhead.com/forever/item=20520",
+          "icon": "spell_shadow_sealofkings",
+          "quality": 2
+        },
+        {
+          "name": "Demonic Rune",
+          "url": "https://www.wowhead.com/forever/item=12662",
+          "icon": "inv_misc_rune_04",
+          "quality": 2
+        }
+      ],
       "type": "runa",
       "effect": "Restaura 900-1500 de maná a cambio de 600-1000 de vida. Tiempo de reutilización propio de 2 minutos, compartido con piedras de salud.",
       "who": "Usuarios de maná"
@@ -278,6 +582,7 @@
     {
       "name": "World buffs",
       "nameEs": null,
+      "items": [],
       "type": "bufo de mundo",
       "effect": "Los bufos de mundo se eliminan al entrar a una banda, por lo que no tienen efecto en los encuentros. El Chronoboon Displacer solo es útil en el mundo abierto y en mazmorras.",
       "who": "Nadie (no aplican en banda)"
