@@ -185,54 +185,126 @@
         {
           "name": "Flask of Distilled Wisdom",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Distilled Wisdom",
+              "url": "https://www.wowhead.com/forever/item=13511",
+              "icon": "inv_potion_97",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Frasco estándar de sanador."
         },
         {
           "name": "Greater Cleric's Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Cleric's Elixir",
+              "url": "https://www.wowhead.com/forever/item=250333",
+              "icon": "inv_potion_150",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Poder de sanación."
         },
         {
           "name": "Greater Mageblood Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Mageblood Elixir",
+              "url": "https://www.wowhead.com/forever/item=250341",
+              "icon": "inv_potion_168",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Maná cada 5 s."
         },
         {
           "name": "Elixir of the Owl",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of the Owl",
+              "url": "https://www.wowhead.com/forever/item=250337",
+              "icon": "inv_potion_164",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Listado por Method entre las mejores opciones."
         },
         {
           "name": "Elixir of Sages",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Sages",
+              "url": "https://www.wowhead.com/forever/item=250338",
+              "icon": "inv_potion_165",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Listado por Method entre las mejores opciones."
         },
         {
           "name": "Sage's Tea",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Sage's Tea",
+              "url": "https://www.wowhead.com/forever/item=249870",
+              "icon": "inv_drink_15",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Poder de sanación."
         },
         {
           "name": "Major Mender's Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Mender's Potion",
+              "url": "https://www.wowhead.com/forever/item=250949",
+              "icon": "inv_potione_2",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción recomendada."
         },
         {
           "name": "Brilliant Mana Oil",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Brilliant Mana Oil",
+              "url": "https://www.wowhead.com/forever/item=20748",
+              "icon": "inv_potion_100",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Aceite de arma para maná y sanación."
         },
         {
           "name": "Brilliant Wizard Oil",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Brilliant Wizard Oil",
+              "url": "https://www.wowhead.com/forever/item=20749",
+              "icon": "inv_potion_105",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Aceite alternativo."
         }
@@ -453,48 +525,112 @@
         {
           "name": "Flask of Supreme Power",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Supreme Power",
+              "url": "https://www.wowhead.com/forever/item=13512",
+              "icon": "inv_potion_41",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Frasco listado por Method."
         },
         {
           "name": "Elixir of the Mongoose",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of the Mongoose",
+              "url": "https://www.wowhead.com/forever/item=13452",
+              "icon": "inv_potion_32",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Agilidad y crítico."
         },
         {
           "name": "Elixir of the Grizzly",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of the Grizzly",
+              "url": "https://www.wowhead.com/forever/item=250351",
+              "icon": "inv_potion_160",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Listado por Method."
         },
         {
           "name": "Elixir of Greater Strength",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Greater Strength",
+              "url": "https://www.wowhead.com/forever/item=9206",
+              "icon": "inv_potion_59",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Fuerza."
         },
         {
           "name": "Elixir of Ferocity",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Ferocity",
+              "url": "https://www.wowhead.com/forever/item=250350",
+              "icon": "inv_potion_161",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Listado por Method."
         },
         {
           "name": "Mightfish Steak",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Mightfish Steak",
+              "url": "https://www.wowhead.com/forever/item=13934",
+              "icon": "inv_misc_food_47",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida recomendada."
         },
         {
           "name": "Major Frenzy Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Frenzy Potion",
+              "url": "https://www.wowhead.com/forever/item=250943",
+              "icon": "inv_potione_6",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción ofensiva física."
         },
         {
           "name": "Major Spellblasting Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Spellblasting Potion",
+              "url": "https://www.wowhead.com/forever/item=250937",
+              "icon": "inv_potione_4",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción ofensiva de hechizos."
         }
@@ -701,48 +837,112 @@
         {
           "name": "Flask of Supreme Power",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Supreme Power",
+              "url": "https://www.wowhead.com/forever/item=13512",
+              "icon": "inv_potion_41",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Frasco ofensivo."
         },
         {
           "name": "Elixir of Nature Power",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Nature Power",
+              "url": "https://www.wowhead.com/forever/item=250343",
+              "icon": "inv_potion_97",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Daño de Naturaleza."
         },
         {
           "name": "Greater Arcane Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Arcane Elixir",
+              "url": "https://www.wowhead.com/forever/item=13454",
+              "icon": "inv_potion_109",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Daño con hechizos."
         },
         {
           "name": "Greater Mageblood Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Mageblood Elixir",
+              "url": "https://www.wowhead.com/forever/item=250341",
+              "icon": "inv_potion_168",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Maná cada 5 s."
         },
         {
           "name": "Elixir of the Owl",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of the Owl",
+              "url": "https://www.wowhead.com/forever/item=250337",
+              "icon": "inv_potion_164",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Listado por Method."
         },
         {
           "name": "Nightfin Soup",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Nightfin Soup",
+              "url": "https://www.wowhead.com/forever/item=13931",
+              "icon": "inv_drink_17",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "En Forever da daño con hechizos en lugar de maná cada 5 s."
         },
         {
           "name": "Major Spellblasting Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Spellblasting Potion",
+              "url": "https://www.wowhead.com/forever/item=250937",
+              "icon": "inv_potione_4",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción ofensiva."
         },
         {
           "name": "Brilliant Wizard Oil",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Brilliant Wizard Oil",
+              "url": "https://www.wowhead.com/forever/item=20749",
+              "icon": "inv_potion_105",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Aceite de arma."
         }

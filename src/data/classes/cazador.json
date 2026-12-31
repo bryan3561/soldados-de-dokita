@@ -187,78 +187,182 @@
         {
           "name": "Flask of Natural Aggression",
           "nameEs": "Frasco de agresividad natural",
+          "items": [
+            {
+              "name": "Flask of Natural Aggression",
+              "url": "https://www.wowhead.com/forever/item=274274",
+              "icon": "inv_potionc_1",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "Para Hyjal Summit y Barrow Deeps."
         },
         {
           "name": "Flask of Distilled Wisdom",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Distilled Wisdom",
+              "url": "https://www.wowhead.com/forever/item=13511",
+              "icon": "inv_potion_97",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Alternativa de maná (Onyxia, Hyjal, Barrow Deeps)."
         },
         {
           "name": "Elixir of the Mongoose",
           "nameEs": "Elixir de la mangosta",
+          "items": [
+            {
+              "name": "Elixir of the Mongoose",
+              "url": "https://www.wowhead.com/forever/item=13452",
+              "icon": "inv_potion_32",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Agilidad y crítico."
         },
         {
           "name": "Ground Scorpok Assay",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Ground Scorpok Assay",
+              "url": "https://www.wowhead.com/forever/item=8412",
+              "icon": "inv_misc_dust_02",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Consumible de las Tierras Devastadas."
         },
         {
           "name": "Juju Might",
           "nameEs": "Poderío juju",
+          "items": [
+            {
+              "name": "Juju Might",
+              "url": "https://www.wowhead.com/forever/item=12460",
+              "icon": "inv_misc_monsterscales_07",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Poder de ataque."
         },
         {
           "name": "Greater Mageblood Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Mageblood Elixir",
+              "url": "https://www.wowhead.com/forever/item=250341",
+              "icon": "inv_potion_168",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Listado por Wowhead entre los elixires recomendados (sostén de maná)."
         },
         {
           "name": "Elixir of Greater Fortitude",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Greater Fortitude",
+              "url": "https://www.wowhead.com/forever/item=250335",
+              "icon": "inv_potion_45",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Vida."
         },
         {
           "name": "Major Frenzy Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Frenzy Potion",
+              "url": "https://www.wowhead.com/forever/item=250943",
+              "icon": "inv_potione_6",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de combate."
         },
         {
           "name": "Major Mana Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Mana Potion",
+              "url": "https://www.wowhead.com/forever/item=13444",
+              "icon": "inv_potion_76",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Maná; también Demonic Rune o Dark Rune."
         },
         {
           "name": "Lesser Mana Oil",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Lesser Mana Oil",
+              "url": "https://www.wowhead.com/forever/item=20747",
+              "icon": "inv_potion_99",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Aceite para el arma cuerpo a cuerpo."
         },
         {
           "name": "Flank au Poivre",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flank au Poivre",
+              "url": "https://www.wowhead.com/forever/item=250069",
+              "icon": "inv_misc_food_meat_cooked_06",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Alternativa: Swiftstrike Steak."
         },
         {
           "name": "Swiftfeather Arrow",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Swiftfeather Arrow",
+              "url": "https://www.wowhead.com/forever/item=274387",
+              "icon": "inv_ammo_arrow_06",
+              "quality": 4
+            }
+          ],
           "type": "otro",
           "note": "Munición para arco; con arma de fuego usa Swiftstrike Shot."
         },
         {
           "name": "Goblin Sapper Charge",
           "nameEs": "Carga de zapador goblin",
+          "items": [
+            {
+              "name": "Goblin Sapper Charge",
+              "url": "https://www.wowhead.com/forever/item=10646",
+              "icon": "spell_fire_selfdestruct",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Explosivos, junto con Ez-Thro Dynamite II."
         }
@@ -451,78 +555,182 @@
         {
           "name": "Flask of Natural Aggression",
           "nameEs": "Frasco de agresividad natural",
+          "items": [
+            {
+              "name": "Flask of Natural Aggression",
+              "url": "https://www.wowhead.com/forever/item=274274",
+              "icon": "inv_potionc_1",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "Para Hyjal Summit y Barrow Deeps."
         },
         {
           "name": "Flask of Distilled Wisdom",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Distilled Wisdom",
+              "url": "https://www.wowhead.com/forever/item=13511",
+              "icon": "inv_potion_97",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Alternativa de maná (Onyxia, Hyjal, Barrow Deeps)."
         },
         {
           "name": "Elixir of the Mongoose",
           "nameEs": "Elixir de la mangosta",
+          "items": [
+            {
+              "name": "Elixir of the Mongoose",
+              "url": "https://www.wowhead.com/forever/item=13452",
+              "icon": "inv_potion_32",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Agilidad y crítico."
         },
         {
           "name": "Ground Scorpok Assay",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Ground Scorpok Assay",
+              "url": "https://www.wowhead.com/forever/item=8412",
+              "icon": "inv_misc_dust_02",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Consumible de las Tierras Devastadas."
         },
         {
           "name": "Juju Might",
           "nameEs": "Poderío juju",
+          "items": [
+            {
+              "name": "Juju Might",
+              "url": "https://www.wowhead.com/forever/item=12460",
+              "icon": "inv_misc_monsterscales_07",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Poder de ataque."
         },
         {
           "name": "Greater Mageblood Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Mageblood Elixir",
+              "url": "https://www.wowhead.com/forever/item=250341",
+              "icon": "inv_potion_168",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Listado por Wowhead entre los elixires recomendados (sostén de maná)."
         },
         {
           "name": "Elixir of Greater Fortitude",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Greater Fortitude",
+              "url": "https://www.wowhead.com/forever/item=250335",
+              "icon": "inv_potion_45",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Vida."
         },
         {
           "name": "Major Frenzy Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Frenzy Potion",
+              "url": "https://www.wowhead.com/forever/item=250943",
+              "icon": "inv_potione_6",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de combate."
         },
         {
           "name": "Major Mana Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Mana Potion",
+              "url": "https://www.wowhead.com/forever/item=13444",
+              "icon": "inv_potion_76",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Maná; también Demonic Rune o Dark Rune."
         },
         {
           "name": "Lesser Mana Oil",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Lesser Mana Oil",
+              "url": "https://www.wowhead.com/forever/item=20747",
+              "icon": "inv_potion_99",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Aceite para el arma cuerpo a cuerpo."
         },
         {
           "name": "Flank au Poivre",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flank au Poivre",
+              "url": "https://www.wowhead.com/forever/item=250069",
+              "icon": "inv_misc_food_meat_cooked_06",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Alternativa: Swiftstrike Steak."
         },
         {
           "name": "Swiftfeather Arrow",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Swiftfeather Arrow",
+              "url": "https://www.wowhead.com/forever/item=274387",
+              "icon": "inv_ammo_arrow_06",
+              "quality": 4
+            }
+          ],
           "type": "otro",
           "note": "Munición para arco; con arma de fuego usa Swiftstrike Shot."
         },
         {
           "name": "Goblin Sapper Charge",
           "nameEs": "Carga de zapador goblin",
+          "items": [
+            {
+              "name": "Goblin Sapper Charge",
+              "url": "https://www.wowhead.com/forever/item=10646",
+              "icon": "spell_fire_selfdestruct",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Explosivos, junto con Ez-Thro Dynamite II."
         }
@@ -818,96 +1026,224 @@
         {
           "name": "Flask of Natural Aggression",
           "nameEs": "Frasco de agresividad natural",
+          "items": [
+            {
+              "name": "Flask of Natural Aggression",
+              "url": "https://www.wowhead.com/forever/item=274274",
+              "icon": "inv_potionc_1",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "Para la build de weaving (Hyjal Summit y Barrow Deeps)."
         },
         {
           "name": "Flask of Natural Precision",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Natural Precision",
+              "url": "https://www.wowhead.com/forever/item=274275",
+              "icon": "inv_potionc_3",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "Para la build totalmente cuerpo a cuerpo."
         },
         {
           "name": "Flask of Distilled Wisdom",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Distilled Wisdom",
+              "url": "https://www.wowhead.com/forever/item=13511",
+              "icon": "inv_potion_97",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Alternativa de maná."
         },
         {
           "name": "Elixir of the Mongoose",
           "nameEs": "Elixir de la mangosta",
+          "items": [
+            {
+              "name": "Elixir of the Mongoose",
+              "url": "https://www.wowhead.com/forever/item=13452",
+              "icon": "inv_potion_32",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Agilidad y crítico."
         },
         {
           "name": "Elixir of Greater Strength",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Greater Strength",
+              "url": "https://www.wowhead.com/forever/item=9206",
+              "icon": "inv_potion_59",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Fuerza para el daño cuerpo a cuerpo."
         },
         {
           "name": "Ground Scorpok Assay",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Ground Scorpok Assay",
+              "url": "https://www.wowhead.com/forever/item=8412",
+              "icon": "inv_misc_dust_02",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Consumible de las Tierras Devastadas."
         },
         {
           "name": "Juju Might",
           "nameEs": "Poderío juju",
+          "items": [
+            {
+              "name": "Juju Might",
+              "url": "https://www.wowhead.com/forever/item=12460",
+              "icon": "inv_misc_monsterscales_07",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Poder de ataque."
         },
         {
           "name": "Greater Mageblood Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Mageblood Elixir",
+              "url": "https://www.wowhead.com/forever/item=250341",
+              "icon": "inv_potion_168",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Listado por Wowhead entre los elixires recomendados (sostén de maná)."
         },
         {
           "name": "Elixir of Greater Fortitude",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Greater Fortitude",
+              "url": "https://www.wowhead.com/forever/item=250335",
+              "icon": "inv_potion_45",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Vida."
         },
         {
           "name": "Major Frenzy Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Frenzy Potion",
+              "url": "https://www.wowhead.com/forever/item=250943",
+              "icon": "inv_potione_6",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de combate."
         },
         {
           "name": "Major Mana Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Mana Potion",
+              "url": "https://www.wowhead.com/forever/item=13444",
+              "icon": "inv_potion_76",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Maná; también Demonic Rune o Dark Rune."
         },
         {
           "name": "Elemental Sharpening Stone",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elemental Sharpening Stone",
+              "url": "https://www.wowhead.com/forever/item=18262",
+              "icon": "inv_stone_02",
+              "quality": 2
+            }
+          ],
           "type": "arma",
           "note": "Mano principal o arma a dos manos; Shadow Oil en la mano secundaria."
         },
         {
           "name": "Flank au Poivre",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flank au Poivre",
+              "url": "https://www.wowhead.com/forever/item=250069",
+              "icon": "inv_misc_food_meat_cooked_06",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Alternativa: Swiftstrike Steak."
         },
         {
           "name": "Dragonbreath Chili",
           "nameEs": "Ají aliento de dragón",
+          "items": [
+            {
+              "name": "Dragonbreath Chili",
+              "url": "https://www.wowhead.com/forever/item=12217",
+              "icon": "inv_drink_17",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Efecto adicional al pelear cuerpo a cuerpo."
         },
         {
           "name": "Swiftfeather Arrow",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Swiftfeather Arrow",
+              "url": "https://www.wowhead.com/forever/item=274387",
+              "icon": "inv_ammo_arrow_06",
+              "quality": 4
+            }
+          ],
           "type": "otro",
           "note": "Munición para arco; con arma de fuego usa Swiftstrike Shot."
         },
         {
           "name": "Goblin Sapper Charge",
           "nameEs": "Carga de zapador goblin",
+          "items": [
+            {
+              "name": "Goblin Sapper Charge",
+              "url": "https://www.wowhead.com/forever/item=10646",
+              "icon": "spell_fire_selfdestruct",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Explosivos, junto con Ez-Thro Dynamite II."
         }

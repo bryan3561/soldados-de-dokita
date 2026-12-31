@@ -8,6 +8,7 @@ export function getStaticPaths() {
   return classes.map((c) => ({ params: { slug: c.slug }, props: { c } }));
 }
 const { c } = Astro.props;
+const icon = (name) => `https://wow.zamimg.com/images/wow/icons/medium/${name}.jpg`;
 
 // Pestañas internas de cada spec; solo salen las que tienen contenido.
 const parts = (s) => [
@@ -101,7 +102,20 @@ const parts = (s) => [
                 <div class="scroll">
                   <table>
                     <thead><tr><th>Objeto</th><th>Tipo</th><th>Para qué</th></tr></thead>
-                    <tbody>{s.consumables.map((k) => <tr><td>{k.name}</td><td>{k.type}</td><td>{k.note}</td></tr>)}</tbody>
+                    <tbody>{s.consumables.map((k) => <tr>
+                      <td>
+                        {(k.items ?? []).length === 0 ? k.name : (
+                          <ul class="mats">
+                            {k.items.map((m) => (
+                              <li class="it big">
+                                <img src={icon(m.icon)} alt="" width="36" height="36" loading="lazy" decoding="async" />
+                                <a href={m.url} rel="noopener" class={`q${m.quality}`}>{m.name}</a>
+                              </li>
+                            ))}
+                          </ul>
+                        )}
+                      </td>
+                      <td>{k.type}</td><td>{k.note}</td></tr>)}</tbody>
                   </table>
                 </div>
                 <p class="part"><a href="/preparacion/">Consumibles para todo el raid</a></p>

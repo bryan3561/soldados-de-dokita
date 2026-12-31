@@ -210,72 +210,168 @@
         {
           "name": "Flask of Natural Aggression",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Natural Aggression",
+              "url": "https://www.wowhead.com/forever/item=274274",
+              "icon": "inv_potionc_1",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "El mejor frasco para Hyjal Summit y Barrow Deeps según Method."
         },
         {
           "name": "Flask of Supreme Power",
           "nameEs": "Frasco de poder supremo",
+          "items": [
+            {
+              "name": "Flask of Supreme Power",
+              "url": "https://www.wowhead.com/forever/item=13512",
+              "icon": "inv_potion_41",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Para el resto de bandas y contenido."
         },
         {
           "name": "Elixir of Shadow Power",
           "nameEs": "Elixir de poder de las Sombras",
+          "items": [
+            {
+              "name": "Elixir of Shadow Power",
+              "url": "https://www.wowhead.com/forever/item=9264",
+              "icon": "inv_potion_48",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Daño de Sombras."
         },
         {
           "name": "Greater Arcane Elixir",
           "nameEs": "Elixir Arcano superior",
+          "items": [
+            {
+              "name": "Greater Arcane Elixir",
+              "url": "https://www.wowhead.com/forever/item=13454",
+              "icon": "inv_potion_109",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Daño con hechizos."
         },
         {
           "name": "Baked Salmon",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Baked Salmon",
+              "url": "https://www.wowhead.com/forever/item=13935",
+              "icon": "inv_misc_fish_20",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida recomendada."
         },
         {
           "name": "Lobster Stew",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Lobster Stew",
+              "url": "https://www.wowhead.com/forever/item=13933",
+              "icon": "inv_drink_17",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Alternativa de comida."
         },
         {
           "name": "Major Spellblasting Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Spellblasting Potion",
+              "url": "https://www.wowhead.com/forever/item=250937",
+              "icon": "inv_potione_4",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de daño."
         },
         {
           "name": "Living Action Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Living Action Potion",
+              "url": "https://www.wowhead.com/forever/item=20008",
+              "icon": "inv_potion_07",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de supervivencia."
         },
         {
           "name": "Major Rejuvenation Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Rejuvenation Potion",
+              "url": "https://www.wowhead.com/forever/item=18253",
+              "icon": "inv_potion_47",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de supervivencia."
         },
         {
           "name": "Greater Spellstone",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Spellstone",
+              "url": "https://www.wowhead.com/forever/item=13602",
+              "icon": "inv_misc_gem_sapphire_01",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Se aplica al arma antes del combate; en Forever solo aumenta el daño de Sombras."
         },
         {
           "name": "Demonic Rune",
           "nameEs": "Runa demoníaca",
+          "items": [
+            {
+              "name": "Demonic Rune",
+              "url": "https://www.wowhead.com/forever/item=12662",
+              "icon": "inv_misc_rune_04",
+              "quality": 2
+            }
+          ],
           "type": "otro",
           "note": "Recuperación de maná."
         },
         {
           "name": "Healthstone",
           "nameEs": "Piedra de salud",
+          "items": [
+            {
+              "name": "Healthstone",
+              "url": "https://www.wowhead.com/forever/item=5509",
+              "icon": "inv_stone_04",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Prepárala antes del combate; deja también una Soulstone en un sanador."
         }
@@ -596,60 +692,140 @@
         {
           "name": "Flask of Natural Aggression",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Natural Aggression",
+              "url": "https://www.wowhead.com/forever/item=274274",
+              "icon": "inv_potionc_1",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "Recomendado para Hyjal Summit y Barrow Deeps."
         },
         {
           "name": "Flask of Supreme Power",
           "nameEs": "Frasco de poder supremo",
+          "items": [
+            {
+              "name": "Flask of Supreme Power",
+              "url": "https://www.wowhead.com/forever/item=13512",
+              "icon": "inv_potion_41",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Para el resto de bandas y contenido."
         },
         {
           "name": "Elixir of Shadow Power",
           "nameEs": "Elixir de poder de las Sombras",
+          "items": [
+            {
+              "name": "Elixir of Shadow Power",
+              "url": "https://www.wowhead.com/forever/item=9264",
+              "icon": "inv_potion_48",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Daño de Sombras."
         },
         {
           "name": "Greater Arcane Elixir",
           "nameEs": "Elixir Arcano superior",
+          "items": [
+            {
+              "name": "Greater Arcane Elixir",
+              "url": "https://www.wowhead.com/forever/item=13454",
+              "icon": "inv_potion_109",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Daño con hechizos."
         },
         {
           "name": "Baked Salmon",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Baked Salmon",
+              "url": "https://www.wowhead.com/forever/item=13935",
+              "icon": "inv_misc_fish_20",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida recomendada."
         },
         {
           "name": "Lobster Stew",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Lobster Stew",
+              "url": "https://www.wowhead.com/forever/item=13933",
+              "icon": "inv_drink_17",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Alternativa de comida."
         },
         {
           "name": "Major Spellblasting Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Spellblasting Potion",
+              "url": "https://www.wowhead.com/forever/item=250937",
+              "icon": "inv_potione_4",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de daño."
         },
         {
           "name": "Living Action Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Living Action Potion",
+              "url": "https://www.wowhead.com/forever/item=20008",
+              "icon": "inv_potion_07",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de supervivencia."
         },
         {
           "name": "Major Rejuvenation Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Rejuvenation Potion",
+              "url": "https://www.wowhead.com/forever/item=18253",
+              "icon": "inv_potion_47",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de supervivencia."
         },
         {
           "name": "Demonic Rune",
           "nameEs": "Runa demoníaca",
+          "items": [
+            {
+              "name": "Demonic Rune",
+              "url": "https://www.wowhead.com/forever/item=12662",
+              "icon": "inv_misc_rune_04",
+              "quality": 2
+            }
+          ],
           "type": "otro",
           "note": "Recuperación de maná."
         }
@@ -851,60 +1027,140 @@
         {
           "name": "Flask of Natural Aggression",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Natural Aggression",
+              "url": "https://www.wowhead.com/forever/item=274274",
+              "icon": "inv_potionc_1",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "Recomendado para Hyjal Summit y Barrow Deeps."
         },
         {
           "name": "Flask of Supreme Power",
           "nameEs": "Frasco de poder supremo",
+          "items": [
+            {
+              "name": "Flask of Supreme Power",
+              "url": "https://www.wowhead.com/forever/item=13512",
+              "icon": "inv_potion_41",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Para el resto de bandas y contenido."
         },
         {
           "name": "Elixir of Shadow Power",
           "nameEs": "Elixir de poder de las Sombras",
+          "items": [
+            {
+              "name": "Elixir of Shadow Power",
+              "url": "https://www.wowhead.com/forever/item=9264",
+              "icon": "inv_potion_48",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Daño de Sombras."
         },
         {
           "name": "Greater Arcane Elixir",
           "nameEs": "Elixir Arcano superior",
+          "items": [
+            {
+              "name": "Greater Arcane Elixir",
+              "url": "https://www.wowhead.com/forever/item=13454",
+              "icon": "inv_potion_109",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Daño con hechizos."
         },
         {
           "name": "Baked Salmon",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Baked Salmon",
+              "url": "https://www.wowhead.com/forever/item=13935",
+              "icon": "inv_misc_fish_20",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida recomendada."
         },
         {
           "name": "Lobster Stew",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Lobster Stew",
+              "url": "https://www.wowhead.com/forever/item=13933",
+              "icon": "inv_drink_17",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Alternativa de comida."
         },
         {
           "name": "Major Spellblasting Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Spellblasting Potion",
+              "url": "https://www.wowhead.com/forever/item=250937",
+              "icon": "inv_potione_4",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de daño."
         },
         {
           "name": "Living Action Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Living Action Potion",
+              "url": "https://www.wowhead.com/forever/item=20008",
+              "icon": "inv_potion_07",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de supervivencia."
         },
         {
           "name": "Major Rejuvenation Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Rejuvenation Potion",
+              "url": "https://www.wowhead.com/forever/item=18253",
+              "icon": "inv_potion_47",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de supervivencia."
         },
         {
           "name": "Demonic Rune",
           "nameEs": "Runa demoníaca",
+          "items": [
+            {
+              "name": "Demonic Rune",
+              "url": "https://www.wowhead.com/forever/item=12662",
+              "icon": "inv_misc_rune_04",
+              "quality": 2
+            }
+          ],
           "type": "otro",
           "note": "Recuperación de maná."
         }

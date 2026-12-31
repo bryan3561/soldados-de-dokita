@@ -198,90 +198,216 @@
         {
           "name": "Flask of Distilled Wisdom",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Distilled Wisdom",
+              "url": "https://www.wowhead.com/forever/item=13511",
+              "icon": "inv_potion_97",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Frasco estándar de sanador."
         },
         {
           "name": "Flask of Natural Swiftness",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Natural Swiftness",
+              "url": "https://www.wowhead.com/forever/item=274276",
+              "icon": "inv_potionc_4",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "+30 Aguante y +2% de celeridad en Hyjal Summit y Barrow Deeps."
         },
         {
           "name": "Flask of Chromatic Resistance",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Chromatic Resistance",
+              "url": "https://www.wowhead.com/forever/item=13513",
+              "icon": "inv_potion_48",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Para Onyxia y progresión con resistencia al Fuego."
         },
         {
           "name": "Greater Cleric's Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Cleric's Elixir",
+              "url": "https://www.wowhead.com/forever/item=250333",
+              "icon": "inv_potion_150",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "+40 de sanación durante 1 hora; se acumula con frascos."
         },
         {
           "name": "Greater Mageblood Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Mageblood Elixir",
+              "url": "https://www.wowhead.com/forever/item=250341",
+              "icon": "inv_potion_168",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "20 de maná cada 5 s durante 1 hora."
         },
         {
           "name": "Elixir of Sages",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Sages",
+              "url": "https://www.wowhead.com/forever/item=250338",
+              "icon": "inv_potion_165",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Opcional: su Espíritu no se acumula con Divine Spirit."
         },
         {
           "name": "Sage's Tea",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Sage's Tea",
+              "url": "https://www.wowhead.com/forever/item=249870",
+              "icon": "inv_drink_15",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "+44 de poder de sanación."
         },
         {
           "name": "Wicked Smoothie",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Wicked Smoothie",
+              "url": "https://www.wowhead.com/forever/item=249876",
+              "icon": "inv_drink_15_color04",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "+20 de Espíritu."
         },
         {
           "name": "Soaring Pamplona",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Soaring Pamplona",
+              "url": "https://www.wowhead.com/forever/item=250066",
+              "icon": "inv_misc_food_meat_cooked_05",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "+20 de Intelecto (alternativa: Bat Hachee)."
         },
         {
           "name": "Major Mana Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Mana Potion",
+              "url": "https://www.wowhead.com/forever/item=13444",
+              "icon": "inv_potion_76",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Tomar la primera al faltar ~2200 de maná para arrancar pronto su cooldown de 2 minutos."
         },
         {
           "name": "Greater Nature Protection Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Nature Protection Potion",
+              "url": "https://www.wowhead.com/forever/item=13458",
+              "icon": "inv_potion_22",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Dura solo 2 minutos en Forever; para Hyjal Summit y Barrow Deeps."
         },
         {
           "name": "Greater Fire Protection Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Fire Protection Potion",
+              "url": "https://www.wowhead.com/forever/item=13457",
+              "icon": "inv_potion_24",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Para Onyxia al inicio de la fase 2."
         },
         {
           "name": "Brilliant Mana Oil",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Brilliant Mana Oil",
+              "url": "https://www.wowhead.com/forever/item=20748",
+              "icon": "inv_potion_100",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "15 de maná cada 5 s y +30 de sanación."
         },
         {
           "name": "Demonic Rune / Dark Rune",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Demonic Rune",
+              "url": "https://www.wowhead.com/forever/item=12662",
+              "icon": "inv_misc_rune_04",
+              "quality": 2
+            },
+            {
+              "name": "Dark Rune",
+              "url": "https://www.wowhead.com/forever/item=20520",
+              "icon": "spell_shadow_sealofkings",
+              "quality": 2
+            }
+          ],
           "type": "otro",
           "note": "Maná con cooldown separado de las pociones."
         },
         {
           "name": "Juju Ember",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Juju Ember",
+              "url": "https://www.wowhead.com/forever/item=12455",
+              "icon": "inv_misc_monsterscales_15",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "+15 de resistencia al Fuego por 10 minutos; se acumula con bufos de raid."
         }
@@ -602,90 +728,216 @@
         {
           "name": "Flask of Distilled Wisdom",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Distilled Wisdom",
+              "url": "https://www.wowhead.com/forever/item=13511",
+              "icon": "inv_potion_97",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Frasco estándar de sanador."
         },
         {
           "name": "Flask of Natural Swiftness",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Natural Swiftness",
+              "url": "https://www.wowhead.com/forever/item=274276",
+              "icon": "inv_potionc_4",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "+30 Aguante y +2% de celeridad en Hyjal Summit y Barrow Deeps."
         },
         {
           "name": "Flask of Chromatic Resistance",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Chromatic Resistance",
+              "url": "https://www.wowhead.com/forever/item=13513",
+              "icon": "inv_potion_48",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Para Onyxia y progresión con resistencia al Fuego."
         },
         {
           "name": "Greater Cleric's Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Cleric's Elixir",
+              "url": "https://www.wowhead.com/forever/item=250333",
+              "icon": "inv_potion_150",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "+40 de sanación durante 1 hora."
         },
         {
           "name": "Greater Mageblood Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Mageblood Elixir",
+              "url": "https://www.wowhead.com/forever/item=250341",
+              "icon": "inv_potion_168",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "20 de maná cada 5 s durante 1 hora."
         },
         {
           "name": "Elixir of Sages",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Sages",
+              "url": "https://www.wowhead.com/forever/item=250338",
+              "icon": "inv_potion_165",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Opcional: el Espíritu no se acumula con Divine Spirit; se usa por el crítico para Divine Aegis."
         },
         {
           "name": "Sage's Tea",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Sage's Tea",
+              "url": "https://www.wowhead.com/forever/item=249870",
+              "icon": "inv_drink_15",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "+44 de poder de sanación."
         },
         {
           "name": "Soaring Pamplona",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Soaring Pamplona",
+              "url": "https://www.wowhead.com/forever/item=250066",
+              "icon": "inv_misc_food_meat_cooked_05",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "+20 de Intelecto, escala con Mental Strength (alternativa: Bat Hachee)."
         },
         {
           "name": "Wicked Smoothie",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Wicked Smoothie",
+              "url": "https://www.wowhead.com/forever/item=249876",
+              "icon": "inv_drink_15_color04",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "+20 de Espíritu."
         },
         {
           "name": "Major Mana Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Mana Potion",
+              "url": "https://www.wowhead.com/forever/item=13444",
+              "icon": "inv_potion_76",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Tomar la primera al faltar ~2200 de maná."
         },
         {
           "name": "Greater Nature Protection Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Nature Protection Potion",
+              "url": "https://www.wowhead.com/forever/item=13458",
+              "icon": "inv_potion_22",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Dura 2 minutos; antes de fases de daño de Naturaleza en Hyjal Summit y Barrow Deeps."
         },
         {
           "name": "Greater Fire Protection Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Fire Protection Potion",
+              "url": "https://www.wowhead.com/forever/item=13457",
+              "icon": "inv_potion_24",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Dura 2 minutos; para Onyxia."
         },
         {
           "name": "Brilliant Mana Oil",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Brilliant Mana Oil",
+              "url": "https://www.wowhead.com/forever/item=20748",
+              "icon": "inv_potion_100",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "15 de maná cada 5 s y +30 de sanación."
         },
         {
           "name": "Demonic Rune / Dark Rune",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Demonic Rune",
+              "url": "https://www.wowhead.com/forever/item=12662",
+              "icon": "inv_misc_rune_04",
+              "quality": 2
+            },
+            {
+              "name": "Dark Rune",
+              "url": "https://www.wowhead.com/forever/item=20520",
+              "icon": "spell_shadow_sealofkings",
+              "quality": 2
+            }
+          ],
           "type": "otro",
           "note": "Maná con cooldown separado de las pociones; combinar con Holy Binding."
         },
         {
           "name": "Juju Ember",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Juju Ember",
+              "url": "https://www.wowhead.com/forever/item=12455",
+              "icon": "inv_misc_monsterscales_15",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "+15 de resistencia al Fuego por 10 minutos."
         }
@@ -891,78 +1143,182 @@
         {
           "name": "Flask of Supreme Power",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Supreme Power",
+              "url": "https://www.wowhead.com/forever/item=13512",
+              "icon": "inv_potion_41",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Frasco ofensivo."
         },
         {
           "name": "Cerebral Cortex Compound",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Cerebral Cortex Compound",
+              "url": "https://www.wowhead.com/forever/item=8423",
+              "icon": "inv_potion_32",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Bufo de las Tierras Devastadas listado por Method."
         },
         {
           "name": "Greater Arcane Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Arcane Elixir",
+              "url": "https://www.wowhead.com/forever/item=13454",
+              "icon": "inv_potion_109",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Daño con hechizos."
         },
         {
           "name": "Elixir of Shadow Power",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Shadow Power",
+              "url": "https://www.wowhead.com/forever/item=9264",
+              "icon": "inv_potion_48",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Daño de Sombra."
         },
         {
           "name": "Greater Mageblood Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Mageblood Elixir",
+              "url": "https://www.wowhead.com/forever/item=250341",
+              "icon": "inv_potion_168",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Maná cada 5 s."
         },
         {
           "name": "Baked Salmon",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Baked Salmon",
+              "url": "https://www.wowhead.com/forever/item=13935",
+              "icon": "inv_misc_fish_20",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida listada por Method."
         },
         {
           "name": "Lobster Stew",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Lobster Stew",
+              "url": "https://www.wowhead.com/forever/item=13933",
+              "icon": "inv_drink_17",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida alternativa listada por Method."
         },
         {
           "name": "Major Spellblasting Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Spellblasting Potion",
+              "url": "https://www.wowhead.com/forever/item=250937",
+              "icon": "inv_potione_4",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción ofensiva que suele priorizarse."
         },
         {
           "name": "Major Mana Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Mana Potion",
+              "url": "https://www.wowhead.com/forever/item=13444",
+              "icon": "inv_potion_76",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Para peleas largas."
         },
         {
           "name": "Potion of Elemental Purging",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Potion of Elemental Purging",
+              "url": "https://www.wowhead.com/forever/item=250954",
+              "icon": "inv_alchemy_80_potion02blue",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Contra elementales."
         },
         {
           "name": "Greater Nature Protection Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Nature Protection Potion",
+              "url": "https://www.wowhead.com/forever/item=13458",
+              "icon": "inv_potion_22",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Defensiva; también hay versiones de Fuego, Escarcha, Arcano y Sombra."
         },
         {
           "name": "Limited Invulnerability Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Limited Invulnerability Potion",
+              "url": "https://www.wowhead.com/forever/item=3387",
+              "icon": "inv_potion_62",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Defensiva; evita tomar amenaza mientras dura."
         },
         {
           "name": "Wizard Oil",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Wizard Oil",
+              "url": "https://www.wowhead.com/forever/item=20750",
+              "icon": "inv_potion_104",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Aceite de arma listado por Method."
         }

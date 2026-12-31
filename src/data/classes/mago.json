@@ -329,90 +329,210 @@
         {
           "name": "Flask of Supreme Power",
           "nameEs": "Frasco de poder supremo",
+          "items": [
+            {
+              "name": "Flask of Supreme Power",
+              "url": "https://www.wowhead.com/forever/item=13512",
+              "icon": "inv_potion_41",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Frasco recomendado por Method para Arcane."
         },
         {
           "name": "Greater Arcane Elixir",
           "nameEs": "Elixir Arcano superior",
+          "items": [
+            {
+              "name": "Greater Arcane Elixir",
+              "url": "https://www.wowhead.com/forever/item=13454",
+              "icon": "inv_potion_109",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Los elixires se acumulan entre sí según la guía."
         },
         {
           "name": "Greater Mageblood Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Mageblood Elixir",
+              "url": "https://www.wowhead.com/forever/item=250341",
+              "icon": "inv_potion_168",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Regeneración de maná."
         },
         {
           "name": "Elixir of Sages",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Sages",
+              "url": "https://www.wowhead.com/forever/item=250338",
+              "icon": "inv_potion_165",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Elixir adicional listado por la guía."
         },
         {
           "name": "Elixir of Greater Fortitude",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Greater Fortitude",
+              "url": "https://www.wowhead.com/forever/item=250335",
+              "icon": "inv_potion_45",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Opción defensiva."
         },
         {
           "name": "Elixir of Fire Power",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Fire Power",
+              "url": "https://www.wowhead.com/forever/item=6373",
+              "icon": "inv_potion_55",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Solo si juegas la variante con Fire."
         },
         {
           "name": "Baked Salmon",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Baked Salmon",
+              "url": "https://www.wowhead.com/forever/item=13935",
+              "icon": "inv_misc_fish_20",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida recomendada."
         },
         {
           "name": "Major Spellblasting Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Spellblasting Potion",
+              "url": "https://www.wowhead.com/forever/item=250937",
+              "icon": "inv_potione_4",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de daño."
         },
         {
           "name": "Major Mana Potion",
           "nameEs": "Poción de maná sublime",
+          "items": [
+            {
+              "name": "Major Mana Potion",
+              "url": "https://www.wowhead.com/forever/item=13444",
+              "icon": "inv_potion_76",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de maná."
         },
         {
           "name": "Major Healing Potion",
           "nameEs": "Poción de sanación sublime",
+          "items": [
+            {
+              "name": "Major Healing Potion",
+              "url": "https://www.wowhead.com/forever/item=13446",
+              "icon": "inv_potion_54",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de vida."
         },
         {
           "name": "Brilliant Wizard Oil",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Brilliant Wizard Oil",
+              "url": "https://www.wowhead.com/forever/item=20749",
+              "icon": "inv_potion_105",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Aceite para el arma."
         },
         {
           "name": "Mana Ruby",
           "nameEs": "Rubí de maná",
+          "items": [
+            {
+              "name": "Mana Ruby",
+              "url": "https://www.wowhead.com/forever/item=8008",
+              "icon": "inv_misc_gem_ruby_01",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Gema de maná conjurada."
         },
         {
           "name": "Scroll of Cat Familiar",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Scroll of Cat Familiar",
+              "url": "https://www.wowhead.com/forever/item=277493",
+              "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color1",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Pergamino listado por la guía."
         },
         {
           "name": "Scroll of Protection IV",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Scroll of Protection IV",
+              "url": "https://www.wowhead.com/forever/item=10305",
+              "icon": "inv_scroll_07",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Pergamino listado por la guía."
         },
         {
           "name": "Scroll of Imbue Precision",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Scroll of Imbue Precision",
+              "url": "https://www.wowhead.com/forever/item=277502",
+              "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color4",
+              "quality": 2
+            }
+          ],
           "type": "otro",
           "note": "Pergamino de imbuir sugerido para Arcane."
         }
@@ -756,90 +876,210 @@
         {
           "name": "Flask of Supreme Power",
           "nameEs": "Frasco de poder supremo",
+          "items": [
+            {
+              "name": "Flask of Supreme Power",
+              "url": "https://www.wowhead.com/forever/item=13512",
+              "icon": "inv_potion_41",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Frasco recomendado."
         },
         {
           "name": "Elixir of Fire Power",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Fire Power",
+              "url": "https://www.wowhead.com/forever/item=6373",
+              "icon": "inv_potion_55",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Elixir de daño de Fuego; los elixires se acumulan según la guía."
         },
         {
           "name": "Greater Arcane Elixir",
           "nameEs": "Elixir Arcano superior",
+          "items": [
+            {
+              "name": "Greater Arcane Elixir",
+              "url": "https://www.wowhead.com/forever/item=13454",
+              "icon": "inv_potion_109",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Daño con hechizos."
         },
         {
           "name": "Greater Mageblood Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Mageblood Elixir",
+              "url": "https://www.wowhead.com/forever/item=250341",
+              "icon": "inv_potion_168",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Regeneración de maná."
         },
         {
           "name": "Elixir of Sages",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Sages",
+              "url": "https://www.wowhead.com/forever/item=250338",
+              "icon": "inv_potion_165",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Elixir adicional listado por la guía."
         },
         {
           "name": "Elixir of Greater Fortitude",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Greater Fortitude",
+              "url": "https://www.wowhead.com/forever/item=250335",
+              "icon": "inv_potion_45",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Opción defensiva."
         },
         {
           "name": "Baked Salmon",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Baked Salmon",
+              "url": "https://www.wowhead.com/forever/item=13935",
+              "icon": "inv_misc_fish_20",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida recomendada."
         },
         {
           "name": "Major Spellblasting Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Spellblasting Potion",
+              "url": "https://www.wowhead.com/forever/item=250937",
+              "icon": "inv_potione_4",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de daño; úsala con Combustion."
         },
         {
           "name": "Major Mana Potion",
           "nameEs": "Poción de maná sublime",
+          "items": [
+            {
+              "name": "Major Mana Potion",
+              "url": "https://www.wowhead.com/forever/item=13444",
+              "icon": "inv_potion_76",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de maná."
         },
         {
           "name": "Major Healing Potion",
           "nameEs": "Poción de sanación sublime",
+          "items": [
+            {
+              "name": "Major Healing Potion",
+              "url": "https://www.wowhead.com/forever/item=13446",
+              "icon": "inv_potion_54",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de vida."
         },
         {
           "name": "Brilliant Wizard Oil",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Brilliant Wizard Oil",
+              "url": "https://www.wowhead.com/forever/item=20749",
+              "icon": "inv_potion_105",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Aceite para el arma."
         },
         {
           "name": "Mana Ruby",
           "nameEs": "Rubí de maná",
+          "items": [
+            {
+              "name": "Mana Ruby",
+              "url": "https://www.wowhead.com/forever/item=8008",
+              "icon": "inv_misc_gem_ruby_01",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Úsalo bajo 80 % de maná."
         },
         {
           "name": "Scroll of Cat Familiar",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Scroll of Cat Familiar",
+              "url": "https://www.wowhead.com/forever/item=277493",
+              "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color1",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Pergamino listado por la guía."
         },
         {
           "name": "Scroll of Protection IV",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Scroll of Protection IV",
+              "url": "https://www.wowhead.com/forever/item=10305",
+              "icon": "inv_scroll_07",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Pergamino listado por la guía."
         },
         {
           "name": "Scroll of Imbue Greater Flame",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Scroll of Imbue Greater Flame",
+              "url": "https://www.wowhead.com/forever/item=277500",
+              "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color2",
+              "quality": 2
+            }
+          ],
           "type": "otro",
           "note": "Pergamino de imbuir sugerido para Fire."
         }
@@ -1058,84 +1298,196 @@
         {
           "name": "Flask of Supreme Power",
           "nameEs": "Frasco de poder supremo",
+          "items": [
+            {
+              "name": "Flask of Supreme Power",
+              "url": "https://www.wowhead.com/forever/item=13512",
+              "icon": "inv_potion_41",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Frasco recomendado."
         },
         {
           "name": "Greater Arcane Elixir",
           "nameEs": "Elixir Arcano superior",
+          "items": [
+            {
+              "name": "Greater Arcane Elixir",
+              "url": "https://www.wowhead.com/forever/item=13454",
+              "icon": "inv_potion_109",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Daño con hechizos; los elixires se acumulan según la guía."
         },
         {
           "name": "Greater Mageblood Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Mageblood Elixir",
+              "url": "https://www.wowhead.com/forever/item=250341",
+              "icon": "inv_potion_168",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Regeneración de maná."
         },
         {
           "name": "Elixir of Sages",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Sages",
+              "url": "https://www.wowhead.com/forever/item=250338",
+              "icon": "inv_potion_165",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Elixir adicional listado por la guía."
         },
         {
           "name": "Elixir of Greater Fortitude",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Greater Fortitude",
+              "url": "https://www.wowhead.com/forever/item=250335",
+              "icon": "inv_potion_45",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Opción defensiva."
         },
         {
           "name": "Baked Salmon",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Baked Salmon",
+              "url": "https://www.wowhead.com/forever/item=13935",
+              "icon": "inv_misc_fish_20",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida recomendada."
         },
         {
           "name": "Major Spellblasting Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Spellblasting Potion",
+              "url": "https://www.wowhead.com/forever/item=250937",
+              "icon": "inv_potione_4",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de daño."
         },
         {
           "name": "Major Mana Potion",
           "nameEs": "Poción de maná sublime",
+          "items": [
+            {
+              "name": "Major Mana Potion",
+              "url": "https://www.wowhead.com/forever/item=13444",
+              "icon": "inv_potion_76",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de maná."
         },
         {
           "name": "Major Healing Potion",
           "nameEs": "Poción de sanación sublime",
+          "items": [
+            {
+              "name": "Major Healing Potion",
+              "url": "https://www.wowhead.com/forever/item=13446",
+              "icon": "inv_potion_54",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de vida."
         },
         {
           "name": "Brilliant Wizard Oil",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Brilliant Wizard Oil",
+              "url": "https://www.wowhead.com/forever/item=20749",
+              "icon": "inv_potion_105",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Aceite para el arma."
         },
         {
           "name": "Mana Ruby",
           "nameEs": "Rubí de maná",
+          "items": [
+            {
+              "name": "Mana Ruby",
+              "url": "https://www.wowhead.com/forever/item=8008",
+              "icon": "inv_misc_gem_ruby_01",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Úsalo bajo 80 % de maná."
         },
         {
           "name": "Scroll of Cat Familiar",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Scroll of Cat Familiar",
+              "url": "https://www.wowhead.com/forever/item=277493",
+              "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez_color1",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Pergamino listado por la guía."
         },
         {
           "name": "Scroll of Protection IV",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Scroll of Protection IV",
+              "url": "https://www.wowhead.com/forever/item=10305",
+              "icon": "inv_scroll_07",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Pergamino listado por la guía."
         },
         {
           "name": "Scroll of Imbue Greater Frost",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Scroll of Imbue Greater Frost",
+              "url": "https://www.wowhead.com/forever/item=277501",
+              "icon": "inv_10_inscription2_repcontracts_scroll_02_uprez",
+              "quality": 2
+            }
+          ],
           "type": "otro",
           "note": "Pergamino de imbuir sugerido para Frost."
         }

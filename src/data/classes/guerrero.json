@@ -222,60 +222,140 @@
         {
           "name": "Flask of the Titans",
           "nameEs": "Frasco de los Titanes",
+          "items": [
+            {
+              "name": "Flask of the Titans",
+              "url": "https://www.wowhead.com/forever/item=13510",
+              "icon": "inv_potion_62",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Es el único frasco que lista la guía de Wowhead para Arms (vida)."
         },
         {
           "name": "Juju Power",
           "nameEs": "Poder juju",
+          "items": [
+            {
+              "name": "Juju Power",
+              "url": "https://www.wowhead.com/forever/item=12451",
+              "icon": "inv_misc_monsterscales_11",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Fuerza. Sobrescribe a Elixir of Greater Strength, no se acumulan."
         },
         {
           "name": "Elixir of the Mongoose",
           "nameEs": "Elixir de la mangosta",
+          "items": [
+            {
+              "name": "Elixir of the Mongoose",
+              "url": "https://www.wowhead.com/forever/item=13452",
+              "icon": "inv_potion_32",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Agilidad y crítico. El crítico no se acumula con Elixir of the Grizzly."
         },
         {
           "name": "Juju Might",
           "nameEs": "Poderío juju",
+          "items": [
+            {
+              "name": "Juju Might",
+              "url": "https://www.wowhead.com/forever/item=12460",
+              "icon": "inv_misc_monsterscales_07",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Poder de ataque. Alternativa: Winterfall Firewater."
         },
         {
           "name": "Elixir of Minor Force",
           "nameEs": "Elixir de fuerza menor",
+          "items": [
+            {
+              "name": "Elixir of Minor Force",
+              "url": "https://www.wowhead.com/forever/item=247755",
+              "icon": "inv_potion_77",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Bonificación de daño físico."
         },
         {
           "name": "Elixir of the Phalanx",
           "nameEs": "Elixir de la falange",
+          "items": [
+            {
+              "name": "Elixir of the Phalanx",
+              "url": "https://www.wowhead.com/forever/item=250329",
+              "icon": "trade_alchemy_dpotion_a25",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Vida y armadura; optimización menor."
         },
         {
           "name": "R.O.I.D.S.",
           "nameEs": "R.O.I.D.S.",
+          "items": [
+            {
+              "name": "R.O.I.D.S.",
+              "url": "https://www.wowhead.com/forever/item=8410",
+              "icon": "inv_stone_15",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Consumible de las Tierras Devastadas (solo uno a la vez). Alternativa: Ground Scorpok Assay."
         },
         {
           "name": "Smoked Desert Dumplings",
           "nameEs": "Bolas de masa del desierto ahumadas",
+          "items": [
+            {
+              "name": "Smoked Desert Dumplings",
+              "url": "https://www.wowhead.com/forever/item=20452",
+              "icon": "inv_misc_food_64",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida de fuerza. Alternativas: Bear Bruscitti o Steaming Stag Steak."
         },
         {
           "name": "Dragonbreath Chili",
           "nameEs": "Ají aliento de dragón",
+          "items": [
+            {
+              "name": "Dragonbreath Chili",
+              "url": "https://www.wowhead.com/forever/item=12217",
+              "icon": "inv_drink_17",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Efecto adicional de daño de fuego que escala con poder con hechizos."
         },
         {
           "name": "Dense Weightstone",
           "nameEs": "Piedrafuerte densa",
+          "items": [
+            {
+              "name": "Dense Weightstone",
+              "url": "https://www.wowhead.com/forever/item=12643",
+              "icon": "inv_stone_weightstone_05",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Para mazas; con armas de filo usa Dense Sharpening Stone."
         }
@@ -489,78 +569,182 @@
         {
           "name": "Flask of Natural Aggression",
           "nameEs": "Frasco de agresividad natural",
+          "items": [
+            {
+              "name": "Flask of Natural Aggression",
+              "url": "https://www.wowhead.com/forever/item=274274",
+              "icon": "inv_potionc_1",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "Frasco recomendado para Fury."
         },
         {
           "name": "Juju Power",
           "nameEs": "Poder juju",
+          "items": [
+            {
+              "name": "Juju Power",
+              "url": "https://www.wowhead.com/forever/item=12451",
+              "icon": "inv_misc_monsterscales_11",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Fuerza."
         },
         {
           "name": "Elixir of the Mongoose",
           "nameEs": "Elixir de la mangosta",
+          "items": [
+            {
+              "name": "Elixir of the Mongoose",
+              "url": "https://www.wowhead.com/forever/item=13452",
+              "icon": "inv_potion_32",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Agilidad y crítico."
         },
         {
           "name": "Juju Might",
           "nameEs": "Poderío juju",
+          "items": [
+            {
+              "name": "Juju Might",
+              "url": "https://www.wowhead.com/forever/item=12460",
+              "icon": "inv_misc_monsterscales_07",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Poder de ataque."
         },
         {
           "name": "Elixir of Minor Force",
           "nameEs": "Elixir de fuerza menor",
+          "items": [
+            {
+              "name": "Elixir of Minor Force",
+              "url": "https://www.wowhead.com/forever/item=247755",
+              "icon": "inv_potion_77",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Daño físico."
         },
         {
           "name": "Elixir of the Phalanx",
           "nameEs": "Elixir de la falange",
+          "items": [
+            {
+              "name": "Elixir of the Phalanx",
+              "url": "https://www.wowhead.com/forever/item=250329",
+              "icon": "trade_alchemy_dpotion_a25",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Vida y armadura."
         },
         {
           "name": "R.O.I.D.S.",
           "nameEs": "R.O.I.D.S.",
+          "items": [
+            {
+              "name": "R.O.I.D.S.",
+              "url": "https://www.wowhead.com/forever/item=8410",
+              "icon": "inv_stone_15",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Consumible único de las Tierras Devastadas."
         },
         {
           "name": "Mighty Rage Potion",
           "nameEs": "Poción de ira poderosa",
+          "items": [
+            {
+              "name": "Mighty Rage Potion",
+              "url": "https://www.wowhead.com/forever/item=13442",
+              "icon": "inv_potion_41",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de combate."
         },
         {
           "name": "Dense Sharpening Stone",
           "nameEs": "Piedra de afilar densa",
+          "items": [
+            {
+              "name": "Dense Sharpening Stone",
+              "url": "https://www.wowhead.com/forever/item=12404",
+              "icon": "inv_stone_sharpeningstone_05",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Para armas de filo; con mazas usa Dense Weightstone."
         },
         {
           "name": "Smoked Desert Dumplings",
           "nameEs": "Bolas de masa del desierto ahumadas",
+          "items": [
+            {
+              "name": "Smoked Desert Dumplings",
+              "url": "https://www.wowhead.com/forever/item=20452",
+              "icon": "inv_misc_food_64",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Alternativas: Steaming Stag Steak o Bear Bruscitti."
         },
         {
           "name": "Dragonbreath Chili",
           "nameEs": "Ají aliento de dragón",
+          "items": [
+            {
+              "name": "Dragonbreath Chili",
+              "url": "https://www.wowhead.com/forever/item=12217",
+              "icon": "inv_drink_17",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Efecto de comida adicional."
         },
         {
           "name": "Goblin Sapper Charge",
           "nameEs": "Carga de zapador goblin",
+          "items": [
+            {
+              "name": "Goblin Sapper Charge",
+              "url": "https://www.wowhead.com/forever/item=10646",
+              "icon": "spell_fire_selfdestruct",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Ingeniería, junto con Dense Dynamite, para daño en área."
         },
         {
           "name": "Whipper Root Tuber",
           "nameEs": "Tubérculo de blancoria",
+          "items": [
+            {
+              "name": "Whipper Root Tuber",
+              "url": "https://www.wowhead.com/forever/item=11951",
+              "icon": "inv_misc_food_55",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Recuperación de vida de emergencia."
         }
@@ -767,84 +951,196 @@
         {
           "name": "Flask of the Titans",
           "nameEs": "Frasco de los Titanes",
+          "items": [
+            {
+              "name": "Flask of the Titans",
+              "url": "https://www.wowhead.com/forever/item=13510",
+              "icon": "inv_potion_62",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Opción de vida."
         },
         {
           "name": "Flask of Natural Precision",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Natural Precision",
+              "url": "https://www.wowhead.com/forever/item=274275",
+              "icon": "inv_potionc_3",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "Aguante y pericia; muy fuerte antes de alcanzar el tope blando de pericia (6.5%)."
         },
         {
           "name": "Flask of Chromatic Resistance",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Chromatic Resistance",
+              "url": "https://www.wowhead.com/forever/item=13513",
+              "icon": "inv_potion_48",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Para peleas con mucho daño mágico."
         },
         {
           "name": "Elixir of the Phalanx",
           "nameEs": "Elixir de la falange",
+          "items": [
+            {
+              "name": "Elixir of the Phalanx",
+              "url": "https://www.wowhead.com/forever/item=250329",
+              "icon": "trade_alchemy_dpotion_a25",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Vida y armadura."
         },
         {
           "name": "Elixir of the Mongoose",
           "nameEs": "Elixir de la mangosta",
+          "items": [
+            {
+              "name": "Elixir of the Mongoose",
+              "url": "https://www.wowhead.com/forever/item=13452",
+              "icon": "inv_potion_32",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Agilidad y crítico."
         },
         {
           "name": "Juju Power",
           "nameEs": "Poder juju",
+          "items": [
+            {
+              "name": "Juju Power",
+              "url": "https://www.wowhead.com/forever/item=12451",
+              "icon": "inv_misc_monsterscales_11",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Fuerza."
         },
         {
           "name": "Juju Might",
           "nameEs": "Poderío juju",
+          "items": [
+            {
+              "name": "Juju Might",
+              "url": "https://www.wowhead.com/forever/item=12460",
+              "icon": "inv_misc_monsterscales_07",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Poder de ataque."
         },
         {
           "name": "Gift of Arthas",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Gift of Arthas",
+              "url": "https://www.wowhead.com/forever/item=9088",
+              "icon": "inv_potion_28",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Aumenta el daño que recibe el enemigo que te golpea."
         },
         {
           "name": "Elixir of Minor Force",
           "nameEs": "Elixir de fuerza menor",
+          "items": [
+            {
+              "name": "Elixir of Minor Force",
+              "url": "https://www.wowhead.com/forever/item=247755",
+              "icon": "inv_potion_77",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Daño físico."
         },
         {
           "name": "Troll's Blood Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Troll's Blood Elixir",
+              "url": "https://www.wowhead.com/forever/item=3826",
+              "icon": "inv_potion_80",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Regeneración de vida."
         },
         {
           "name": "Clam Linguine",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Clam Linguine",
+              "url": "https://www.wowhead.com/forever/item=250081",
+              "icon": "inv_misc_bowl_01",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida de aguante. Alternativa: Savory Turtle Stew."
         },
         {
           "name": "Bear Bruscitti",
           "nameEs": "Bruscitti de oso",
+          "items": [
+            {
+              "name": "Bear Bruscitti",
+              "url": "https://www.wowhead.com/forever/item=250070",
+              "icon": "inv_misc_food_legion_fighterchow",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida de fuerza si priorizas amenaza. Alternativa: Steaming Stag Steak."
         },
         {
           "name": "Dragonbreath Chili",
           "nameEs": "Ají aliento de dragón",
+          "items": [
+            {
+              "name": "Dragonbreath Chili",
+              "url": "https://www.wowhead.com/forever/item=12217",
+              "icon": "inv_drink_17",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Efecto adicional de daño de fuego."
         },
         {
           "name": "Elemental Sharpening Stone",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elemental Sharpening Stone",
+              "url": "https://www.wowhead.com/forever/item=18262",
+              "icon": "inv_stone_02",
+              "quality": 2
+            }
+          ],
           "type": "arma",
           "note": "Mejora de arma para daño y amenaza. Alternativa: Dense Sharpening Stone o Dense Weightstone."
         }

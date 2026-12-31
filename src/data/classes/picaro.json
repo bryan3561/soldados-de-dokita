@@ -233,60 +233,140 @@
         {
           "name": "Flask of Natural Accuracy",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Natural Accuracy",
+              "url": "https://www.wowhead.com/forever/item=274273",
+              "icon": "inv_potionc_5",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "Frasco recomendado por Method para las tres specs de pícaro."
         },
         {
           "name": "Elixir of the Mongoose",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of the Mongoose",
+              "url": "https://www.wowhead.com/forever/item=13452",
+              "icon": "inv_potion_32",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Elixir ofensivo principal."
         },
         {
           "name": "Grilled Squid",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Grilled Squid",
+              "url": "https://www.wowhead.com/forever/item=13928",
+              "icon": "inv_misc_fish_13",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida recomendada."
         },
         {
           "name": "Major Frenzy Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Frenzy Potion",
+              "url": "https://www.wowhead.com/forever/item=250943",
+              "icon": "inv_potione_6",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción ofensiva."
         },
         {
           "name": "Major Healing Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Healing Potion",
+              "url": "https://www.wowhead.com/forever/item=13446",
+              "icon": "inv_potion_54",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Mejor poción de sanación disponible; combinar con vendas."
         },
         {
           "name": "Deadly Poison",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Deadly Poison",
+              "url": "https://www.wowhead.com/forever/item=2892",
+              "icon": "ability_rogue_dualweild",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Veneno para una de las armas."
         },
         {
           "name": "Instant Poison",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Instant Poison",
+              "url": "https://www.wowhead.com/forever/item=6947",
+              "icon": "ability_poisons",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Veneno para la otra arma."
         },
         {
           "name": "Elemental Sharpening Stone",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elemental Sharpening Stone",
+              "url": "https://www.wowhead.com/forever/item=18262",
+              "icon": "inv_stone_02",
+              "quality": 2
+            }
+          ],
           "type": "arma",
           "note": "En Forever se puede (y se debe) aplicar además de los venenos."
         },
         {
           "name": "Thistle Tea",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Thistle Tea",
+              "url": "https://www.wowhead.com/forever/item=7676",
+              "icon": "inv_drink_milk_05",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Recupera energía."
         },
         {
           "name": "Heavy Runecloth Bandage",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Heavy Runecloth Bandage",
+              "url": "https://www.wowhead.com/forever/item=14530",
+              "icon": "inv_misc_bandage_12",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Consumible defensivo que puede decidir un encuentro."
         }
@@ -514,60 +594,140 @@
         {
           "name": "Flask of Natural Accuracy",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Natural Accuracy",
+              "url": "https://www.wowhead.com/forever/item=274273",
+              "icon": "inv_potionc_5",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "Frasco recomendado."
         },
         {
           "name": "Elixir of the Mongoose",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of the Mongoose",
+              "url": "https://www.wowhead.com/forever/item=13452",
+              "icon": "inv_potion_32",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Elixir ofensivo principal."
         },
         {
           "name": "Grilled Squid",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Grilled Squid",
+              "url": "https://www.wowhead.com/forever/item=13928",
+              "icon": "inv_misc_fish_13",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida recomendada."
         },
         {
           "name": "Major Frenzy Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Frenzy Potion",
+              "url": "https://www.wowhead.com/forever/item=250943",
+              "icon": "inv_potione_6",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción ofensiva."
         },
         {
           "name": "Major Healing Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Healing Potion",
+              "url": "https://www.wowhead.com/forever/item=13446",
+              "icon": "inv_potion_54",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de sanación; combinar con vendas."
         },
         {
           "name": "Deadly Poison",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Deadly Poison",
+              "url": "https://www.wowhead.com/forever/item=2892",
+              "icon": "ability_rogue_dualweild",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Veneno de arma."
         },
         {
           "name": "Instant Poison",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Instant Poison",
+              "url": "https://www.wowhead.com/forever/item=6947",
+              "icon": "ability_poisons",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Veneno de arma."
         },
         {
           "name": "Elemental Sharpening Stone",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elemental Sharpening Stone",
+              "url": "https://www.wowhead.com/forever/item=18262",
+              "icon": "inv_stone_02",
+              "quality": 2
+            }
+          ],
           "type": "arma",
           "note": "Se aplica junto con los venenos."
         },
         {
           "name": "Thistle Tea",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Thistle Tea",
+              "url": "https://www.wowhead.com/forever/item=7676",
+              "icon": "inv_drink_milk_05",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Recupera energía."
         },
         {
           "name": "Heavy Runecloth Bandage",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Heavy Runecloth Bandage",
+              "url": "https://www.wowhead.com/forever/item=14530",
+              "icon": "inv_misc_bandage_12",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Consumible defensivo."
         }
@@ -920,60 +1080,140 @@
         {
           "name": "Flask of Natural Accuracy",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Natural Accuracy",
+              "url": "https://www.wowhead.com/forever/item=274273",
+              "icon": "inv_potionc_5",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "Frasco recomendado."
         },
         {
           "name": "Elixir of the Mongoose",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of the Mongoose",
+              "url": "https://www.wowhead.com/forever/item=13452",
+              "icon": "inv_potion_32",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Elixir ofensivo principal."
         },
         {
           "name": "Grilled Squid",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Grilled Squid",
+              "url": "https://www.wowhead.com/forever/item=13928",
+              "icon": "inv_misc_fish_13",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida recomendada."
         },
         {
           "name": "Major Frenzy Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Frenzy Potion",
+              "url": "https://www.wowhead.com/forever/item=250943",
+              "icon": "inv_potione_6",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción ofensiva."
         },
         {
           "name": "Major Healing Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Healing Potion",
+              "url": "https://www.wowhead.com/forever/item=13446",
+              "icon": "inv_potion_54",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de sanación; combinar con vendas."
         },
         {
           "name": "Deadly Poison",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Deadly Poison",
+              "url": "https://www.wowhead.com/forever/item=2892",
+              "icon": "ability_rogue_dualweild",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Veneno de arma."
         },
         {
           "name": "Instant Poison",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Instant Poison",
+              "url": "https://www.wowhead.com/forever/item=6947",
+              "icon": "ability_poisons",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Veneno de arma."
         },
         {
           "name": "Elemental Sharpening Stone",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elemental Sharpening Stone",
+              "url": "https://www.wowhead.com/forever/item=18262",
+              "icon": "inv_stone_02",
+              "quality": 2
+            }
+          ],
           "type": "arma",
           "note": "Se aplica junto con los venenos."
         },
         {
           "name": "Thistle Tea",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Thistle Tea",
+              "url": "https://www.wowhead.com/forever/item=7676",
+              "icon": "inv_drink_milk_05",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Recupera energía."
         },
         {
           "name": "Heavy Runecloth Bandage",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Heavy Runecloth Bandage",
+              "url": "https://www.wowhead.com/forever/item=14530",
+              "icon": "inv_misc_bandage_12",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Consumible defensivo."
         }

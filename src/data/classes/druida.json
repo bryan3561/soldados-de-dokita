@@ -208,72 +208,168 @@
         {
           "name": "Flask of Distilled Wisdom",
           "nameEs": "Frasco de sabiduría destilada",
+          "items": [
+            {
+              "name": "Flask of Distilled Wisdom",
+              "url": "https://www.wowhead.com/forever/item=13511",
+              "icon": "inv_potion_97",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Solo un frasco activo a la vez."
         },
         {
           "name": "Flask of Natural Swiftness",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Natural Swiftness",
+              "url": "https://www.wowhead.com/forever/item=274276",
+              "icon": "inv_potionc_4",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "Frasco alternativo nuevo de Forever."
         },
         {
           "name": "Greater Cleric's Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Cleric's Elixir",
+              "url": "https://www.wowhead.com/forever/item=250333",
+              "icon": "inv_potion_150",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Elixir de sanación listado por la guía."
         },
         {
           "name": "Greater Mageblood Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Mageblood Elixir",
+              "url": "https://www.wowhead.com/forever/item=250341",
+              "icon": "inv_potion_168",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Regeneración de maná."
         },
         {
           "name": "Elixir of the Sages",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of the Sages",
+              "url": "https://www.wowhead.com/forever/item=13447",
+              "icon": "inv_potion_29",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Elixir adicional listado por la guía."
         },
         {
           "name": "Sage's Tea",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Sage's Tea",
+              "url": "https://www.wowhead.com/forever/item=249870",
+              "icon": "inv_drink_15",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Única comida o bebida listada por la guía."
         },
         {
           "name": "Major Mana Potion",
           "nameEs": "Poción de maná sublime",
+          "items": [
+            {
+              "name": "Major Mana Potion",
+              "url": "https://www.wowhead.com/forever/item=13444",
+              "icon": "inv_potion_76",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Las pociones comparten enfriamiento."
         },
         {
           "name": "Major Rejuvenation Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Rejuvenation Potion",
+              "url": "https://www.wowhead.com/forever/item=18253",
+              "icon": "inv_potion_47",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Vida y maná."
         },
         {
           "name": "Major Mender's Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Mender's Potion",
+              "url": "https://www.wowhead.com/forever/item=250949",
+              "icon": "inv_potione_2",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción listada por la guía."
         },
         {
           "name": "Living Action Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Living Action Potion",
+              "url": "https://www.wowhead.com/forever/item=20008",
+              "icon": "inv_potion_07",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de supervivencia."
         },
         {
           "name": "Brilliant Wizard Oil",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Brilliant Wizard Oil",
+              "url": "https://www.wowhead.com/forever/item=20749",
+              "icon": "inv_potion_105",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Aceite para el arma."
         },
         {
           "name": "Lesser Mana Oil",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Lesser Mana Oil",
+              "url": "https://www.wowhead.com/forever/item=20747",
+              "icon": "inv_potion_99",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Alternativa centrada en maná."
         }
@@ -491,78 +587,182 @@
         {
           "name": "Flask of the Titans",
           "nameEs": "Frasco de los titanes",
+          "items": [
+            {
+              "name": "Flask of the Titans",
+              "url": "https://www.wowhead.com/forever/item=13510",
+              "icon": "inv_potion_62",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Frasco de vida."
         },
         {
           "name": "Greater Stoneshield Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Stoneshield Potion",
+              "url": "https://www.wowhead.com/forever/item=13455",
+              "icon": "inv_potion_69",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Primera en la lista de la guía por valor defensivo."
         },
         {
           "name": "Elixir of the Phalanx",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of the Phalanx",
+              "url": "https://www.wowhead.com/forever/item=250329",
+              "icon": "trade_alchemy_dpotion_a25",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Elixir defensivo nuevo de Forever."
         },
         {
           "name": "Elixir of the Mongoose",
           "nameEs": "Elixir de la mangosta",
+          "items": [
+            {
+              "name": "Elixir of the Mongoose",
+              "url": "https://www.wowhead.com/forever/item=13452",
+              "icon": "inv_potion_32",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "O Elixir of Cunning como alternativa."
         },
         {
           "name": "Greater Arcane Elixir",
           "nameEs": "Elixir Arcano superior",
+          "items": [
+            {
+              "name": "Greater Arcane Elixir",
+              "url": "https://www.wowhead.com/forever/item=13454",
+              "icon": "inv_potion_109",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Opción menor de amenaza."
         },
         {
           "name": "Savory Turtle Stew",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Savory Turtle Stew",
+              "url": "https://www.wowhead.com/forever/item=250068",
+              "icon": "inv_misc_food_cooked_braisedturtle",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida listada por la guía."
         },
         {
           "name": "Dragonbreath Chili",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Dragonbreath Chili",
+              "url": "https://www.wowhead.com/forever/item=12217",
+              "icon": "inv_drink_17",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Alternativa orientada a daño."
         },
         {
           "name": "Rumsey Rum Black Label",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Rumsey Rum Black Label",
+              "url": "https://www.wowhead.com/forever/item=21151",
+              "icon": "inv_drink_04",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Bebida de Aguante."
         },
         {
           "name": "Lung Juice Cocktail",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Lung Juice Cocktail",
+              "url": "https://www.wowhead.com/forever/item=8411",
+              "icon": "inv_drink_12",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Beneficio listado por la guía."
         },
         {
           "name": "Dense Weightstone",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Dense Weightstone",
+              "url": "https://www.wowhead.com/forever/item=12643",
+              "icon": "inv_stone_weightstone_05",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Piedra para el arma."
         },
         {
           "name": "Juju Power",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Juju Power",
+              "url": "https://www.wowhead.com/forever/item=12451",
+              "icon": "inv_misc_monsterscales_11",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Fuerza; Juju Might como opción de poder de ataque."
         },
         {
           "name": "Gift of Arthas",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Gift of Arthas",
+              "url": "https://www.wowhead.com/forever/item=9088",
+              "icon": "inv_potion_28",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Beneficio listado por la guía."
         },
         {
           "name": "Major Healthstone",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Healthstone",
+              "url": "https://www.wowhead.com/forever/item=9421",
+              "icon": "inv_stone_04",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Pídela a un brujo; su sanación subió 25 % el 8 de diciembre."
         }
@@ -788,78 +988,182 @@
         {
           "name": "Flask of Natural Aggression",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Natural Aggression",
+              "url": "https://www.wowhead.com/forever/item=274274",
+              "icon": "inv_potionc_1",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "Frasco ofensivo nuevo de Forever."
         },
         {
           "name": "Flask of Natural Precision",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Flask of Natural Precision",
+              "url": "https://www.wowhead.com/forever/item=274275",
+              "icon": "inv_potionc_3",
+              "quality": 2
+            }
+          ],
           "type": "frasco",
           "note": "Alternativa nueva de Forever."
         },
         {
           "name": "Flask of the Titans",
           "nameEs": "Frasco de los titanes",
+          "items": [
+            {
+              "name": "Flask of the Titans",
+              "url": "https://www.wowhead.com/forever/item=13510",
+              "icon": "inv_potion_62",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Opción defensiva."
         },
         {
           "name": "Elixir of the Mongoose",
           "nameEs": "Elixir de la mangosta",
+          "items": [
+            {
+              "name": "Elixir of the Mongoose",
+              "url": "https://www.wowhead.com/forever/item=13452",
+              "icon": "inv_potion_32",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Agilidad; Elixir of Cunning como alternativa."
         },
         {
           "name": "Elixir of the Grizzly",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of the Grizzly",
+              "url": "https://www.wowhead.com/forever/item=250351",
+              "icon": "inv_potion_160",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Fuerza; también figuran Elixir of Ferocity y Elixir of Greater Strength."
         },
         {
           "name": "Juju Might",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Juju Might",
+              "url": "https://www.wowhead.com/forever/item=12460",
+              "icon": "inv_misc_monsterscales_07",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Poder de ataque; alternativas: Winterfall Firewater o Distilled Firewater."
         },
         {
           "name": "Steaming Stag Steak",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Steaming Stag Steak",
+              "url": "https://www.wowhead.com/forever/item=250071",
+              "icon": "inv_misc_food_meat_cooked_01",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "También figuran Swiftstrike Steak, Poached Sunscale Salmon y Dragonbreath Chili."
         },
         {
           "name": "Dense Sharpening Stone",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Dense Sharpening Stone",
+              "url": "https://www.wowhead.com/forever/item=12404",
+              "icon": "inv_stone_sharpeningstone_05",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "O Dense Weightstone según el arma."
         },
         {
           "name": "Mighty Rage Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Mighty Rage Potion",
+              "url": "https://www.wowhead.com/forever/item=13442",
+              "icon": "inv_potion_41",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "También figura Major Frenzy Potion."
         },
         {
           "name": "Major Mana Potion",
           "nameEs": "Poción de maná sublime",
+          "items": [
+            {
+              "name": "Major Mana Potion",
+              "url": "https://www.wowhead.com/forever/item=13444",
+              "icon": "inv_potion_76",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Maná para sostener Shifting Power."
         },
         {
           "name": "Thistle Tea",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Thistle Tea",
+              "url": "https://www.wowhead.com/forever/item=7676",
+              "icon": "inv_drink_milk_05",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Recupera energía."
         },
         {
           "name": "Demonic Rune",
           "nameEs": "Runa demoníaca",
+          "items": [
+            {
+              "name": "Demonic Rune",
+              "url": "https://www.wowhead.com/forever/item=12662",
+              "icon": "inv_misc_rune_04",
+              "quality": 2
+            }
+          ],
           "type": "otro",
           "note": "Maná; Dark Rune es equivalente."
         },
         {
           "name": "Manual Crowd Pummeler",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Manual Crowd Pummeler",
+              "url": "https://www.wowhead.com/forever/item=9449",
+              "icon": "inv_mace_14",
+              "quality": 3
+            }
+          ],
           "type": "otro",
           "note": "Arma con efecto de uso listada por la guía entre los objetos de ingeniería."
         }
@@ -1059,78 +1363,182 @@
         {
           "name": "Flask of Supreme Power",
           "nameEs": "Frasco de poder supremo",
+          "items": [
+            {
+              "name": "Flask of Supreme Power",
+              "url": "https://www.wowhead.com/forever/item=13512",
+              "icon": "inv_potion_41",
+              "quality": 1
+            }
+          ],
           "type": "frasco",
           "note": "Frasco recomendado."
         },
         {
           "name": "Greater Arcane Elixir",
           "nameEs": "Elixir Arcano superior",
+          "items": [
+            {
+              "name": "Greater Arcane Elixir",
+              "url": "https://www.wowhead.com/forever/item=13454",
+              "icon": "inv_potion_109",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Daño con hechizos."
         },
         {
           "name": "Elixir of Nature Power",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Nature Power",
+              "url": "https://www.wowhead.com/forever/item=250343",
+              "icon": "inv_potion_97",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Daño de Naturaleza."
         },
         {
           "name": "Greater Mageblood Elixir",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Greater Mageblood Elixir",
+              "url": "https://www.wowhead.com/forever/item=250341",
+              "icon": "inv_potion_168",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "Regeneración de maná."
         },
         {
           "name": "Elixir of Sages",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Elixir of Sages",
+              "url": "https://www.wowhead.com/forever/item=250338",
+              "icon": "inv_potion_165",
+              "quality": 1
+            }
+          ],
           "type": "elixir",
           "note": "También figuran Elixir of the Owl y Elixir of the Whale."
         },
         {
           "name": "Baked Salmon",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Baked Salmon",
+              "url": "https://www.wowhead.com/forever/item=13935",
+              "icon": "inv_misc_fish_20",
+              "quality": 1
+            }
+          ],
           "type": "comida",
           "note": "Comida recomendada."
         },
         {
           "name": "Major Spellblasting Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Major Spellblasting Potion",
+              "url": "https://www.wowhead.com/forever/item=250937",
+              "icon": "inv_potione_4",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de daño."
         },
         {
           "name": "Major Mana Potion",
           "nameEs": "Poción de maná sublime",
+          "items": [
+            {
+              "name": "Major Mana Potion",
+              "url": "https://www.wowhead.com/forever/item=13444",
+              "icon": "inv_potion_76",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción de maná."
         },
         {
           "name": "Potion of Elemental Purging",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Potion of Elemental Purging",
+              "url": "https://www.wowhead.com/forever/item=250954",
+              "icon": "inv_alchemy_80_potion02blue",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Poción ofensiva listada por la guía junto con Dragonfire Potion, Caustic Smog Potion y Potion of Venomous Blood."
         },
         {
           "name": "Living Action Potion",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Living Action Potion",
+              "url": "https://www.wowhead.com/forever/item=20008",
+              "icon": "inv_potion_07",
+              "quality": 1
+            }
+          ],
           "type": "pocion",
           "note": "Supervivencia; también figuran pociones de protección por escuela."
         },
         {
           "name": "Brilliant Wizard Oil",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Brilliant Wizard Oil",
+              "url": "https://www.wowhead.com/forever/item=20749",
+              "icon": "inv_potion_105",
+              "quality": 1
+            }
+          ],
           "type": "arma",
           "note": "Aceite para el arma."
         },
         {
           "name": "Demonic Rune",
           "nameEs": "Runa demoníaca",
+          "items": [
+            {
+              "name": "Demonic Rune",
+              "url": "https://www.wowhead.com/forever/item=12662",
+              "icon": "inv_misc_rune_04",
+              "quality": 2
+            }
+          ],
           "type": "otro",
           "note": "Maná; Dark Rune es equivalente."
         },
         {
           "name": "Goblin Sapper Charge",
           "nameEs": null,
+          "items": [
+            {
+              "name": "Goblin Sapper Charge",
+              "url": "https://www.wowhead.com/forever/item=10646",
+              "icon": "spell_fire_selfdestruct",
+              "quality": 1
+            }
+          ],
           "type": "otro",
           "note": "Explosivo de ingeniería para daño en área."
         }
